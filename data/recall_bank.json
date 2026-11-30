@@ -2050,27 +2050,27 @@
    {
     "text": "NFSA 2013 covers up to 75% of rural and 50% of urban population, which at Census 2011 is 81.35 crore persons.",
     "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1977139",
-    "checked": "2026-11-14"
+    "checked": "2026-11-30"
    },
    {
     "text": "Priority households get 5 kg foodgrains per person per month; Antyodaya Anna Yojana households get 35 kg per household per month.",
     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2179514&reg=48&lang=2",
-    "checked": "2026-11-14"
+    "checked": "2026-11-30"
    },
    {
     "text": "NFSA initial subsidised prices were ₹3, ₹2 and ₹1 per kg for rice, wheat and coarse grains; the Act commenced on 5 July 2013.",
     "url": "https://dfpd.gov.in/WriteReadData/AnnualRecordUploadDocuments/b9c640b8-5889-4ffd-a62d-5b56c5d4f029_Food%20AR%202024-25%20English%20small%20size.pdf",
-    "checked": "2026-11-14"
+    "checked": "2026-11-30"
    },
    {
     "text": "PMGKAY gives free foodgrains from 1 January 2023; free distribution was extended for five years from 1 January 2024.",
     "url": "https://dfpd.gov.in/WriteReadData/AnnualRecordUploadDocuments/b9c640b8-5889-4ffd-a62d-5b56c5d4f029_Food%20AR%202024-25%20English%20small%20size.pdf",
-    "checked": "2026-11-14"
+    "checked": "2026-11-30"
    },
    {
     "text": "Section 10 of NFSA: State Governments identify Antyodaya and priority households within the coverage determined under section 9.",
     "url": "https://dfpd.gov.in/WriteReadData/Other/nfsa_1.pdf",
-    "checked": "2026-11-14"
+    "checked": "2026-11-30"
    }
   ],
   "mains": [
@@ -2078,37 +2078,37 @@
     "tag": "[Scheme]",
     "text": "ONORC lets about 81 crore beneficiaries take entitled grain from any fair price shop using ration or Aadhaar card with biometric e-PoS authentication.",
     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2179514&reg=48&lang=2",
-    "checked": "2026-11-14"
+    "checked": "2026-11-30"
    },
    {
     "tag": "[Example]",
     "text": "ONORC particularly benefits migrant labourers and prevents duplication of ration cards.",
     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2179514&reg=48&lang=2",
-    "checked": "2026-11-14"
+    "checked": "2026-11-30"
    },
    {
     "tag": "[Data]",
     "text": "About 80.67 crore persons were covered under NFSA against a maximum coverage of 81.35 crore.",
     "url": "https://dfpd.gov.in/WriteReadData/AnnualRecordUploadDocuments/b9c640b8-5889-4ffd-a62d-5b56c5d4f029_Food%20AR%202024-25%20English%20small%20size.pdf",
-    "checked": "2026-11-14"
+    "checked": "2026-11-30"
    },
    {
     "tag": "[Data]",
     "text": "In December 2025, 97.9% of transactions at ePOS-enabled fair price shops used Aadhaar authentication.",
     "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-food-and-public-distribution",
-    "checked": "2026-11-14"
+    "checked": "2026-11-30"
    },
    {
     "tag": "[Counterpoint]",
     "text": "Duplicate or bogus ration cards still hamper targeting; ration cards are being linked with Aadhaar and a central beneficiary repository is maintained.",
     "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-food-and-public-distribution",
-    "checked": "2026-11-14"
+    "checked": "2026-11-30"
    },
    {
     "tag": "[Way forward]",
     "text": "Extend coverage to about 79 lakh additional eligible beneficiaries and continue weeding out ineligible cards through updated lists.",
     "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-food-and-public-distribution",
-    "checked": "2026-11-14"
+    "checked": "2026-11-30"
    }
   ]
  },
@@ -7427,6 +7427,403 @@
     "text": "The government aims to take Hazarika's songs and messages to every home during the centenary.",
     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2166466",
     "checked": "2026-11-29"
+   }
+  ]
+ },
+ "Electoral rolls — SIR, Form 7 deletions": {
+  "prelims": [
+   {
+    "text": "Article 324(1): Election Commission superintends, directs and controls electoral rolls and elections to Parliament, State legislatures, and the offices of President and Vice-President.",
+    "url": "https://www.constitutionofindia.net/articles/article-324-superintendence-direction-and-control-of-elections-to-be-vested-in-an-election-commission/",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "RP Act, 1950 section 21: rolls are prepared by a qualifying date and revised before general elections and bye-elections.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2006/bill105_20070926105_representatiin_of_people_act_1950.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "Each State has a Chief Electoral Officer (RP Act, 1950 section 13A) who supervises preparation, revision and correction of rolls.",
+    "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_3_20_00016_195043_1517807321506&filename=03_representation_of_the_people_act%2C_1950.pdf&type=actfile",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "Article 324(2): the Election Commission comprises the Chief Election Commissioner and other Commissioners the President fixes, appointed subject to parliamentary law.",
+    "url": "https://www.constitutionofindia.net/articles/article-324-superintendence-direction-and-control-of-elections-to-be-vested-in-an-election-commission/",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "Article 327 lets Parliament legislate on elections, expressly subject to the Constitution, including Article 324.",
+    "url": "https://www.eci.gov.in/eci/public/api/document?id=17370",
+    "checked": "2026-11-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Section 21(3) RP Act, 1950 lets the Commission, for recorded reasons, order a special revision of any constituency or part of it.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2006/bill105_20070926105_representatiin_of_people_act_1950.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "Supreme Court: Article 324 operates in areas left unoccupied by legislation; its words are of the broadest amplitude.",
+    "url": "https://www.eci.gov.in/eci/public/api/document?id=17433",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "2026 INSC 564 (SIR): Articles 324 and 327 are complementary, and section 21(3) RP Act supplies statutory authority for special revision.",
+    "url": "https://www.eci.gov.in/eci/public/api/document?id=17370",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Plenary power is not unbounded: the Commission cannot defy an express statutory prohibition, so deletions must stay within RP Act rules.",
+    "url": "https://www.eci.gov.in/eci/public/api/document?id=17370",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Strengthen CEO and DEO supervision and record reasons for revisions; the existing roll stays in force until a special revision finishes.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2006/bill105_20070926105_representatiin_of_people_act_1950.pdf",
+    "checked": "2026-11-30"
+   }
+  ]
+ },
+ "SAARC — reviving South Asian regionalism": {
+  "prelims": [
+   {
+    "text": "SAARC was established on 8 December 1985 with the adoption of its Charter in Dhaka.",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/India-SAARC-June-2026.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "Its seven founders are Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan and Sri Lanka; Afghanistan joined in 2007.",
+    "url": "https://www.mea.gov.in/images/pdf/38005_Final-MEA-AR-2023-English.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "The SAARC Secretariat is in Kathmandu, Nepal.",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/India-SAARC-June-2026.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "The last SAARC summit was held in Kathmandu on 26-27 November 2014.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/dec/doc2022128141701.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "SAARC Charter Day is observed on 8 December each year.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/dec/doc2022128141701.pdf",
+    "checked": "2026-11-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "SAARC is home to about 1.9 billion people, about 24% of the world, with a combined GDP of about US$5 trillion.",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/India-SAARC-June-2026.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "SAARC decisions are taken by consensus, and bilateral and contentious issues are excluded.",
+    "url": "https://www.mea.gov.in/distinguished-lectures-detail.htm?577=",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Landmark projects include the SAARC Food Bank, SAARC Development Fund and South Asian University.",
+    "url": "https://www.mea.gov.in/Uploads/PublicationDocs/170_Annual-Report-2008-2009.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "India pursues regional goals through SAARC and BIMSTEC alike, complementing Neighbourhood First and Act East.",
+    "url": "https://www.mea.gov.in/Uploads/PublicationDocs/36286_MEA_Annual_Report_2022_English_web.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "The 2014 Kathmandu Declaration said it was time to reinvigorate SAARC and cut high trade and transit costs.",
+    "url": "https://www.mea.gov.in/Uploads/PublicationDocs/24375_EIGHTEENTH_SUMMIT_DECLARATION.pdf",
+    "checked": "2026-11-30"
+   }
+  ]
+ },
+ "Contempt of court — Articles 129, 215 and 144": {
+  "prelims": [
+   {
+    "text": "Articles 129 and 215 recognise the contempt powers of the Supreme Court and High Courts.",
+    "url": "https://archive.pib.gov.in/release02/lyr2003/rjan2003/08012003/r080120032.html",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "The Contempt of Courts Act, 1971 defines contempt as civil or criminal contempt.",
+    "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/1514/1/A1971-70.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "Civil contempt is wilful disobedience of any judgment, decree, direction, order or writ.",
+    "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/1514/1/A1971-70.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "Punishment: simple imprisonment up to six months, fine up to ₹2,000, or both (Section 12).",
+    "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/1514/1/A1971-70.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "The 2006 amendment allowed truth as a valid defence if in public interest and bona fide.",
+    "url": "https://prsindia.org/files/bills_acts/acts_parliament/2006/the-contempt-of-courts-amendment-act-2006.pdf",
+    "checked": "2026-11-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Judgment]",
+    "text": "In re Vinay Chandra Mishra: as a constitutional power, Article 129 contempt jurisdiction cannot be controlled by statute.",
+    "url": "https://api.sci.gov.in/supremecourt/2022/31691/31691_2022_11_1501_53922_Judgement_22-Jul-2024.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Courts may not punish contempt unless it substantially interferes with the due course of justice (Section 13).",
+    "url": "https://prsindia.org/files/bills_acts/acts_parliament/2006/the-contempt-of-courts-amendment-act-2006.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "The SC has held criminal contempt aims to protect the administration of justice, not individual judges.",
+    "url": "https://api.sci.gov.in/jonew/judis/12628.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "The Law Commission urged a proviso to Article 19(2) allowing truth as a defence in contempt.",
+    "url": "https://archive.pib.gov.in/release02/lyr2003/rjan2003/08012003/r080120032.html",
+    "checked": "2026-11-30"
+   }
+  ]
+ },
+ "Semiconductors — India Semiconductor Mission": {
+  "prelims": [
+   {
+    "text": "The Cabinet approved India Semiconductor Mission 1.0 in December 2021 with a ₹76,000 crore incentive framework.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=157237&amp=&ModuleId=3&amp=&reg=3&amp=&lang=1",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "ISM offers fiscal support of up to 50% for fabs, compound semiconductor, ATMP units and chip design.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=157237&amp=&ModuleId=3&amp=&reg=3&amp=&lang=1",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "Tata Electronics is building a 50,000 wafer-starts-per-month fab in Dholera with PSMC, Taiwan.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2010135",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "The Cabinet approved Semicon 2.0 with a fiscal outlay of ₹1,27,500 crore.",
+    "url": "https://ism.gov.in/",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "ISM is the nodal agency for appraising semiconductor projects.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2223049&reg=3&lang=2",
+    "checked": "2026-11-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "By December 2025, 10 ISM projects worth ₹1.60 lakh crore were approved across six States.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202627782101.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Data]",
+    "text": "India's semiconductor market is projected to reach $100-110 billion by 2030.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202627782101.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "ISM 2.0 focuses on domestic equipment and materials, full-stack Indian IP and supply chains.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202627782201.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Budget 2026-27 gave ₹1,000 crore to ISM 2.0, stressing industry-led research and training centres.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202627782201.pdf",
+    "checked": "2026-11-30"
+   }
+  ]
+ },
+ "Climate and health — NPCCHH and heat-health action plans": {
+  "prelims": [
+   {
+    "text": "NCDC's Centre for Environmental and Occupational Health implements the NPCCHH.",
+    "url": "https://ncdc.mohfw.gov.in/uploads/pdf/state25.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "The National Action Plan for Climate Change and Human Health was developed in 2019 and revised in 2021.",
+    "url": "https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/CEOH.php",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "NAPCCHH covers heat, vector-borne diseases, extreme weather, climate-resilient healthcare and air-pollution illnesses.",
+    "url": "https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/CEOH.php",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "All States and UTs have State Action Plans on Climate Change and Human Health.",
+    "url": "https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/CEOH.php",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "NPCCHH has identified 17 climate-sensitive diseases for focused action.",
+    "url": "https://ncdc.mohfw.gov.in/uploads/pdf/1-NPCCHH-PIP%20Guidance%20document%202026-27%20%202027-28.pdf",
+    "checked": "2026-11-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "The Heat-Health Action Plan is a chapter of each SAPCCHH, with district and city-level plans.",
+    "url": "https://ncdc.mohfw.gov.in/uploads/pdf/1.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "States must report under heat-related illness and death surveillance.",
+    "url": "https://ncdc.mohfw.gov.in/uploads/pdf/1.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Chandigarh's plan trains medical officers on heatwave management and surveillance.",
+    "url": "https://ncdc.mohfw.gov.in/uploads/pdf/state36.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Train facility and field staff on seasonal climate-sensitive diseases before seasonal peaks.",
+    "url": "https://ncdc.mohfw.gov.in/uploads/pdf/1-NPCCHH-PIP%20Guidance%20document%202026-27%20%202027-28.pdf",
+    "checked": "2026-11-30"
+   }
+  ]
+ },
+ "Drug abuse — Nasha Mukt Bharat Abhiyaan": {
+  "prelims": [
+   {
+    "text": "Nasha Mukt Bharat Abhiyaan was launched on 15 August 2020 in 272 most vulnerable districts.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=160770&NoteId=160770&ModuleId=3&reg=1&lang=1",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "NMBA expanded to 372 districts in August 2022 and to all districts from 15 August 2023.",
+    "url": "https://socialjustice.gov.in/common/52569",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "NMBA is run by the Ministry of Social Justice and Empowerment under NAPDDR.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202556550801.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "NCB's MANAS (1933) is a 24x7 toll-free National Narcotics Call Centre.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2101651&reg=3&lang=2",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "The NMBA toll-free helpline 14446 is integrated with MANAS and Tele-MANAS.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247770&reg=3&lang=2",
+    "checked": "2026-11-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "By 10 November 2026, NMBA had reached over 35.84 crore people.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=160770&NoteId=160770&ModuleId=3&reg=1&lang=1",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "NMBA follows a three-pronged strategy: supply control, demand reduction and medical treatment.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202556550801.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The Coast Guard and RPF are empowered under the NDPS Act, 1985 to interdict drug trafficking.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2101651&reg=3&lang=2",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "District Nasha Mukt Committees headed by Collectors lead implementation; NMBA App 2.0 strengthens monitoring.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255246&reg=3&lang=1",
+    "checked": "2026-11-30"
+   }
+  ]
+ },
+ "Research assessment — journal lists and ONOS": {
+  "prelims": [
+   {
+    "text": "UGC decided that no UGC-CARE list of journals will be maintained or published henceforth.",
+    "url": "https://www.ugc.gov.in/pdfnews/5563038_MINUTES-584th-Meeting-of-the-Commission.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "HEIs must now build credible institutional mechanisms to evaluate journal quality using UGC's indicative parameters.",
+    "url": "https://www.ugc.gov.in/pdfnews/5563038_MINUTES-584th-Meeting-of-the-Commission.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "The first UGC-CARE Reference List of Quality Journals was released in June 2019.",
+    "url": "https://www.ugc.gov.in/e-book/Academic%20and%20Research%20Book_WEB.pdf",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "The Cabinet approved One Nation One Subscription on 25 November 2024 with about ₹6,000 crore for 2025-2027.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=153616&ModuleId=3&reg=3&lang=2",
+    "checked": "2026-11-30"
+   },
+   {
+    "text": "ONOS gives 6,300+ government HEIs and R&D institutions access to about 13,000 journals from 30 publishers.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2089179&reg=3&lang=2",
+    "checked": "2026-11-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "ONOS also funds ₹150 crore a year for authors to publish in selected quality open-access journals.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2089179&reg=3&lang=2",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "UGC had found a high share of Indian HEI research appearing in predatory journals.",
+    "url": "https://www.ugc.gov.in/e-book/CARE%20ENGLISH/files/basic-html/page6.html",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "UGC-CARE also aimed to list Indian journals in arts, humanities, languages and Indian Knowledge Systems.",
+    "url": "https://www.ugc.gov.in/e-book/CARE%20ENGLISH/files/basic-html/page9.html",
+    "checked": "2026-11-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "HEIs should evaluate publications by established academic norms, not a central list alone.",
+    "url": "https://www.ugc.gov.in/pdfnews/5563038_MINUTES-584th-Meeting-of-the-Commission.pdf",
+    "checked": "2026-11-30"
    }
   ]
  }
