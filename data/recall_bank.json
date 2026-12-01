@@ -7826,5 +7826,404 @@
     "checked": "2026-11-30"
    }
   ]
+ },
+ "GDP — quarterly estimates, new 2022-23 series": {
+  "prelims": [
+   {
+    "text": "Real GDP grew 7.9% in Q2 of FY 2026-27, against 8.1% in Q2 of FY 2025-26.",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "Real GVA grew 7.8% and nominal GVA 12.9% in Q2 of FY 2026-27.",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "Nominal GDP in Q2 was ₹89.84 lakh crore, up 12.5% from ₹79.86 lakh crore.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343758&reg=48&lang=2",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "Estimates are at constant (2022-23) and current prices.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343758&reg=48&lang=2",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "The new series uses double deflation to estimate manufacturing GVA.",
+    "url": "https://mospi.gov.in/uploads/latestReleases/latest_release_1788172583113_d65a77cf-240e-4491-82ee-59f78618fa41_Press_Note_on_GDP_Estimates_for_Q1_2026-27.pdf",
+    "checked": "2026-12-01"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "Real GVA grew 8.2% in Q1 of FY 2026-27.",
+    "url": "https://mospi.gov.in/uploads/latestReleases/latest_release_1788172583113_d65a77cf-240e-4491-82ee-59f78618fa41_Press_Note_on_GDP_Estimates_for_Q1_2026-27.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Double deflation deflates output and intermediate consumption separately with producer price indices.",
+    "url": "https://mospi.gov.in/uploads/latestReleases/latest_release_1788172583113_d65a77cf-240e-4491-82ee-59f78618fa41_Press_Note_on_GDP_Estimates_for_Q1_2026-27.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The PM called the growth a reaffirmation of India as a global bright spot.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343834&reg=3&lang=1",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Real GDP growth in Q2 eased to 7.9% from 8.1% in Q2 of FY 2025-26.",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "The government says its focus on structural and economic reforms will continue with greater vigour.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343834&reg=3&lang=1",
+    "checked": "2026-12-01"
+   }
+  ]
+ },
+ "HIV/AIDS — NACP Phase V and World AIDS Day": {
+  "prelims": [
+   {
+    "text": "World AIDS Day is observed on 1 December every year.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=156263&NoteId=156263&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "NACP Phase V (2021-26) is a Central Sector Scheme with an outlay of ₹15,471.94 crore.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=153470&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "Phase V aims to cut new infections and AIDS deaths by 80% by 2025-26 from the 2010 baseline.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=153470&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "Its 95-95-95 target: 95% know status, 95% of them on treatment, 95% of those virally suppressed.",
+    "url": "https://naco.gov.in/sites/default/files/NACP_V_Strategy_Booklet.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "The HIV/AIDS (Prevention and Control) Act, 2017 safeguards PLHIV rights and prohibits discrimination.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=156263&NoteId=156263&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-01"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "India HIV Estimations 2023: adult prevalence 0.2%, about 25.44 lakh PLHIV.",
+    "url": "https://naco.mohfw.gov.in/wp-content/uploads/2025/05/HCTS-Guideline-2024_14.05.2025_compressed.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Annual new infections fell 44% since 2010, against a 39% global fall.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/nov/doc20241130461801.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Test and Treat, universal viral load testing, Mission Sampark and Dolutegravir regimens strengthened NACP.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1808185&reg=48&lang=2",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "India still has the world's second-largest HIV epidemic, about 6.3% of all PLHIV.",
+    "url": "https://naco.mohfw.gov.in/wp-content/uploads/2025/05/HCTS-Guideline-2024_14.05.2025_compressed.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "NACP V targets fewer than 10% of PLHIV and key populations facing stigma and discrimination.",
+    "url": "https://naco.gov.in/sites/default/files/NACP_V_Strategy_Booklet.pdf",
+    "checked": "2026-12-01"
+   }
+  ]
+ },
+ "El Niño — winter outlook and ENSO": {
+  "prelims": [
+   {
+    "text": "El Niño and La Niña are opposite phases of ENSO in the central and eastern equatorial Pacific.",
+    "url": "https://wmo.int/themes/el-nino-la-nina-phenomena",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "El Niño usually means warmer-than-normal Pacific waters when easterly trade winds weaken.",
+    "url": "https://wmo.int/themes/el-nino-la-nina-phenomena",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "WMO sees a near-100% chance El Niño persists through February 2027.",
+    "url": "https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "The Niño 3.4 anomaly rose from +1.6°C in June 2026 to +2.5°C in August.",
+    "url": "https://wmo.int/news/media-centre/sea-surface-temperatures-reflect-strengthening-el-nino",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "Niño 3.4 is forecast to reach about +3.7°C in October-December, peaking around December.",
+    "url": "https://wmo.int/news/media-centre/sea-surface-temperatures-reflect-strengthening-el-nino",
+    "checked": "2026-12-01"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "WMO says it could be one of the strongest El Niño events since at least 1950.",
+    "url": "https://wmo.int/news/media-centre/sea-surface-temperatures-reflect-strengthening-el-nino",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "IMD's MMCFS indicates strong-to-very-strong El Niño persisting through January-March 2027.",
+    "url": "https://internal.imd.gov.in/section/nhac/dynamic/extended.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Example]",
+    "text": "An RBI delegation met IMD on 23 November 2026 on El Niño and its implications for 2027.",
+    "url": "https://mausam.imd.gov.in/index_en.php",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "IMD expects above-normal cold wave days in the Western Himalayas, northeast and parts of central India.",
+    "url": "https://internal.imd.gov.in/press_release/20261130_pr_5537.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "WMO and national met services are stepping up preparedness and early warnings for the event.",
+    "url": "https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027",
+    "checked": "2026-12-01"
+   }
+  ]
+ },
+ "Repatriation of ancestral remains — Naga, Pitt Rivers Museum": {
+  "prelims": [
+   {
+    "text": "UNDRIP Article 12 recognises indigenous peoples' right to repatriation of their human remains.",
+    "url": "https://mandates.un.org/mandate/A/RES/61/295",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "Article 12 also covers the use and control of ceremonial objects.",
+    "url": "https://mandates.un.org/mandate/A/RES/61/295",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "UNDRIP was adopted as General Assembly resolution 61/295.",
+    "url": "https://documents.un.org/doc/undoc/gen/n06/512/07/pdf/n0651207.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "States should enable repatriation through fair, transparent mechanisms developed with indigenous peoples.",
+    "url": "https://www.un.org/development/desa/indigenouspeoples/wp-content/uploads/sites/19/2019/01/UNDRIP_E_web.pdf",
+    "checked": "2026-12-01"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Article 31 recognises indigenous rights to maintain and protect cultural heritage and traditional knowledge.",
+    "url": "https://documents.un.org/doc/undoc/gen/g20/187/65/pdf/g2018765.pdf?OpenElement=",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "States must provide redress, including restitution, for cultural and spiritual property taken without free, prior and informed consent.",
+    "url": "https://www.un.org/development/desa/indigenouspeoples/wp-content/uploads/sites/19/2019/01/UNDRIP_E_web.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The 2014 World Conference on Indigenous Peoples committed to repatriation at national and international levels.",
+    "url": "https://www.ohchr.org/Documents/Issues/IPeoples/EMRIP/CulturalHeritage/InternationalRepatriation.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "The UN Expert Mechanism recommends a human-rights approach to repatriating remains and ceremonial objects.",
+    "url": "https://www.ohchr.org/sites/default/files/Documents/Issues/IPeoples/EMRIP/Reportrepatriation.pdf",
+    "checked": "2026-12-01"
+   }
+  ]
+ },
+ "Frontier AI and cyber defence — CERT-In": {
+  "prelims": [
+   {
+    "text": "CERT-In is the national agency for cyber security functions under Section 70B of the IT Act, 2000.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1820904&reg=48&lang=2",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "CERT-In continuously analyses cyber threats and handles incidents tracked and reported to it.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1820904&reg=48&lang=2",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "CERT-In's 28 April 2022 directions were issued under Section 70B(6).",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1837487&reg=48&lang=2",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "The 2022 directions require cyber incidents to be reported to CERT-In within 6 hours of noticing them.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1820904&reg=48&lang=2",
+    "checked": "2026-12-01"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "The directions cover information security practices, prevention, response and reporting of cyber incidents.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1820904&reg=48&lang=2",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Example]",
+    "text": "CERT-In issued the directions after finding gaps that hindered incident analysis.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1820904&reg=48&lang=2",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Industry sought more time: MSME enforcement of the directions was extended to 25 September 2022.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1837487&reg=48&lang=2",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "The directions aim at an open, safe, trusted and accountable Internet.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1837487&reg=48&lang=2",
+    "checked": "2026-12-01"
+   }
+  ]
+ },
+ "LNG trucking — natural gas in freight": {
+  "prelims": [
+   {
+    "text": "The government targets raising natural gas to 15% of the energy mix by 2030.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082374&reg=3&lang=2",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "LNG imports are under Open General Licence; LNG infrastructure allows 100% FDI via the automatic route.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1742665&reg=48&lang=2",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "MoRTH notified mass emission standards for LNG vehicles by G.S.R. 643(E) of 27 June 2017.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1742665&reg=48&lang=2",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "In 2020, foundation stones were laid for the first 50 LNG fuelling stations on the Golden Quadrilateral and highways.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1673998&reg=48&lang=2",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "A PNGRB study cites a target of 50,000 LNG trucks by 2030.",
+    "url": "https://pngrb.gov.in/pdf/CaseStudies/20250801_CSAUTH_SSLNG.pdf",
+    "checked": "2026-12-01"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "LNG trucks offer 1,200-1,350 km range on 300 kg of fuel, per PNGRB.",
+    "url": "https://pngrb.gov.in/pdf/CaseStudies/20250801_CSAUTH_SSLNG.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Small-scale LNG can serve demand centres not connected by pipelines.",
+    "url": "https://pngrb.gov.in/pdf/CaseStudies/20250801_CSAUTH_SSLNG.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Natural gas was only about 6-7% of the energy mix, far from the 15% goal.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1809206&reg=48&lang=2",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "The government planned LNG stations every 200-300 km and expected 10% of trucks to adopt LNG.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1673998&reg=48&lang=2",
+    "checked": "2026-12-01"
+   }
+  ]
+ },
+ "International Criminal Court — Duterte trial": {
+  "prelims": [
+   {
+    "text": "The Rome Statute was adopted on 17 July 1998 and entered into force on 1 July 2002.",
+    "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/rome-statute-international-criminal-court",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "ICC crimes: genocide, crimes against humanity, war crimes and aggression (Article 5).",
+    "url": "https://legal.un.org/ilc/texts/instruments/english/conventions/7_4_1998.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "It entered into force on deposit of the 60th instrument of ratification.",
+    "url": "https://legal.un.org/avl///////pdf/ha/rsicc/rsicc_e.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "The Philippines' withdrawal from the Rome Statute took effect on 17 March 2019.",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/No%20Volume/38544/A-38544-Philippines-08000002804f4e46.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "text": "A non-party State may accept ICC jurisdiction by a declaration lodged with the Registrar.",
+    "url": "https://legal.un.org/ilc/texts/instruments/english/conventions/7_4_1998.pdf",
+    "checked": "2026-12-01"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Under Article 12(2), the ICC covers crimes on a State Party's territory or by its nationals.",
+    "url": "https://legal.un.org/avl///////pdf/ha/rsicc/rsicc_e.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "The ICC steps in only where national jurisdictions are unable or unwilling to act (complementarity).",
+    "url": "https://documents.un.org/doc/undoc/gen/n18/349/19/pdf/n1834919.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Burundi and the Philippines are the two States that have effectively withdrawn from the Statute.",
+    "url": "https://legal.un.org/avl///////pdf/ha/rsicc/rsicc_e.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "The US informed the UN in 2002 that it does not intend to become a party to the Rome Statute.",
+    "url": "https://treaties.un.org/doc/publication/mtdsg/volume%20ii/chapter%20xviii/xviii-10.en.pdf",
+    "checked": "2026-12-01"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "The ICC President urged universal ratification of the Rome Statute to reduce impunity.",
+    "url": "https://press.un.org/en/2019/ga12210.doc.htm",
+    "checked": "2026-12-01"
+   }
+  ]
  }
 }
