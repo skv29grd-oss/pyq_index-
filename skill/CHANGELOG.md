@@ -2,6 +2,10 @@
 
 Archived copies of every earlier version are in `skill/versions/v<N>_<YYYY-MM-DD>/` (date = day archived).
 
+## v26 — 2026-12-02
+- Sept–Oct 2026 rework: 1 Sep–31 Oct 2026 rows rebuilt in the v24 format, 10 items/day incl. Drishti/Next IAS monthly current affairs (new §7 in SKILL.md, with the selection score).
+- verify.py: `REWORK` window (2026-09-01 to 2026-10-31) — those dates get the v8/v10/v19 checks and the v24 recall check; builder leaves column 13 blank for them.
+
 ## v25 — 2026-11-24
 - verify.py ALLOW adds `rbi.org.in`, `sansad.in`, `imo.org`. SKILL.md already listed rbi.org.in as a source, but verify rejected it, forcing dropped or re-sourced items (17–24 Nov 2026).
 

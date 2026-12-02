@@ -1,6 +1,6 @@
 # Daily CA → PYQ Match (UPSC CSE 2027) — full instructions
 
-Version: **v25** (2026-11-24; v25 = verify allowlist adds rbi.org.in, sansad.in, imo.org; rules marked v8/v9 apply from 31 Oct 2026, v10 from 1 Nov 2026; v11-v17 = corpus coverage updates; v18 = GS Area derived from the Syllabus Tag, corpus coverage moved out of the skill; v19 = PYQ IDs instead of question text from 4 Nov 2026; v20 = V&R syllabus content pool, rows pick facts by ID; v21 = V&R block is fixed syllabus theory only, never news; v22 = Topic Register, weekly High-Probability list, Emerging reserve; v23 = V&R block always carries a link; v24 = from 11 Nov 2026 recall columns are web-verified static material with a link in every bullet, V&R pool and column retired). Current version number lives in `skill/VERSION`; history in `skill/CHANGELOG.md`; every earlier version in `skill/versions/`.
+Version: **v26** (2026-12-02; v26 = Sept–Oct 2026 rebuilt in the v24 format, 10 items/day incl. Drishti/Next IAS monthly CA; verify and builder treat dates 1 Sep–31 Oct 2026 as v24; v25 = verify allowlist adds rbi.org.in, sansad.in, imo.org; rules marked v8/v9 apply from 31 Oct 2026, v10 from 1 Nov 2026; v11-v17 = corpus coverage updates; v18 = GS Area derived from the Syllabus Tag, corpus coverage moved out of the skill; v19 = PYQ IDs instead of question text from 4 Nov 2026; v20 = V&R syllabus content pool, rows pick facts by ID; v21 = V&R block is fixed syllabus theory only, never news; v22 = Topic Register, weekly High-Probability list, Emerging reserve; v23 = V&R block always carries a link; v24 = from 11 Nov 2026 recall columns are web-verified static material with a link in every bullet, V&R pool and column retired). Current version number lives in `skill/VERSION`; history in `skill/CHANGELOG.md`; every earlier version in `skill/versions/`.
 
 Triggered manually by the user ("run today's match", "run it up to today", a newspaper PDF upload, or the skill name). Never schedule it.
 
@@ -199,3 +199,8 @@ Triggered by the user ("continue the V&R pool", "build the V&R pool"), not by a 
 5. End the session with `vr_pool.py status` totals and the lines still below 8.
 
 Run your own scripts with plain `python3`; `-I` only for scripts that read downloaded data.
+
+## 7. Rework of past months (v26)
+- Dates 1 Sep–31 Oct 2026 are rebuilt in the v24 format: 10 items per day (TH paper of that date from Drive + Drishti IAS / Next IAS monthly current-affairs items of that date; web items ≤5), at least 3 Emerging or an `emerging_short` reason, PYQ IDs, Syllabus Tag, link in every recall bullet.
+- Selection for October (old 30/day rows): score = match weight (Direct 3, Thematic/Emerging 2) + 0.6 × distinct PYQ years (max 5) + 1 if Prelims and Mains both asked + source weight (TH p1 2, TH editorial/explainer 1.5, other TH 1, web 0.5); one row per subtopic per day; ≤4 per subject; best 3 Emerging reserved; sports dropped.
+- verify.py and the builder apply the v24 rules to these dates (`REWORK` window in verify.py). Run each day exactly as a daily run (build, verify, recall bank, CSV), replacing that date's old rows in the monthly CSV.

@@ -173,7 +173,7 @@ def first_url(text):
 def vr_text(o):
     """Column 13. v9 rows (with 'vr_topic'): syllabus base only, newspaper rows only.
     Rows written before v9 (no 'vr_topic') keep the old [CA] text from 'vr'."""
-    if o['date'] >= '2026-11-11':      # v24: V&R syllabus column retired; recall bullets carry their own links
+    if o['date'] >= '2026-11-11' or '2026-09-01' <= o['date'] < '2026-11-01':      # v24 (v26: also reworked Sept-Oct rows): V&R syllabus column retired; recall bullets carry their own links
         return ''
     dmy = o['date'][8:10] + '-' + o['date'][5:7] + '-' + o['date'][:4]
     if 'vr_facts' in o:                # v20: enriching facts picked from the V&R pool

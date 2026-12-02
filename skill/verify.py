@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""CA-PYQ VERIFY (v23). Usage: python3 verify.py today_YYYY-MM-DD.json upload_YYYY-MM-DD.csv source.txt [outputs_dir]
+"""CA-PYQ VERIFY (v26). Usage: python3 verify.py today_YYYY-MM-DD.json upload_YYYY-MM-DD.csv source.txt [outputs_dir]
 Run from the folder holding pyq_bank.json (load_pyq.py output).
 Prints OK when every check passes; the untraced-figure list is a review prompt, not a failure."""
 import csv, json, re, sys, glob, os, openpyxl
@@ -19,8 +19,11 @@ ml = wb['Master Log']
 assert [c.value for c in ml[1]] == HEAD
 
 assert len({o['date'] for o in today}) == 1, 'one date per JSON'
-V8 = today[0]['date'] >= '2026-10-31'          # v8 rules apply from 31 Oct 2026
-V19 = today[0]['date'] >= '2026-11-04'         # v20-v22 rules share this cutover (first run under them)
+REWORK = ('2026-09-01', '2026-11-01')            # v26: Sept-Oct 2026 rows were rebuilt in the v24 format (10/day)
+is_rw = lambda d: REWORK[0] <= d < REWORK[1]
+RW = is_rw(today[0]['date'])
+V8 = today[0]['date'] >= '2026-10-31' or RW     # v8 rules apply from 31 Oct 2026 (and reworked dates, v26)
+V19 = today[0]['date'] >= '2026-11-04' or RW         # v20-v22 rules share this cutover (first run under them)
 if V19:                                           # v22: Emerging reserve, at least 3 of the day's rows
     n_em = sum(1 for o in today if o['match'] == 'Emerging')
     short = next((o.get('emerging_short') for o in today if o.get('emerging_short')), '')
@@ -47,6 +50,7 @@ def vr_fact(fid):
 VR_CACHE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'vr_topics.json'), encoding='utf-8'))
 NEWS = ('The Hindu', 'Indian Express')
 V24D = '2026-11-11'                                  # v24: static, web-verified recall with a link in every bullet; V&R column retired
+is24 = lambda d: d >= V24D or is_rw(d)               # v26: reworked Sept-Oct dates follow v24 too
 from urllib.parse import urlparse
 URL_RX = re.compile(r'https://[^\s)\]]+')
 ALLOW = {'prsindia.org', 'un.org', 'who.int', 'worldbank.org', 'imf.org', 'unesco.org', 'ipcc.ch', 'wto.org', 'icj-cij.org', 'oecd.org',
@@ -83,7 +87,7 @@ if V8:
         assert tuple(parts[:3]) in SYL, f'tag not in syllabus.md: {t} -> {parts[:3]}'
         area = 'Essay' if parts[0] == parts[1] else f'{parts[0]} {parts[1]}'   # v18: GS Area = tag Paper + Subject
         assert o.get('gs_area') == area, f'GS Area must be "{area}" (Paper + Subject of the tag), got "{o.get("gs_area")}": {t}'
-        if o['date'] >= V24D:
+        if is24(o['date']):
             check_v24(o, t)
         elif is_news(o) and V19:                     # v20: enriching facts by ID from data/vr_pool.json
             vf = o.get('vr_facts')
@@ -117,7 +121,7 @@ if V8:
 for o in today:
     t = o['topic'][:40]
     assert o['match'] in ('Direct', 'Thematic', 'Emerging'), t
-    if o['date'] < V24D:
+    if not is24(o['date']):
         assert 3 <= len(o['prelims']) <= 5 and 3 <= len(o['mains']) <= 4, t
         assert all(any(m.startswith(g) for g in TAGS) for m in o['mains']), t
         assert all(len(p.split()) <= 22 for p in o['prelims']), t
@@ -143,13 +147,13 @@ for o in today:
     assert len(nl) == 3 and nl[0].startswith('[Prelims 2027]') and nl[1].startswith('[Mains 2027]') and nl[2].startswith('[Link]'), t
     assert all(len(l.split()) <= 35 for l in nl), t
     assert re.search(r'\(GS[1-4],\s*\d{1,2}(\.5)?\)', nl[1]), f'Mains line needs (GSn, marks): {t}'
-    assert len(o['topic'].split()) <= (60 if o['date'] >= V24D else 45), t
+    assert len(o['topic'].split()) <= (60 if is24(o['date']) else 45), t
     if not V8:                                    # legacy rows only
         assert 'vr' in o, f'missing vr: {t}'
     else:
         assert not o.get('vr'), f'v9: merge V&R daily facts into recall, not a vr field: {t}'
 
-V10 = today[0]['date'] >= '2026-11-01'           # v10: full PYQ text, no cap, one Master Log sub-row per PYQ
+V10 = today[0]['date'] >= '2026-11-01' or RW           # v10: full PYQ text, no cap, one Master Log sub-row per PYQ
 PYQ_RX = re.compile(r'^(P 20\d\d|(GS[1-4]|Essay) 20\d\d( \([^)]*\))?): \S')
 if V10:
     n_sub = 0
@@ -176,7 +180,7 @@ if V19:                                           # CSV keeps IDs, never questio
     for r in up[1:]:
         cell = [l for l in r[9].split('\n') if l]
         assert cell == ['No PYQ match in corpus'] or all(ID_RX.match(l) for l in cell), f'v19 CSV must hold PYQ IDs: {r[4][:40]}'
-        if r[11].startswith(NEWS) and r[0] < V24D:               # v23 (retired from 11 Nov 2026, v24): every newspaper V&R block carries a V&R link
+        if r[11].startswith(NEWS) and not is24(r[0]):               # v23 (retired from 11 Nov 2026, v24): every newspaper V&R block carries a V&R link
             assert 'vajiramandravi.com' in r[12], f'v23: V&R block needs a page or search link: {r[4][:40]}'
         if cell != ['No PYQ match in corpus']:
             assert r[7] == ', '.join(sorted({BANK[k]['year'] for k in cell})), f'PYQ Years not derived from IDs: {r[4][:40]}'
