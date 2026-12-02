@@ -2,6 +2,10 @@
 
 Archived copies of every earlier version are in `skill/versions/v<N>_<YYYY-MM-DD>/` (date = day archived).
 
+## v27 — 2026-12-02
+- verify.py ALLOW adds primary international publishers (weforum.org, nasa.gov, unoosa.org, ilo.org, iea.org, irena.org, wipo.int, iaea.org, europa.eu, gov.uk and others).
+- Secondary fallback: up to 3 bullets per row may link to drishtiias.com, nextias.com, thehindu.com, indianexpress.com or visionias.in, so important news-only items are kept (new §8). User request, 2 Dec 2026.
+
 ## v26 — 2026-12-02
 - Sept–Oct 2026 rework: 1 Sep–31 Oct 2026 rows rebuilt in the v24 format, 10 items/day incl. Drishti/Next IAS monthly current affairs (new §7 in SKILL.md, with the selection score).
 - verify.py: `REWORK` window (2026-09-01 to 2026-10-31) — those dates get the v8/v10/v19 checks and the v24 recall check; builder leaves column 13 blank for them.

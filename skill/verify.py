@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""CA-PYQ VERIFY (v26). Usage: python3 verify.py today_YYYY-MM-DD.json upload_YYYY-MM-DD.csv source.txt [outputs_dir]
+"""CA-PYQ VERIFY (v27). Usage: python3 verify.py today_YYYY-MM-DD.json upload_YYYY-MM-DD.csv source.txt [outputs_dir]
 Run from the folder holding pyq_bank.json (load_pyq.py output).
 Prints OK when every check passes; the untraced-figure list is a review prompt, not a failure."""
 import csv, json, re, sys, glob, os, openpyxl
@@ -55,7 +55,15 @@ from urllib.parse import urlparse
 URL_RX = re.compile(r'https://[^\s)\]]+')
 ALLOW = {'prsindia.org', 'un.org', 'who.int', 'worldbank.org', 'imf.org', 'unesco.org', 'ipcc.ch', 'wto.org', 'icj-cij.org', 'oecd.org',
          'fao.org', 'wmo.int', 'unep.org', 'unfccc.int', 'itu.int', 'icao.int', 'constitutionofindia.net', 'ohchr.org', 'iucn.org',
-         'rbi.org.in', 'sansad.in', 'imo.org'}   # v25
+         'rbi.org.in', 'sansad.in', 'imo.org',   # v25
+         'weforum.org', 'nasa.gov', 'esa.int', 'unoosa.org', 'unodc.org', 'unicef.org', 'undp.org', 'unhcr.org', 'ilo.org',
+         'wipo.int', 'iaea.org', 'iea.org', 'irena.org', 'cbd.int', 'cites.org', 'ramsar.org', 'unccd.int', 'gavi.org',
+         'imf.org', 'adb.org', 'aiib.org', 'ndb.int', 'wto.org', 'opcw.org', 'icc-cpi.int', 'state.gov', 'europa.eu',
+         'gov.uk', 'brics.br', 'asean.org', 'saarc-sec.org', 'bimstec.org', 'sco-russia.ru'}   # v27: primary international publishers
+SECONDARY = {'drishtiias.com', 'nextias.com', 'thehindu.com', 'indianexpress.com', 'visionias.in'}   # v27 fallback, max 3 bullets per row
+def is_secondary(u):
+    h = (urlparse(u).hostname or '').lower()
+    return any(h == a or h.endswith('.' + a) for a in SECONDARY)
 def host_ok(u):
     h = (urlparse(u).hostname or '').lower()
     return h.endswith(('.gov.in', '.nic.in')) or h in ALLOW or any(h.endswith('.' + a) for a in ALLOW)
@@ -64,9 +72,12 @@ def check_v24(o, t):
     assert not o.get('vr_facts') and not o.get('vr_topic') and not o.get('vr'), f'v24: no V&R fields: {t}'
     assert 4 <= len(o['prelims']) <= 6 and 4 <= len(o['mains']) <= 6, f'v24: 4-6 Prelims and 4-6 Mains bullets: {t}'
     assert 'Why it matters:' in o['topic'] and len(o['topic'].split()) <= 60, f'v24: topic = news hook + "Why it matters:", <=60 words: {t}'
+    n_sec = 0
     for b in o['prelims'] + o['mains']:
         us = URL_RX.findall(b)
-        assert us and all(host_ok(u) for u in us), f'v24: every recall bullet needs a link on an authentic domain: {t} -> {b[:50]}'
+        assert us and all(host_ok(u) or is_secondary(u) for u in us), f'v24: every recall bullet needs a link on an authentic domain: {t} -> {b[:50]}'
+        n_sec += not all(host_ok(u) for u in us)
+    assert n_sec <= 3, f'v27: at most 3 bullets per row may rest on a secondary source (Drishti/Next IAS/TH/IE/Vision): {t}'
     assert all(len(URL_RX.sub('', p).split()) <= 25 for p in o['prelims']), f'v24: Prelims bullet <=25 words: {t}'
     assert all(m.startswith(TAGS24) and len(URL_RX.sub('', m).split()) <= 30 for m in o['mains']), f'v24: Mains bullet starts with a v24 tag, <=30 words: {t}'
     assert any(m.startswith(('[Way forward]', '[Counterpoint]')) for m in o['mains']), t
