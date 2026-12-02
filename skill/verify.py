@@ -236,6 +236,12 @@ for f in glob.glob(os.path.join(OUT, 'CA-PYQ Match Log 20??-??.xlsx')):
     ym = f[-12:-5]
     m = openpyxl.load_workbook(f, read_only=True)['Master Log']
     assert all(str(r[0])[:7] == ym for r in m.iter_rows(min_row=2, values_only=True) if r[0]), f'mixed months in {f}'
+# v28: every syllabus-base entry valid; Topic Register shows it for each subtopic that has one
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import syllabus_base as SB
+_sbn = SB.names()
+for _s, _e in SB.load().items():
+    SB.validate(_s, _e, _sbn)
 tr = wb['Topic Register']                       # v22: one row per tag; today's tagged items listed with today's date
 reg = {(r[1], r[2]): r for r in tr.iter_rows(min_row=2, values_only=True) if r[1] and r[2]}
 assert len(reg) == tr.max_row - 1 or tr.max_row == 2, 'Topic Register: one row per syllabus subtopic'

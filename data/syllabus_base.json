@@ -1,0 +1,72 @@
+{
+ "UNSC reform — veto and permanent membership": {
+  "static": [
+   {
+    "text": "Art. 23: the UNSC has 15 members — five permanent (China, France, Russia, UK, US) and ten non-permanent elected for two-year terms.",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-5"
+   },
+   {
+    "text": "Art. 24: members confer on the UNSC primary responsibility for maintaining international peace and security; Art. 25 makes its decisions binding.",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-5"
+   },
+   {
+    "text": "Art. 27: procedural decisions need any nine votes; all other decisions need nine including the concurring votes of the permanent members — the veto.",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-5"
+   },
+   {
+    "text": "Art. 108: Charter amendments need two-thirds of the General Assembly and ratification by two-thirds of members, including all five permanent members.",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-18"
+   },
+   {
+    "text": "Non-permanent members are elected by the General Assembly by a two-thirds majority, five each year.",
+    "url": "https://www.un.org/securitycouncil/content/current-members"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Uniting for Peace — GA resolution 377 (V), 3 Nov 1950: if the Council fails to act for lack of P5 unanimity, the Assembly considers the matter immediately.",
+    "url": "https://www.un.org/unispal/document/uniting-for-peace-ga-resolution-03nov1950/"
+   },
+   {
+    "text": "Veto Initiative — A/RES/76/262 (26 Apr 2022): a standing mandate for a General Assembly debate whenever a veto is cast in the Council.",
+    "url": "https://digitallibrary.un.org/record/3971417"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Quote]",
+    "text": "Hammarskjöld (1954): the UN 'was not created in order to bring us to heaven, but in order to save us from hell'.",
+    "url": "https://ask.un.org/faq/14623"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The first-ever Assembly debate under resolution 76/262 followed a veto by China and Russia, showing veto accountability in action.",
+    "url": "https://press.un.org/en/node/317492"
+   },
+   {
+    "tag": "[Report]",
+    "text": "India told the IGN that reform must expand both permanent and non-permanent categories.",
+    "url": "https://www.indembkathmandu.gov.in/media-detail/935"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Four blocs on a grid: G4 (new permanent seats), Uniting for Consensus (non-permanent only), African Union (2 permanent with veto), P5 (status quo)."
+   }
+  ],
+  "links": {
+   "register": [
+    "UN Security Council — India's 2028-29 non-permanent seat bid",
+    "WTO World Trade Report 2026 — future of multilateral trade",
+    "BRICS — New Delhi Summit 2026",
+    "SCO — membership and India"
+   ],
+   "papers": [
+    "GS2: reformed multilateralism and India's foreign policy",
+    "GS4: legitimacy and fairness in global institutions",
+    "Essay: a multipolar world needs multilateral institutions"
+   ]
+  },
+  "trap": "Procedural votes (Art. 27(2)) carry no veto; an abstention by a permanent member is not treated as a veto in practice; membership change needs an Art. 108 amendment, not a GA resolution.",
+  "checked": "2026-12-02"
+ }
+}

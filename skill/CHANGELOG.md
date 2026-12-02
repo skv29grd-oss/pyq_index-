@@ -2,6 +2,9 @@
 
 Archived copies of every earlier version are in `skill/versions/v<N>_<YYYY-MM-DD>/` (date = day archived).
 
+## v28 — 2026-12-02
+- New `skill/syllabus_base.py` + `data/syllabus_base.json`: static, exam-ready block per subtopic (static core, exact terms, exam ammunition, cross-links, Prelims trap). Builder fills the Topic Register's last column from it (header renamed); verify validates every entry. New §9. User request, 2 Dec 2026.
+
 ## v27 — 2026-12-02
 - verify.py ALLOW adds primary international publishers (weforum.org, nasa.gov, unoosa.org, ilo.org, iea.org, irena.org, wipo.int, iaea.org, europa.eu, gov.uk and others).
 - Secondary fallback: up to 3 bullets per row may link to drishtiias.com, nextias.com, thehindu.com, indianexpress.com or visionias.in, so important news-only items are kept (new §8). User request, 2 Dec 2026.

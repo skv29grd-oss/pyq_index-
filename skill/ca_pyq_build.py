@@ -19,7 +19,9 @@ TODAY.json = list of objects: date, topic, source, gs_area, tag, pyq_ids [list o
 Writes the formatted workbook (all days, locked design: Calibri 12 everywhere) and a Drive-safe CSV
 of today's rows only. This script is the single source of truth for the look — never hand-format.
 """
-import argparse, csv, json, math, re
+import argparse, csv, json, math, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import syllabus_base as SB   # v28
 from collections import Counter, OrderedDict
 from datetime import datetime, timedelta
 from openpyxl import Workbook
@@ -404,17 +406,18 @@ def build(rows, out_xlsx, all_rows=None):
     # ---------- Sheet 3: Topic Register (v22): one row per syllabus subtopic, all months ----------
     reg = topic_register(all_rows if all_rows is not None else rows)
     wt = wb.create_sheet('Topic Register')
-    tw = {'A': 8, 'B': 30, 'C': 34, 'D': 11, 'E': 22, 'F': 14, 'G': 16, 'H': 62, 'I': 55, 'J': 58, 'K': 55}
+    tw = {'A': 8, 'B': 30, 'C': 34, 'D': 11, 'E': 22, 'F': 14, 'G': 16, 'H': 62, 'I': 55, 'J': 58, 'K': 70}
     for col, w in tw.items():
         wt.column_dimensions[col].width = w
     header_row(wt, 1, ['Score', 'Subtopic', 'Syllabus (Paper \u203a Subject \u203a Topic)', 'Best match', 'PYQ years (all items)',
                        'PYQ papers', 'CA dates', 'CA items (newest first)', 'Latest Prelims recall', 'Latest Mains recall',
-                       'Syllabus base (V&R, latest)'])
+                       'Syllabus base (static core, terms, exam ammunition, cross-links, trap)'])
+    SBASE = SB.load()                    # v28
     for e in reg:
         lt = e['items'][0]
         vals = [e['score'], e['sub'], e['line'], e['best'], ', '.join(e['yrs']) or '\u2014', ' + '.join(e['paps']) or '\u2014',
                 ', '.join(nice_date(d)[:6] for d in e['dates']),
-                '\n'.join(f"{nice_date(x[0])[:6]} \u00b7 {x[2]} \u00b7 {x[3]}" for x in e['items']), lt[4], lt[5], e['vr']]
+                '\n'.join(f"{nice_date(x[0])[:6]} \u00b7 {x[2]} \u00b7 {x[3]}" for x in e['items']), lt[4], lt[5], SB.render(e['sub'], SBASE) or e['vr']]
         wt.append(vals)
         i = wt.max_row
         for j in range(1, 12):
