@@ -5078,29 +5078,29 @@
  "India-France space cooperation — TRISHNA": {
   "prelims": [
    {
+    "text": "Megha-Tropiques studies the water cycle in the tropical atmosphere; the ISRO-CNES MoU was signed in May 2001.",
+    "url": "https://archive.pib.gov.in/archive/releases98/lyr2001/rmay2001/10052001/r100520013.html",
+    "checked": "2026-11-23"
+   },
+   {
     "text": "TRISHNA (Thermal Infra-Red Imaging Satellite for High-resolution Natural resource Assessment) is a joint ISRO-CNES mission.",
     "url": "https://www.isro.gov.in/TRISHNA_Mission.html",
-    "checked": "2026-11-23"
+    "checked": "2026-12-02"
    },
    {
     "text": "CNES provides TRISHNA's thermal infrared payload, a four-channel long-wave infrared imaging sensor.",
     "url": "https://www.isro.gov.in/TRISHNA_Mission.html",
-    "checked": "2026-11-23"
+    "checked": "2026-12-02"
    },
    {
     "text": "TRISHNA will offer 60 m spatial resolution with a 3-day revisit at the equator, for 5 years with a possible 2-year extension.",
     "url": "https://www.isro.gov.in/media_isro/pdf/Highlights/Flyer_Trishna_Workshop300724.pdf",
-    "checked": "2026-11-23"
+    "checked": "2026-12-02"
    },
    {
     "text": "Joint ISRO-CNES satellites Megha-Tropiques and SARAL were launched on PSLV-C18 (2011) and PSLV-C20 (2013).",
     "url": "https://www.isro.gov.in/france-and-italy.html",
-    "checked": "2026-11-23"
-   },
-   {
-    "text": "Megha-Tropiques studies the water cycle in the tropical atmosphere; the ISRO-CNES MoU was signed in May 2001.",
-    "url": "https://archive.pib.gov.in/archive/releases98/lyr2001/rmay2001/10052001/r100520013.html",
-    "checked": "2026-11-23"
+    "checked": "2026-12-02"
    }
   ],
   "mains": [
@@ -5108,25 +5108,25 @@
     "tag": "[Provision]",
     "text": "India-France Joint Vision for Space Cooperation (March 2018) covers climate monitoring, TRISHNA and space situational awareness.",
     "url": "https://mea.gov.in/bilateral-documents.htm?dtl%2F29597%2FIndiaFrance_Joint_Vision_for_Space_Cooperation_New_Delhi_10_March_2018=",
-    "checked": "2026-11-23"
+    "checked": "2026-12-02"
    },
    {
     "tag": "[Example]",
     "text": "TRISHNA will monitor crop water stress, irrigation needs, water resources, urban ecosystems and glaciers.",
     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2276117&reg=3&lang=1",
-    "checked": "2026-11-23"
+    "checked": "2026-12-02"
    },
    {
     "tag": "[Example]",
     "text": "Cooperation includes NavIC ground station development in France and French support for Gaganyaan.",
     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2258715&reg=3&lang=1",
-    "checked": "2026-11-23"
+    "checked": "2026-12-02"
    },
    {
     "tag": "[Way forward]",
     "text": "India and France commemorated 50 years of space cooperation with joint stamps; expand into earth observation, launch and exploration.",
     "url": "https://www.isro.gov.in/france-and-italy.html",
-    "checked": "2026-11-23"
+    "checked": "2026-12-02"
    }
   ]
  },
@@ -7566,6 +7566,11 @@
  "Electoral rolls — SIR, Form 7 deletions": {
   "prelims": [
    {
+    "text": "Article 327 lets Parliament legislate on elections, expressly subject to the Constitution, including Article 324.",
+    "url": "https://www.eci.gov.in/eci/public/api/document?id=17370",
+    "checked": "2026-12-02"
+   },
+   {
     "text": "RP Act, 1950 section 21: rolls are prepared by a qualifying date and revised before general elections and bye-elections.",
     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2006/bill105_20070926105_representatiin_of_people_act_1950.pdf",
     "checked": "2026-12-02"
@@ -7584,24 +7589,19 @@
     "text": "Article 324(1): Election Commission superintends, directs and controls electoral rolls and elections to Parliament, State legislatures, and the offices of President and Vice-President.",
     "url": "https://www.constitutionofindia.net/articles/article-324-superintendence-direction-and-control-of-elections-to-be-vested-in-an-election-commission/",
     "checked": "2026-12-02"
-   },
-   {
-    "text": "Article 327 lets Parliament legislate on elections, expressly subject to the Constitution, including Article 324.",
-    "url": "https://www.eci.gov.in/eci/public/api/document?id=17370",
-    "checked": "2026-12-02"
    }
   ],
   "mains": [
    {
-    "tag": "[Provision]",
-    "text": "Section 21(3) RP Act, 1950 lets the Commission, for recorded reasons, order a special revision of any constituency or part of it.",
-    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2006/bill105_20070926105_representatiin_of_people_act_1950.pdf",
-    "checked": "2026-12-02"
-   },
-   {
     "tag": "[Judgment]",
     "text": "Supreme Court: Article 324 operates in areas left unoccupied by legislation; its words are of the broadest amplitude.",
     "url": "https://www.eci.gov.in/eci/public/api/document?id=17433",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Section 21(3) RP Act, 1950 lets the Commission, for recorded reasons, order a special revision of any constituency or part of it.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2006/bill105_20070926105_representatiin_of_people_act_1950.pdf",
     "checked": "2026-12-02"
    },
    {
@@ -9915,6 +9915,11 @@
  "El Niño — monsoon and preparedness": {
   "prelims": [
    {
+    "text": "The previous El Niño developed in 2023.",
+    "url": "https://newsonair.gov.in/el-nino-expected-to-strengthen-further-during-southwest-monsoon-season-imd/",
+    "checked": "2026-12-02"
+   },
+   {
     "text": "IMD's second-stage forecast predicted below-normal monsoon rainfall for June to September 2026.",
     "url": "https://newsonair.gov.in/el-nino-expected-to-strengthen-further-during-southwest-monsoon-season-imd/",
     "checked": "2026-12-02"
@@ -9930,21 +9935,32 @@
     "checked": "2026-12-02"
    },
    {
-    "text": "The previous El Niño developed in 2023.",
-    "url": "https://newsonair.gov.in/el-nino-expected-to-strengthen-further-during-southwest-monsoon-season-imd/",
+    "text": "El Niño and La Niña are opposite phases of ENSO in the central and eastern equatorial Pacific.",
+    "url": "https://wmo.int/themes/el-nino-la-nina-phenomena",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "El Niño usually means warmer-than-normal Pacific waters when easterly trade winds weaken.",
+    "url": "https://wmo.int/themes/el-nino-la-nina-phenomena",
     "checked": "2026-12-02"
    }
   ],
   "mains": [
    {
-    "tag": "[Example]",
-    "text": "A neutral IOD means it is unlikely to offset El Niño's drying effect this year.",
-    "url": "https://newsonair.gov.in/el-nino-expected-to-strengthen-further-during-southwest-monsoon-season-imd/",
+    "tag": "[Provision]",
+    "text": "The Heat-Health Action Plan is a chapter of each SAPCCHH, with district and city-level plans.",
+    "url": "https://ncdc.mohfw.gov.in/uploads/pdf/1.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf",
     "checked": "2026-12-02"
    },
    {
     "tag": "[Way forward]",
-    "text": "Use IMD long-range forecasts to plan contingency crops, water storage and heat action.",
+    "text": "Train facility and field staff on seasonal climate-sensitive diseases before seasonal peaks.",
+    "url": "https://ncdc.mohfw.gov.in/uploads/pdf/1-NPCCHH-PIP%20Guidance%20document%202026-27%20%202027-28.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "A neutral IOD means it is unlikely to offset El Niño's drying effect this year.",
     "url": "https://newsonair.gov.in/el-nino-expected-to-strengthen-further-during-southwest-monsoon-season-imd/",
     "checked": "2026-12-02"
    },
@@ -9961,15 +9977,9 @@
     "checked": "2026-12-02"
    },
    {
-    "tag": "[Provision]",
-    "text": "The Heat-Health Action Plan is a chapter of each SAPCCHH, with district and city-level plans.",
-    "url": "https://ncdc.mohfw.gov.in/uploads/pdf/1.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf",
-    "checked": "2026-12-02"
-   },
-   {
     "tag": "[Way forward]",
-    "text": "Train facility and field staff on seasonal climate-sensitive diseases before seasonal peaks.",
-    "url": "https://ncdc.mohfw.gov.in/uploads/pdf/1-NPCCHH-PIP%20Guidance%20document%202026-27%20%202027-28.pdf",
+    "text": "Use IMD long-range forecasts to plan contingency crops, water storage and heat action.",
+    "url": "https://newsonair.gov.in/el-nino-expected-to-strengthen-further-during-southwest-monsoon-season-imd/",
     "checked": "2026-12-02"
    }
   ]
@@ -10055,12 +10065,6 @@
   "mains": [
    {
     "tag": "[Provision]",
-    "text": "Article 324(2) lets the President fix the number of Election Commissioners, subject to parliamentary law.",
-    "url": "https://www.constitutionofindia.net/articles/article-324-superintendence-direction-and-control-of-elections-to-be-vested-in-an-election-commission/",
-    "checked": "2026-12-02"
-   },
-   {
-    "tag": "[Provision]",
     "text": "Election Commissioners can be removed only on the recommendation of the CEC.",
     "url": "https://prsindia.org/billtrack/prs-products/prs-bill-summary-4256",
     "checked": "2026-12-02"
@@ -10069,6 +10073,12 @@
     "tag": "[Provision]",
     "text": "The CEC and other Election Commissioners Act, 2023 governs appointment, conditions of service and term of office.",
     "url": "https://www.indiacode.nic.in/handle/123456789/19721?locale=en",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Article 324(2) lets the President fix the number of Election Commissioners, subject to parliamentary law.",
+    "url": "https://www.constitutionofindia.net/articles/article-324-superintendence-direction-and-control-of-elections-to-be-vested-in-an-election-commission/",
     "checked": "2026-12-02"
    },
    {
@@ -16774,6 +16784,11 @@
  "Data protection — DPDP Act 2023 and Rules 2025": {
   "prelims": [
    {
+    "text": "Children's data needs verifiable consent from a parent or lawful guardian.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf",
+    "checked": "2026-12-02"
+   },
+   {
     "text": "The DPDP Act was enacted on 11 August 2023; the Rules were notified on 14 November 2025.",
     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf",
     "checked": "2026-12-02"
@@ -16790,11 +16805,6 @@
    },
    {
     "text": "Appeals against Board decisions lie to TDSAT.",
-    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf",
-    "checked": "2026-12-02"
-   },
-   {
-    "text": "Children's data needs verifiable consent from a parent or lawful guardian.",
     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf",
     "checked": "2026-12-02"
    }
@@ -19353,6 +19363,1553 @@
     "tag": "[Way forward]",
     "text": "Extend conservation to the lake bund, irrigation channels and smaller temples around the site.",
     "url": "https://whc.unesco.org/en/decisions/7931",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Internet shutdowns — Telecom Suspension Rules 2024": {
+  "prelims": [
+   {
+    "text": "The Telecommunications (Temporary Suspension of Services) Rules, 2024 were notified on 22 November 2024.",
+    "url": "https://eservices.dot.gov.in/sites/default/files/circular-notifications/temporary-suspension-of-services-rules-2024.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The Rules are made under Section 20(2)(b) and 20(4) of the Telecommunications Act, 2023.",
+    "url": "https://eservices.dot.gov.in/sites/default/files/circular-notifications/temporary-suspension-of-services-rules-2024.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "A suspension order must be limited to a defined area, service type and a duration not exceeding 15 days.",
+    "url": "https://eservices.dot.gov.in/sites/default/files/circular-notifications/temporary-suspension-of-services-rules-2024.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Orders by an authorised Joint Secretary-level officer lapse unless the competent authority confirms them within 24 hours.",
+    "url": "https://eservices.dot.gov.in/sites/default/files/circular-notifications/temporary-suspension-of-services-rules-2024.pdf",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Union or State Home Secretaries order suspensions with written reasons; every order must be published.",
+    "url": "https://eservices.dot.gov.in/sites/default/files/circular-notifications/temporary-suspension-of-services-rules-2024.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "A review committee led by the Cabinet Secretary or Chief Secretary meets within five days and can set aside orders.",
+    "url": "https://eservices.dot.gov.in/sites/default/files/circular-notifications/temporary-suspension-of-services-rules-2024.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "Anuradha Bhasin (2020) held suspensions must be proportionate and necessary, with less intrusive alternatives assessed.",
+    "url": "https://prsindia.org/billtrack/prs-products/rules-and-regulations-review-1732267200",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "PRS notes review committees are executive-only and their findings need not be published.",
+    "url": "https://prsindia.org/billtrack/prs-products/rules-and-regulations-review-1732267200",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "A 2021 Standing Committee urged public-emergency criteria, non-official review members and a public database of suspensions.",
+    "url": "https://prsindia.org/billtrack/prs-products/rules-and-regulations-review-1732267200",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Rupee — RBI special dollar window for oil companies": {
+  "prelims": [
+   {
+    "text": "RBI announced on 10 October 2026 a special window for public sector oil marketing companies to meet dollar needs.",
+    "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63784",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "RBI sells dollars to IOCL, HPCL and BPCL through designated banks to meet their entire daily requirements.",
+    "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63784",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The window opened on 12 October 2026 and stays until further notice.",
+    "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63784",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "RBI said the decision followed an assessment of current market conditions.",
+    "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63784",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Earlier in 2026, RBI offered concessional swaps for FCNR(B) deposits, OFCBs and ECBs to strengthen the balance of payments.",
+    "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63198",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Till 17 July 2026, the swap windows mobilised $20,718 million, including $17,406 million in FCNR(B) deposits.",
+    "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63198",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "RBI closed the FCNR(B) swap after deposits mobilised till 31 August 2026, citing an encouraging response.",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63378",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "RBI kept the ECB and OFCB swap window open till 31 December 2026 to support capital inflows.",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63378",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "E-waste — E-Waste (Management) Rules 2022 and EPR": {
+  "prelims": [
+   {
+    "text": "The E-Waste (Management) Rules, 2022 were notified in November 2022 and took effect on 1 April 2023.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2040028",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Manufacturers, producers, refurbishers and recyclers must register on the CPCB EPR portal.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2102701",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "As of 9 February 2025, 322 registered recyclers had about 22.09 lakh MT annual processing capacity.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2102701",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Rule 10(1) requires States to earmark industrial space for e-waste dismantling and recycling.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2102701",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "The 2022 Rules introduce environmental compensation, verification and audit under an improved EPR regime.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2040028",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Dismantling and recycling units need authorisation from State Pollution Control Boards or Committees.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2040028",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "The Government has no estimate of the share of e-waste handled by the informal sector.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2040028",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Bring the informal sector into the formal sector and promote a circular economy, as the Rules aim.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2102701",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Ex-Agniveers — State recruitment exemptions": {
+  "prelims": [
+   {
+    "text": "The Union Cabinet cleared the Agnipath scheme on 14 June 2022; Agniveers serve four years under the Service Acts.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1833747",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Eligible age for Agniveers is 17.5 to 21 years.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1833747",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Up to 25% of each batch can enter the regular cadre for at least 15 more years.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1833747",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "On exit, Agniveers get a tax-exempt Seva Nidhi of about ₹11.71 lakh.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1833747",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "Pay rises from ₹30,000 a month in year one to ₹40,000 in year four; 30% goes to a corpus matched by government.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1833747",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The scheme aimed to cut the average age of the armed forces by about four to five years.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1833747",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Agniveers get no gratuity or pension on exit.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1833747",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Use the first-batch review to calibrate retention and resettlement before the 75% who exit return to civil life.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1833747",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Aviation security — Anti-Hijacking Act 2016 and NIA": {
+  "prelims": [
+   {
+    "text": "The Anti-Hijacking Act, 2016 (Act 30 of 2016) received assent on 13 May 2016.",
+    "url": "https://lddashboard.legislative.gov.in/sites/default/files/A2016-30_3.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "An aircraft is in service from pre-flight preparation until 24 hours after landing.",
+    "url": "https://lddashboard.legislative.gov.in/sites/default/files/A2016-30_3.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Hijacking causing death of a hostage, security personnel or uninvolved person is punishable with death.",
+    "url": "https://lddashboard.legislative.gov.in/sites/default/files/A2016-30_3.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The Act repealed the Anti-Hijacking Act, 1982.",
+    "url": "https://prsindia.org/billtrack/the-anti-hijacking-bill-2014",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Section 7 gives extraterritorial jurisdiction, including offences involving Indian citizens or Indian-registered aircraft.",
+    "url": "https://lddashboard.legislative.gov.in/sites/default/files/A2016-30_3.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "The Centre may empower NIA officers; NIA Special Courts act as Designated Courts with day-to-day trials.",
+    "url": "https://lddashboard.legislative.gov.in/sites/default/files/A2016-30_3.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Prosecution needs prior Central Government sanction; hijacking cannot be treated as a political offence for extradition.",
+    "url": "https://prsindia.org/billtrack/the-anti-hijacking-bill-2014",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "The Act presumes guilt where arms are recovered or crew intimidation is shown, and restricts bail.",
+    "url": "https://prsindia.org/billtrack/the-anti-hijacking-bill-2014",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "International criminal justice — ICTR, ICC and Navi Pillay": {
+  "prelims": [
+   {
+    "text": "Navi Pillay was an ICTR judge (1995-1999) and its President (1999-2003).",
+    "url": "https://weforum.org/people/navi-pillay",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "She served as a judge of the International Criminal Court, The Hague, from 2003 to 2008.",
+    "url": "https://weforum.org/people/navi-pillay",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Security Council resolution 955 created the ICTR on 8 November 1994 under Chapter VII.",
+    "url": "https://legal.un.org/avl/ha/ictr/ictr.html",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The ICTR sat at Arusha, Tanzania, with jurisdiction over crimes committed in 1994.",
+    "url": "https://legal.un.org/avl/ha/ictr/ictr.html",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Judgment]",
+    "text": "Akayesu (2 September 1998) held sexual assault can be genocide when committed with intent to destroy a group.",
+    "url": "https://legal.un.org/avl/ha/ictr/ictr.html",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Akayesu was the first time an international tribunal interpreted the Genocide Convention's definition.",
+    "url": "https://legal.un.org/avl/ha/ictr/ictr.html",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Pillay also co-founded the women's rights group Equality Now.",
+    "url": "https://weforum.org/people/navi-pillay",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "India is not a party to the Rome Statute, which set up the ICC.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/12-10-2026",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "UAPA — bail, vague offences and reform": {
+  "prelims": [
+   {
+    "text": "UAPA 1967 section 3(1): Centre may declare an association unlawful by notification in the Official Gazette.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1470/3/A1967-37.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Section 4: Centre must refer the notification to the UAPA Tribunal within thirty days; the Tribunal decides within six months.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1470/3/A1967-37.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Section 3(3): the notification has no effect until the Tribunal confirms it, except where immediate effect is directed for reasons stated in writing.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1470/3/A1967-37.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Section 6: a confirmed notification stays in force for five years from the date it becomes effective.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1470/3/A1967-37.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Section 13(1): taking part in or abetting unlawful activity is punishable with imprisonment up to seven years and fine.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1470/3/A1967-37.pdf",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Section 6(2) lets the Centre cancel a notification any time, on its own motion or on an aggrieved person's application, whether or not the Tribunal confirmed it.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1470/3/A1967-37.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Section 3(2) requires grounds in the notification but does not require disclosure of facts the Centre considers against public interest.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1470/3/A1967-37.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Where privilege is claimed the Tribunal itself examines the material without disclosing it to the association, limiting the association's ability to contest the grounds.",
+    "url": "https://www.mha.gov.in/sites/default/files/2024-09/OrderJKPL_13092024.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Ensure timely Tribunal adjudication within the six-month limit and reasoned review of renewals so bans stay proportionate.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1470/3/A1967-37.pdf",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Pulses — Mission for Aatmanirbharta in Pulses": {
+  "prelims": [
+   {
+    "text": "The Mission for Aatmanirbharta in Pulses was launched on 11 October 2025 with ₹11,440 crore for 2025-26 to 2030-31.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151113&NoteId=151113&ModuleId=16&reg=6&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Targets for 2030-31: about 350 lakh tonnes output, 1,130 kg/ha yield and 310 lakh hectares area.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151113&NoteId=151113&ModuleId=16&reg=6&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "NAFED and NCCF procure Tur, Urad and Masoor for four years, 2025-26 to 2028-29.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151113&NoteId=151113&ModuleId=16&reg=6&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The Mission plans 1,000 processing units; 528 were allocated in the first phase.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151113&NoteId=151113&ModuleId=16&reg=6&lang=1",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "Pulses output rose from 256.83 lakh tonnes in 2024-25 to 274.09 lakh tonnes in 2025-26.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151113&NoteId=151113&ModuleId=16&reg=6&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Pulses imports fell 31.52%, from ₹46,427.60 crore to ₹31,793.59 crore.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151113&NoteId=151113&ModuleId=16&reg=6&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Scheme]",
+    "text": "The Mission plans 87.5 lakh free seed kits and 126 lakh quintals of certified seed over six years.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151113&NoteId=151113&ModuleId=16&reg=6&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Yield rose only from 926 to 957 kg/ha, far below the 1,130 kg/ha target.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151113&NoteId=151113&ModuleId=16&reg=6&lang=1",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "TB Mukt Bharat — JOSH teams of youth volunteers": {
+  "prelims": [
+   {
+    "text": "JOSH Teams were launched on 8 October 2026 at Bharat Mandapam, New Delhi.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320653&reg=48&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The first phase covers 55 districts across 11 States and UTs.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320653&reg=48&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Each team has five MY Bharat volunteers and five NCC cadets, led by a Class-I officer.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320653&reg=48&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "India's TB incidence fell 21%, against a 12% global decline, per WHO.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320653&reg=48&lang=1",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "TB treatment coverage in India is 92%, against 78% globally.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320653&reg=48&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "67,933 Panchayats across 697 districts were recognised as TB Mukt in 2026.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320653&reg=48&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The launch mobilised 6,347 squads with 31,429 MY Bharat volunteers and 26,794 NCC cadets.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320653&reg=48&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "The initiative will expand nationwide; all 804 districts joined the launch virtually.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320653&reg=48&lang=1",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Katchatheevu — 1974 maritime boundary agreement": {
+  "prelims": [
+   {
+    "text": "The India-Sri Lanka Agreement on the Boundary in Historic Waters was signed on 26 and 28 June 1974.",
+    "url": "https://www.un.org/Depts/los/LEGISLATIONANDTREATIES/PDFFILES/TREATIES/LKA-IND1974BW.PDF",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Article 4 gives each country sovereignty over waters and islands on its side of the boundary.",
+    "url": "https://www.un.org/Depts/los/LEGISLATIONANDTREATIES/PDFFILES/TREATIES/LKA-IND1974BW.PDF",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Article 5 lets Indian fishermen and pilgrims visit Kachchativu as hitherto, without travel documents or visas.",
+    "url": "https://www.un.org/Depts/los/LEGISLATIONANDTREATIES/PDFFILES/TREATIES/LKA-IND1974BW.PDF",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Article 6 preserves the traditional rights of each country's vessels in the other's waters.",
+    "url": "https://www.un.org/Depts/los/LEGISLATIONANDTREATIES/PDFFILES/TREATIES/LKA-IND1974BW.PDF",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "The 1974 agreement fixed the maritime boundary in Palk Bay through positions set out in Article 1.",
+    "url": "https://www.un.org/Depts/los/LEGISLATIONANDTREATIES/PDFFILES/TREATIES/LKA-IND1974BW.PDF",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "The 1976 agreement barred fishing vessels of either country from the other's waters without permission.",
+    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/katchatheevu-island-1/print_manually",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "In 2013 the Union government said retrieval did not arise as no Indian territory was ceded.",
+    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/katchatheevu-island-1/print_manually",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Tamil Nadu leaders have suggested a lease in perpetuity for the island.",
+    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/katchatheevu-island-1/print_manually",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Retail inflation — September 2026 CPI print": {
+  "prelims": [
+   {
+    "text": "MPC mandate is CPI (combined) inflation of 4% with a 6% upper and 2% lower tolerance bound.",
+    "url": "https://www.rbi.org.in/commonman/english/scripts/PressReleases.aspx?Id=3249",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Section 45ZA, RBI Act 1934: Centre, with RBI, fixes the inflation target; 2016 notification set 4%, upper tolerance 6%, lower 2%.",
+    "url": "https://www.pib.gov.in/newsite/printrelease.aspx?relid=151264&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "MPC has six members: three from RBI including the Governor as ex-officio Chairperson, and three appointed by the Centre on a Search-cum-Selection Committee's recommendation.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=148405&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "MPC fixes the benchmark policy rate (repo rate) needed to contain inflation within the target; provisions came into force on 27 June 2016.",
+    "url": "https://www.pib.gov.in/newsite/printrelease.aspx?relid=151264&reg=48&lang=2",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "The statutory framework makes price stability the objective while keeping in mind growth; the MPC uses the repo rate as its instrument.",
+    "url": "https://www.pib.gov.in/newsite/printrelease.aspx?relid=151264&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Inflation outside the tolerance band for three consecutive quarters is considered a failure under the flexible inflation-targeting framework.",
+    "url": "https://prsindia.org/policy/report-summaries/review-of-monetary-policy-framework-by-rbi",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Average inflation fell from 6.8% in 2012-16 to 4.9% since the framework began; headline stayed within 2-6% three-fourths of the time in the first review period.",
+    "url": "https://prsindia.org/policy/report-summaries/review-of-monetary-policy-framework-by-rbi",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Arguments exist to drop food and fuel from the target as they are volatile and respond weakly to monetary policy; all targeters except Uganda use headline inflation.",
+    "url": "https://prsindia.org/policy/report-summaries/review-of-monetary-policy-framework-by-rbi",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Reservation ceiling — Karnataka SC/ST quota Act struck down": {
+  "prelims": [
+   {
+    "text": "Article 31B protects laws placed in the Ninth Schedule from challenge as violating fundamental rights; the 76th Amendment (1994) added Tamil Nadu's 69% reservation Act.",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/f3b4ae82cc697454c66a98b610225f34.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Indra Sawhney (16 November 1992) held total reservations under Article 16(4) should not exceed 50%.",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/f3b4ae82cc697454c66a98b610225f34.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Articles 15(6) and 16(6), inserted by the 103rd Amendment (2019), give EWS 10% reservation outside the 50% limit on Articles 15(4) and 16(4).",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1806158&reg=3&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Maratha reservation case (5 May 2021): the Supreme Court held the 50% limit crossable only in extraordinary circumstances backed by quantifiable, contemporaneous data.",
+    "url": "https://api.sci.gov.in/supremecourt/2019/23618/23618_2019_35_1501_27992_Judgement_05-May-2021.pdf",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "Karnataka Act 1 of 2023 recites that the Government was satisfied of extraordinary circumstances to raise SC and ST quotas above 15% and 3%.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/19594/1/01_of_2023_(e)_sc_&_st.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "Indra Sawhney (1992) fixed the 50% ceiling; the Maratha ruling (2021) refused to exceed it without extraordinary circumstances and data.",
+    "url": "https://api.sci.gov.in/supremecourt/2019/23618/23618_2019_35_1501_27992_Judgement_05-May-2021.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "The Union told Parliament in 2021 it has no proposal to override the Indra Sawhney 50% limit, narrowing political routes to higher quotas.",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=1739434",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way",
+    "text": "forward] Gather quantifiable, contemporaneous data on backwardness and representation to justify any breach, as the Maratha reservation ruling requires.",
+    "url": "https://api.sci.gov.in/supremecourt/2019/23618/23618_2019_35_1501_27992_Judgement_05-May-2021.pdf",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Northeast monsoon — 2026 onset over peninsular India": {
+  "prelims": [
+   {
+    "text": "IMD forecasts October-December 2026 rainfall over south peninsular India to be normal, 88-112% of LPA.",
+    "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press_Release%20OND_30-09-2026.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The LPA for this season over south peninsular India is about 334.1 mm, based on 1971-2020 data.",
+    "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press_Release%20OND_30-09-2026.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The outlook covers Tamil Nadu, Puducherry, Coastal Andhra, Rayalaseema, Kerala and South Interior Karnataka.",
+    "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press_Release%20OND_30-09-2026.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Neutral Indian Ocean Dipole conditions are likely to continue during the northeast monsoon.",
+    "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press_Release%20OND_30-09-2026.pdf",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "Strong El Niño conditions prevail over the equatorial Pacific and are expected to strengthen to year-end.",
+    "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press_Release%20OND_30-09-2026.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "October 2026 rainfall for India as a whole was forecast below normal, under 85% of an LPA of about 75.4 mm.",
+    "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press_Release%20OND_30-09-2026.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Above-normal maximum temperatures were forecast over most of the country in October.",
+    "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press_Release%20OND_30-09-2026.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Use IMD's subdivision outlook for reservoir and urban flood planning in Tamil Nadu and coastal Andhra.",
+    "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press_Release%20OND_30-09-2026.pdf",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "INS Mangrol — Mahe-class ASW shallow water craft": {
+  "prelims": [
+   {
+    "text": "INS Mangrol (P82) was commissioned on 12 October 2026 at the Naval Dockyard, Mumbai.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2322494&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "It is the third Mahe-class Anti-Submarine Warfare Shallow Water Craft, designed and built by Cochin Shipyard Limited.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2322494&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The ship has over 80% indigenous content and is propelled by three diesel-driven waterjets.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2322494&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "It is named after Mangrol, a fishing harbour town in Junagadh district, Gujarat.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2322494&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Arnala-class ships replace the Abhay-class ASW corvettes.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1909308&reg=48&lang=2",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "INS Mangrol is built for anti-submarine warfare, underwater surveillance, LIMO and mine warfare tasks in coastal waters.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2322494&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The earlier INS Mangrol (M85), a minesweeper, served until April 2004.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2322494&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Sensors include hull-mounted sonar and Low Frequency Variable Depth Sonar, with torpedoes, ASW rockets and NSG-30 gun.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2146420",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Armed forces have identified over 5,000 items to source domestically; extend this to sonars and weapons.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025123716101.pdf",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Siang Upper project — pre-feasibility surveys and local protests": {
+  "prelims": [
+   {
+    "text": "NHPC lists the Upper Siang Multipurpose Project in Arunachal Pradesh at 11,200 MW.",
+    "url": "https://www.powermin.gov.in/static/uploads/2025/08/9a1538e549f8d42103d20127cb830d0b.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "CWC officials told the Jal Shakti MoS that an Upper Siang project would greatly benefit Assam in flood management.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1690471&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "India and China set up an Expert Level Mechanism on trans-border rivers in November 2006.",
+    "url": "https://www.jalshakti-dowr.gov.in/static/uploads/2024/05/2023022017.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "A Brahmaputra flood-season hydrological data MoU, signed in 2002, was renewed in 2008, 2013 and 2018.",
+    "url": "https://www.jalshakti-dowr.gov.in/static/uploads/2024/05/997297f54ac7a907ad664389b81e5b5e.pdf",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "China's Zangmu project on the Brahmaputra main stream became fully operational in October 2015.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=132646&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "India bears the cost of maintaining the Chinese hydrological stations whose data feed flood forecasting.",
+    "url": "https://www.jalshakti-dowr.gov.in/static/uploads/2024/05/997297f54ac7a907ad664389b81e5b5e.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "As a lower riparian with established user rights, India has raised dam concerns with China at the highest levels.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=132646&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "CWC was tasked with EIA studies for the Siang and Subansiri sub-basins, including downstream impacts.",
+    "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=67567&reg=48&lang=2",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "GM crops — spread of illegal HTBt cotton seed": {
+  "prelims": [
+   {
+    "text": "Only Bt cotton with cry1Ac and cry2Ab genes is approved for commercial cultivation.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/09-10-2026",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "GEAC under MoEF&CC is the apex body for approving GM crops.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1654492",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Herbicide-tolerant Bt (HTBt) cotton has not been approved for cultivation.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1654492",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Unapproved hybrids were found on 26.2-29 lakh ha of 114.8 lakh ha of cotton in 2025-26.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/09-10-2026",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Sale and cultivation of unapproved GM seed are punishable under the Environment (Protection) Act, 1986.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1654492",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The Government set up a committee to examine illegal HTBt cotton cultivation.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1654492",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Farmers adopt illegal seed for weed control and bollworm protection, showing a demand gap.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/09-10-2026",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Enforce seed testing and speed up science-based evaluation of new traits by GEAC.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1654492",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Strait of Hormuz — attacks on ships with Indian crew": {
+  "prelims": [
+   {
+    "text": "UNCLOS Part III governs straits used for international navigation.",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Article 38: all ships and aircraft enjoy the right of transit passage, which shall not be impeded.",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Article 39: ships in transit must proceed without delay and refrain from threat or use of force.",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Article 44: States bordering straits shall not hamper or suspend transit passage.",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Article 42 lets bordering States adopt laws on navigation safety and pollution, without discrimination.",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Article 41 lets bordering States designate sea lanes and traffic separation schemes adopted through the competent international organisation.",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Article 43 asks user and bordering States to cooperate on navigational aids and pollution control.",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Article 43-style burden-sharing between user and coastal States underpins the cooperative model suggested for Hormuz.",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "PM Dhan-Dhaanya Krishi Yojana — 100 aspirational agricultural districts": {
+  "prelims": [
+   {
+    "text": "The Union Cabinet approved PM-DDKY on 16 July 2025 for six years; it was launched on 11 October 2025.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151112&NoteId=151112&ModuleId=16&reg=1&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "PM-DDKY covers 100 Aspirational Agricultural Districts, with at least one in each State or UT.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151112&NoteId=151112&ModuleId=16&reg=1&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Districts were picked for low productivity, low cropping intensity and low agricultural credit disbursement.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151112&NoteId=151112&ModuleId=16&reg=1&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The scheme converges 36 Central schemes across 11 Ministries and Departments with State schemes.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151112&NoteId=151112&ModuleId=16&reg=1&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Progress is tracked on 121 indicators: 74 output and 47 outcome indicators.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151112&NoteId=151112&ModuleId=16&reg=1&lang=1",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "Average district score rose from 18.85 in April 2026 to 46.89 in August 2026, up 28.04 points.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151112&NoteId=151112&ModuleId=16&reg=1&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Productivity score rose from 1.50 to 8.08 and irrigation from 1.38 to 4.91 over the same period.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151112&NoteId=151112&ModuleId=16&reg=1&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "District Samitis under Collectors, State Samitis under Chief Secretaries and a National Executive Committee under the Agriculture Minister run it.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151112&NoteId=151112&ModuleId=16&reg=1&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "CPSE CSR spending for FY 2026-27 and 2027-28 has been steered to PM-DDKY districts to deepen convergence.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151112&NoteId=151112&ModuleId=16&reg=1&lang=1",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Wild buffalo — reintroduction in Kanha Tiger Reserve": {
+  "prelims": [
+   {
+    "text": "Eight wild buffaloes, six females and two males, were released in Kanha Tiger Reserve.",
+    "url": "https://newsonair.gov.in/mp-begins-wild-buffalo-reintroduction-in-kanha-after-nearly-a-century-cm-mohan-yadav-releases-eight-buffaloes/",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The animals were brought from Kaziranga National Park, Assam.",
+    "url": "https://newsonair.gov.in/mp-begins-wild-buffalo-reintroduction-in-kanha-after-nearly-a-century-cm-mohan-yadav-releases-eight-buffaloes/",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "They were held in a smaller enclosure, then a 17-hectare enclosure before release.",
+    "url": "https://newsonair.gov.in/mp-begins-wild-buffalo-reintroduction-in-kanha-after-nearly-a-century-cm-mohan-yadav-releases-eight-buffaloes/",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Madhya Pradesh plans to bring 50 wild buffaloes to Kanha over the next three years.",
+    "url": "https://newsonair.gov.in/mp-begins-wild-buffalo-reintroduction-in-kanha-after-nearly-a-century-cm-mohan-yadav-releases-eight-buffaloes/",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Example]",
+    "text": "Reintroduction comes after nearly 100 years without wild buffaloes in the Kanha region.",
+    "url": "https://newsonair.gov.in/mp-begins-wild-buffalo-reintroduction-in-kanha-after-nearly-a-century-cm-mohan-yadav-releases-eight-buffaloes/",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "The wild water buffalo is listed as Endangered by IUCN and is in Schedule I of the Wild Life (Protection) Act, 1972.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/13-10-2026",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "The animals travelled about 2,200 km from Kaziranga and were first kept in a 1-hectare quarantine enclosure in Supkhar range.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/13-10-2026",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Staged soft release through acclimatisation enclosures, as done in Kanha, should precede full release.",
+    "url": "https://newsonair.gov.in/mp-begins-wild-buffalo-reintroduction-in-kanha-after-nearly-a-century-cm-mohan-yadav-releases-eight-buffaloes/",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Super El Niño 2026-27 — Tamil Nadu rainfall anomaly": {
+  "prelims": [
+   {
+    "text": "El Niño and La Niña are opposite phases of ENSO in the central and eastern equatorial Pacific.",
+    "url": "https://wmo.int/themes/el-nino-la-nina-phenomena",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "El Niño usually means warmer-than-normal Pacific waters when easterly trade winds weaken.",
+    "url": "https://wmo.int/themes/el-nino-la-nina-phenomena",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The Niño 3.4 anomaly rose from +1.6°C in June 2026 to +2.5°C in August.",
+    "url": "https://wmo.int/news/media-centre/sea-surface-temperatures-reflect-strengthening-el-nino",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Niño 3.4 is forecast to reach about +3.7°C in October-December, peaking around December.",
+    "url": "https://wmo.int/news/media-centre/sea-surface-temperatures-reflect-strengthening-el-nino",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "WMO says it could be one of the strongest El Niño events since at least 1950.",
+    "url": "https://wmo.int/news/media-centre/sea-surface-temperatures-reflect-strengthening-el-nino",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "El Niño is declared when Niño 3.4 anomalies stay at least +0.5°C above normal for five overlapping three-month periods.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/13-10-2026",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Tamil Nadu receives about 48-50% of its annual rainfall from the northeast monsoon.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/13-10-2026",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Use IMD's subdivision outlook for reservoir and urban flood planning in Tamil Nadu and coastal Andhra.",
+    "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press_Release%20OND_30-09-2026.pdf",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Electoral rolls — SIR logical-discrepancy flags in Delhi": {
+  "prelims": [
+   {
+    "text": "RP Act, 1950 section 21: rolls are prepared by a qualifying date and revised before general elections and bye-elections.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2006/bill105_20070926105_representatiin_of_people_act_1950.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Each State has a Chief Electoral Officer (RP Act, 1950 section 13A) who supervises preparation, revision and correction of rolls.",
+    "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_3_20_00016_195043_1517807321506&filename=03_representation_of_the_people_act%2C_1950.pdf&type=actfile",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Article 324(1): Election Commission superintends, directs and controls electoral rolls and elections to Parliament, State legislatures, and the offices of President and Vice-President.",
+    "url": "https://www.constitutionofindia.net/articles/article-324-superintendence-direction-and-control-of-elections-to-be-vested-in-an-election-commission/",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Article 327 lets Parliament legislate on elections, expressly subject to the Constitution, including Article 324.",
+    "url": "https://www.eci.gov.in/eci/public/api/document?id=17370",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Section 21(3) RP Act, 1950 lets the Commission, for recorded reasons, order a special revision of any constituency or part of it.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2006/bill105_20070926105_representatiin_of_people_act_1950.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "2026 INSC 564 (SIR): Articles 324 and 327 are complementary, and section 21(3) RP Act supplies statutory authority for special revision.",
+    "url": "https://www.eci.gov.in/eci/public/api/document?id=17370",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Plenary power is not unbounded: the Commission cannot defy an express statutory prohibition, so deletions must stay within RP Act rules.",
+    "url": "https://www.eci.gov.in/eci/public/api/document?id=17370",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Strengthen CEO and DEO supervision and record reasons for revisions; the existing roll stays in force until a special revision finishes.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2006/bill105_20070926105_representatiin_of_people_act_1950.pdf",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Digital payments — UPI MDR rollout deferred": {
+  "prelims": [
+   {
+    "text": "All person-to-person UPI transactions stay free; small merchants receiving up to ₹1 lakh a month through QR keep zero MDR.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310586&reg=48&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "MDR is a fee merchants pay payment processors on card or UPI transactions, typically a percentage of transaction value.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2114335&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "From January 2020, zero MDR on RuPay debit and BHIM-UPI came through Section 10A of the PSS Act, 2007 and Section 269SU, Income-tax Act.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2114335&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "NPCI clarified MDR of 0.4% on UPI P2M transactions above ₹2,000, capped at ₹300 for transactions of ₹75,000 and above.",
+    "url": "https://prsindia.org/policy/monthly-policy-review/september-2026",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "MDR will apply to about 4% of merchant transactions; 5% of MDR collections will fund small-merchant UPI adoption.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310586&reg=48&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "The August 2026 PSS Act amendment lets the Centre notify payment modes on which no charge can be levied; UPI up to ₹2,000 is notified.",
+    "url": "https://prsindia.org/policy/monthly-policy-review/september-2026",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Government says MDR is not a tax and customers do not pay it, yet banks must stop merchants passing it on.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310586&reg=48&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way",
+    "text": "forward] Keep thin-margin sectors on the flat ₹5 charge and ring-fence the small-merchant fund so zero-MDR coverage and adoption continue.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310586&reg=48&lang=1",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Ladakh place names — China objects to standardisation": {
+  "prelims": [
+   {
+    "text": "On 1 April 1950, India became the first non-socialist bloc country to establish relations with the PRC.",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/Bilateral-Brief-Updated_21-August-2023.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "India and China agreed in 2003 to appoint Special Representatives on the boundary question; 24 rounds held by August 2025.",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/India-china-072026.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "WMCC was set up by an agreement signed at the 15th round of SR talks, New Delhi, January 2012.",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/Bilateral-Brief-Updated_21-August-2023.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "India and China agreed on patrolling arrangements in Depsang and Demchok on 21 October 2024, leading to disengagement.",
+    "url": "https://mea.gov.in/lok-sabha.htm?dtl%2F38638%2FQUESTION+NO+714+RESTRICTIONS+ON+INDIAN+PATROLLING+IN+LADAKH=",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "There is no commonly delineated LAC; differing perceptions lead to transgressions when both sides patrol up to their claims.",
+    "url": "https://www.mea.gov.in/images/pdf/RTI-12-08-2024.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Defence Ministry: in 2025 PLA kept 10 Combined Arms Brigade-size forces opposite the Northern borders.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210154&amp=&reg=3&amp=&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Transgressions are taken up via border personnel meetings, flag meetings, WMCC and diplomatic channels.",
+    "url": "https://www.mea.gov.in/images/pdf/RTI-12-08-2024.pdf",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Both sides agreed to pursue disengagement, de-escalation, border management and eventual delimitation through existing mechanisms.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210154&amp=&reg=3&amp=&lang=2",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "BIMSTEC — Home Ministers' Delhi Declaration": {
+  "prelims": [
+   {
+    "text": "BIMSTEC's seven members are Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand.",
+    "url": "https://ddnews.gov.in/en/bimstec-home-ministers-adopt-delhi-declaration-to-strengthen-action-against-terrorism-human-trafficking-and-transnational-crime/",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The first BIMSTEC Home Ministers' Meeting concluded in New Delhi on 13 October 2026.",
+    "url": "https://ddnews.gov.in/en/bimstec-home-ministers-adopt-delhi-declaration-to-strengthen-action-against-terrorism-human-trafficking-and-transnational-crime/",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The BIMSTEC Convention on terrorism, transnational organised crime and illicit drug trafficking has been in force since March 2021.",
+    "url": "https://ddnews.gov.in/en/bimstec-home-ministers-adopt-delhi-declaration-to-strengthen-action-against-terrorism-human-trafficking-and-transnational-crime/",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The BIMSTEC Convention on Mutual Legal Assistance in Criminal Matters was signed at the fifth Summit, Colombo, March 2022.",
+    "url": "https://ddnews.gov.in/en/bimstec-home-ministers-adopt-delhi-declaration-to-strengthen-action-against-terrorism-human-trafficking-and-transnational-crime/",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "BIMSTEC was set up on 6 June 1997 by the Bangkok Declaration; its Secretariat is in Dhaka.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/14-10-2026",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "The Declaration condemns cross-border terrorism and calls for implementing UNSC 1267 Committee sanctions.",
+    "url": "https://ddnews.gov.in/en/bimstec-home-ministers-adopt-delhi-declaration-to-strengthen-action-against-terrorism-human-trafficking-and-transnational-crime/",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "It proposes a BIMSTEC Drug Offences Monitoring Desk and a regional information-sharing mechanism on trafficking.",
+    "url": "https://ddnews.gov.in/en/bimstec-home-ministers-adopt-delhi-declaration-to-strengthen-action-against-terrorism-human-trafficking-and-transnational-crime/",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Members flagged criminal groups using technology to traffic people into online scam centres.",
+    "url": "https://ddnews.gov.in/en/bimstec-home-ministers-adopt-delhi-declaration-to-strengthen-action-against-terrorism-human-trafficking-and-transnational-crime/",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Finalise proposed conventions on extradition, transfer of sentenced persons and trafficking in persons, as the Declaration urges.",
+    "url": "https://ddnews.gov.in/en/bimstec-home-ministers-adopt-delhi-declaration-to-strengthen-action-against-terrorism-human-trafficking-and-transnational-crime/",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Prohibitory orders — Section 163 BNSS and preventive detention": {
+  "prelims": [
+   {
+    "text": "Section 163 BNSS prohibitory orders ordinarily expire after two months; the State can extend them up to six months.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/14-10-2026",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Article 22(4): preventive detention beyond three months needs an Advisory Board's report.",
+    "url": "https://www.constitutionofindia.net/constitution_of_india/fundamental_rights/articles/Article%2022",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Article 22(5): the detaining authority must communicate the grounds to the detenu.",
+    "url": "https://www.constitutionofindia.net/constitution_of_india/fundamental_rights/articles/Article%2022",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Article 22(5) also gives the detenu the earliest opportunity to make a representation.",
+    "url": "https://www.constitutionofindia.net/constitution_of_india/fundamental_rights/articles/Article%2022",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Article 22(7) lets Parliament prescribe maximum periods and Advisory Board procedure.",
+    "url": "https://www.constitutionofindia.net/constitution_of_india/fundamental_rights/articles/Article%2022",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Article 22(1)-(2) rights of arrested persons do not apply to preventive detention or enemy aliens.",
+    "url": "https://www.constitutionofindia.net/constitution_of_india/fundamental_rights/articles/Article%2022",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Article 22(6) lets authorities withhold facts against the public interest.",
+    "url": "https://www.constitutionofindia.net/constitution_of_india/fundamental_rights/articles/Article%2022",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Preventive detention is permitted by the Constitution itself, unlike in most democracies.",
+    "url": "https://www.constitutionofindia.net/constitution_of_india/fundamental_rights/articles/Article%2022",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Courts must strictly check grounds, timelines and representation, as Article 22 requires.",
+    "url": "https://www.constitutionofindia.net/constitution_of_india/fundamental_rights/articles/Article%2022",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "PM GatiShakti — five years of the National Master Plan": {
+  "prelims": [
+   {
+    "text": "The PM GatiShakti National Master Plan was launched on 13 October 2021.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160423&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "It covers 58 Central Ministries and Departments and all 36 States and UTs.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160423&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Over 23,493 data layers were integrated as of 12 October 2026.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160423&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The PM GatiShakti Public platform offers 230 approved datasets.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160423&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Gati Shakti Vishwavidyalaya, set up in 2022, had trained over 2.4 lakh officers by July 2026.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160423&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "By 11 August 2026 the NPG had evaluated 396 projects worth about ₹18.66 lakh crore; 256 were sanctioned.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160423&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "ULIP connected 46 government systems across 12 Central Ministries through 142 APIs by July 2026.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160423&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The 699 km Pune-Bengaluru Expressway was realigned using the platform, cutting forest-land overlap by 19%.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160423&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Extend platform-based planning to new corridors like the Ladakh-Haryana Green Energy Corridor, due by FY2029-30.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160423&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Ayush services sector — women's workforce share (RIS study)": {
+  "prelims": [
+   {
+    "text": "Women account for 43% of the overall Ayush services workforce; their share exceeds 50% in several organised segments.",
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2320577&reg=48&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Ayurveda Day is observed on 23 September each year; 2026 marked the 11th edition.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160063&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The Union Budget 2026-27 allocated ₹4,408 crore to the Ministry of Ayush.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160063&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The Ayush visa has M-3 for foreign patients and M-4 for their caregivers.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160063&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "The Ayush services sector was valued at US$36.92 billion in FY 2024-25, growing at a 16.91% CAGR since FY 2022-23.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/14-10-2026",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "The survey covered 15,914 establishments; the sector supports about 1.76 million livelihoods.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/14-10-2026",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "12,260 Ayush Arogya Mandirs were functional by 19 September 2026, against a target of 12,500.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160063&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "The Budget plans three new AIIAs and an upgrade of the WHO Global Traditional Medicine Centre, Jamnagar.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160063&ModuleId=3&reg=3&lang=1",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Access and Benefit Sharing — NBA disbursal to biodiversity boards": {
+  "prelims": [
+   {
+    "text": "NBA disbursed ₹2.02 crore to 27 State Biodiversity Boards and 3 UT Biodiversity Councils.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2321791&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "Cumulative NBA ABS disbursal has reached ₹202 crore.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2321791&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The funds came from seven seed firms using resources like rice, eggplant, tomato and okra.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2321791&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "CBD COP17 begins on 19 October 2026 in Yerevan, Armenia.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2321791&reg=48&lang=2",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "The ABS framework implements the Biological Diversity Act, 2002 and NBSAP 2024-2030.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2321791&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Madhya Pradesh got the largest share, about ₹23.81 lakh; the top ten States together got ₹1.43 crore.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2321791&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Where claimants could not be identified, shares were split by cultivation area using Agriculture Ministry statistics.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2321791&reg=48&lang=2",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "The release links ABS to Targets 13 and 19 of the Kunming-Montreal Global Biodiversity Framework.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2321791&reg=48&lang=2",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "Legal aid — undertrials and Legal Services Authorities": {
+  "prelims": [
+   {
+    "text": "NALSA was set up under the Legal Services Authorities Act, 1987 to give free legal services to weaker sections.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1947873",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "NALSA also organises Lok Adalats for amicable settlement of disputes.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1947873",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The system has 37 State Legal Services Authorities, 703 District Legal Services Authorities and 2,341 Taluk Committees.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1947873",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The Release_UTRC@75 campaign ran from 16 July to 13 August 2022.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1947873",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "Legal aid to persons in custody rose from 1,41,925 in 2020-21 to 2,89,969 in 2022-23.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1947873",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "From April 2020 to March 2023, 30,867 Undertrial Review Committee meetings led to release of 69,734 inmates.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1947873",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The Release_UTRC@75 campaign had freed 37,220 identified prisoners by August 2023.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1947873",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Make Undertrial Review Committee reviews regular, as the release campaigns showed eligible prisoners can be freed quickly.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1947873",
+    "checked": "2026-12-02"
+   }
+  ]
+ },
+ "AI in agri-food systems — UN GI-AI4FS meeting in New Delhi": {
+  "prelims": [
+   {
+    "text": "GI-AI4FS is coordinated by ITU with FAO, IFAD and WFP; its first meeting was at FAO headquarters in June 2026.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/14-10-2026",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The Digital Agriculture Mission was approved in September 2024.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155533",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "AgriStack has three registries: Geo-referenced Village Maps, Crop Sown Registry and Farmers Registry.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155533",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The Farmers Registry holds farmers' demographic details, land holdings and crops sown.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155533",
+    "checked": "2026-12-02"
+   },
+   {
+    "text": "The Digital Crop Survey gives real-time crop area data for each plot.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155533",
+    "checked": "2026-12-02"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "AgriStack had generated over 7.63 crore Farmer IDs against a target of 11 crore by 2026-27.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/14-10-2026",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "The registries are created and maintained by State Governments and Union Territories.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155533",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Farmer IDs support digital identification for credit, insurance and procurement.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155533",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Krishi-DSS integrates satellite, weather, soil and groundwater data for yield estimates and drought or flood monitoring.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155533",
+    "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Village-level soil mapping at 1:10,000 scale can feed crop advisories linked to Farmer IDs.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155533",
     "checked": "2026-12-02"
    }
   ]
