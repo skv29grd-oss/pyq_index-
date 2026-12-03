@@ -53,3 +53,28 @@
 | Indian_Polity_Mains_PART_1.pdf, Ch.1 | Constituent Assembly took "2 years 11 months 17 days" | Laxmikanth: two years, 11 months and 18 days. Cards use 18 days. Note-vs-note: no official source checked. | MLaxmikant(8e).pdf, p.42 |
 | Indian_Polity_Mains_PART_1.pdf, Ch.8 | 1971 Emergency "overlapped with 1st emergency till 1968" | The 1962 Emergency ended in January 1968, before the December 1971 proclamation. The 1971 Emergency overlapped with the 1975 one. Not used in cards. Not checked against an official source. | - |
 | Indian_Polity_Mains_PART_2.pdf, Ch.4 | Way-forward list ties "105th Amendment" to Parliament restoring the Delhi LG's control over services | The 105th Amendment (2021) restored States' power to identify SEBCs. Delhi services came through the GNCTD (Amendment) Act 2023, an ordinary law. Cards use the 105th = SEBC position (also in Part 1, Ch.9). Not checked against an official source. | Indian_Polity_Mains_PART_1.pdf, Ch.9 |
+
+
+## IR IR-001..030 (3 Dec 2026)
+# IR-001–030 conflicts and PYQ mis-tag flags
+
+## PYQ mis-tags in topic_map.json (`pyq` field) — flagged, not corrected
+These PYQs appear under an IR micro-topic in `topic_map.json` but their content does not match that topic. Listed for the user/skill owner to re-tag; no card in this batch cites these as IR-topic PYQs.
+
+- **IR-011** `P2016-011` ("amber box, blue box, green box") — answer is WTO affairs, not SAARC/BIMSTEC. Belongs under IR-023 (G20/G7/WTO) or a dedicated WTO mt.
+- **IR-014** `P2013-081` (Ilbert Bill controversy) — this is a colonial-history question, unrelated to India-EU/Europe. Mis-tagged into IR altogether; belongs in a History paper's micro-topic.
+- **IR-019** `P2012-AH-Q3` (Ancient India scientific progress — surgical instruments, organ transplant, sine of angle) — Ancient History content, unrelated to Quad/Indo-Pacific. Mis-tagged into IR altogether.
+- **IR-030** `M2014-GS2-08` (Rail Tariff Authority, Indian Railways) — a domestic infrastructure-regulation question, not about "effect of developed-country policies" (tariffs/sanctions/visas/CBAM). Likely belongs in a GS3 infrastructure/economy mt.
+- **IR-030** `P2016-093` (Cripps Plan, 1942) — colonial-history question, unrelated to IR-030's theme. Mis-tagged into IR altogether.
+- **IR-030** `P2020-003` (MPLADS) — a Polity/governance scheme question, unrelated to developed-country policy effects. Mis-tagged into IR altogether.
+- **IR-030** `P2023-002` (Indian ports — Kamarajar/Mundra/Vizag) — a Geography/Economy infrastructure-facts question, unrelated to IR-030's theme. Mis-tagged into IR altogether.
+
+`M2014-GS2-17` (Information Technology Agreements) under IR-030 is a borderline fit (WTO/trade-tariff topic affecting India) and was left as-is; it arguably sits better under IR-024 (trade agreements).
+
+## Facts flagged as general knowledge, not verified against the cited note
+Per brief, these cards carry a `"verify"` field instead of being backed by a page-specific note citation, because the fact is standard general knowledge not found verbatim in the cached notes:
+- IR-024: India's November 2019 RCEP opt-out (core card, and a related issues card).
+- IR-028: India's non-signature of the CTBT (lens card) — backed by the UN disarmament office page, but the specific "never signed" framing is general knowledge rather than a note citation.
+
+## No hard numerical conflicts found
+While building, no case was found where the IR_MAINS_2026 notes and an official source gave contradicting numbers/dates for the same fact; all core/data cards cite only the note page where the figure actually appears, or (for IR-024's IPEF pillar split) an official commerce.gov.in source. Where only general knowledge was available (see above), the `verify` field is used instead of inventing a page citation.
