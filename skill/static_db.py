@@ -32,6 +32,8 @@ def status(mains=False):
     for c in cards():
         have[c['mt']][c['slot']] += 1
     out = {}
+    if not mains:
+        tm = {k: v for k, v in tm.items() if v.get('phase', 1) == 1}   # Phase-2 skeleton (GS4/Essay) not counted now
     for mt, m in tm.items():
         need = dict(SLOTS_MIN, **(SLOTS_MAINS if mains else {}))
         miss = []
