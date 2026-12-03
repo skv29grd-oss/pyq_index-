@@ -13,7 +13,7 @@ Entry format:
    "ammo":   [{"tag": "[Quote]", "text": ..., "url": ...}],   3-6 items, tags below; [Diagram] needs no url
    "links":  {"register": [Subtopic, ...], "papers": ["GS4: ...", "Essay: ..."]},   register names must exist in the bank
    "trap":   "one or two Prelims confusions"}}
-Every url must be on the verify.py allowlist (primary) or, at most 2 per entry, on the secondary list.
+Every url must be on the verify.py allowlist (primary), the user's Drive notes (v29; item also carries "note": "<file title>, p.N"), or, at most 2 per entry, on the secondary list.
 Only static facts: no news of the day, nothing that will date within a year.
 """
 import ast, json, os, sys
@@ -47,6 +47,14 @@ def primary(u):
     return h.endswith(('.gov.in', '.nic.in')) or any(h == a or h.endswith('.' + a) for a in ALLOW)
 
 
+NOTES = ('drive.google.com', 'docs.google.com')   # v29: the user's own subject notes in Drive (Extra X / Mains prep notes 26)
+
+
+def is_note(u):
+    h = _host(u)
+    return h in NOTES
+
+
 def secondary(u):
     h = _host(u)
     return any(h == a or h.endswith('.' + a) for a in SECONDARY)
@@ -71,8 +79,10 @@ def validate(sub, e, names):
                 if i['tag'] == '[Diagram]':
                     continue
             u = i.get('url', '')
-            assert u.startswith('https://') and (primary(u) or secondary(u)), f'{t}: link not allowlisted: {u}'
-            n_sec += not primary(u)
+            assert u.startswith('https://') and (primary(u) or secondary(u) or is_note(u)), f'{t}: link not allowlisted: {u}'
+            if is_note(u):
+                assert i.get('note'), f'{t}: a Drive-notes link needs "note": "<file title>, p.N": {i["text"][:50]}'
+            n_sec += secondary(u) and not primary(u)
     assert n_sec <= 2, f'{t}: at most 2 secondary links'
     tags = {i['tag'] for i in e['ammo']}
     assert len(tags) >= 3, f'{t}: ammo needs at least 3 different tags'

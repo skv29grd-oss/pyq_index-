@@ -2,6 +2,9 @@
 
 Archived copies of every earlier version are in `skill/versions/v<N>_<YYYY-MM-DD>/` (date = day archived).
 
+## v29 — 2026-12-03
+- Syllabus base sources: the user's Drive subject notes come first (drive.google.com links accepted by syllabus_base.py, each with a "note" field: file title and page, rendered as [Notes: …]); official links fill gaps. User request, 3 Dec 2026.
+
 ## v28 — 2026-12-02
 - New `skill/syllabus_base.py` + `data/syllabus_base.json`: static, exam-ready block per subtopic (static core, exact terms, exam ammunition, cross-links, Prelims trap). Builder fills the Topic Register's last column from it (header renamed); verify validates every entry. New §9. User request, 2 Dec 2026.
 
