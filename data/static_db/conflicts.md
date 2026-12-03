@@ -18,3 +18,25 @@
 6. **Forest definition orders (ENV-008).** PT365 p.22 dates the SC direction to follow the Godavarman definition to 2024. Tathastu p.23 cites a March 2025 interim order. The two may be separate orders, so the card says "interim orders (2024-25)".
 7. **Teak forest type (ENV-005).** PMF p.110 (PDF) lists teak under tropical dry deciduous species. The UPSC 2015 key (P2015-078) gives tropical moist deciduous as teak-dominant. The card states both.
 8. **Aravalli SC ruling (ENV-014).** Tathastu p.45/p.59 describe a 2025 SC ruling with a 100 m definition. Its later status could not be verified, so it was not carded (recorded in the na file).
+
+
+## Economy ECO-001..030 (3 Dec 2026)
+# ECO-001 to ECO-030: conflicts between notes and official sources (checked 2026-12-03)
+
+1. **SFB priority-sector target.** Mrunal_Economy_PCB14_Strategy_and_Notes.docx §13.19 says SFBs and RRBs have a 75% PSL target. RBI PSL Master Directions 2025 (https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12799, effective 1 Apr 2025) set SFBs at 60% and RRBs at 75%. The cards use 60% for SFBs.
+2. **Repo rate.** Economy_Mains_Notes_lyst p.51 says repo is 5.25% with a neutral stance (June 2026 MPC). RBI's 7 Oct 2026 statement (https://rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=63742) raised repo to 5.50%, with SDF at 5.25%, MSF and Bank Rate at 5.75%, and the stance changed to calibrated tightening. The note is out of date, not wrong. The cards use the October 2026 figures.
+3. **SCB gross NPA.** Lyst notes p.51 give about 2.1% (Sept 2025). RBI FSR June 2026 (https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=1325) gives 1.8% (March 2026). The cards use 1.8%.
+4. **PMJDY launch year.** Mrunal Pillar1CD p.41 says "PM-JDY (2015)". The PIB 12-year note (https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9716_20260827_14055201.pdf) gives the launch as 2014 (August 2014). The cards use 2014.
+5. **CPI and IIP base years.** MAINS_HDT_4D p.28 lists the new CPI base as 2023-24 and the old GDP and IIP bases as "2011". MoSPI's CPI document (https://www.mospi.gov.in/uploads/Marquee/doc-3ee743c5-3e59-4e72-9955-9230961d8090.pdf) gives base 2024=100 with 2023-24 as the weight reference period. The old GDP base is 2011-12. The cards use 2024=100.
+6. **Aspirational districts count.** MAINS_HDT_4C p.12 says 115 districts. The commonly cited official figure is 112, after the initial 115 were identified. This was not checked against an official page in this run, so the card ECO-006/data omits the count.
+
+## topic_map PYQ tags that look mis-mapped (not changed, repo is read-only)
+- ECO-003: M2016-GS3-12 (space technology)
+- ECO-011: P2018-031 and P2024-068 (Money Bill, polity), P2020-029 (kulyavapa, ancient history)
+- ECO-014: M2018-GS3-19 (data security, Srikrishna), P2016-068 (Gadgil/Kasturirangan), P2025-004 (BRSR)
+- ECO-016: M2017-GS3-14 (rice-wheat yields)
+- ECO-020: P2016-034 (FSSAI food labelling)
+- ECO-026: M2020-GS3-01 (inter-generational equity)
+- ECO-030: P2023-073 (beta, which fits ECO-028)
+
+- 17 cards carry "verify": quote/committee not found in the cited note (general knowledge); check before use.

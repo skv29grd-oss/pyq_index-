@@ -10272,7 +10272,10 @@
   "pyq": [],
   "sources": [],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "committee": "No defining SC judgment or committee exists for sectoral composition; policy anchors (National Manufacturing Policy 2011, Make in India) are covered under ECO-041."
+  }
  },
  "ECO-005": {
   "paper": "GS3",
