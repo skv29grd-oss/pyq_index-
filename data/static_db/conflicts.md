@@ -120,3 +120,34 @@ The following mts (built in an earlier session as `pol_d.py`) were missing a req
 - SJ-022: topic_map tags M2014-GS2-12 (Olympic athletes, state-sponsored talent hunts vs reward mechanisms) and P2026-023 (mangrove ecosystems/climate resilience) to this micro-topic; neither concerns hunger or food security. Likely mis-tags.
 - SJ-013: topic_map tags P2026-038 (FAO's 'Four Betters' for Blue Transformation / sustainable fisheries at UNOC 2025) to this micro-topic; the question is about marine fisheries policy, not NCDs/nutrition labelling. Likely mis-tag. P2016-048 (millets nutrition scheme) is a reasonable fit and was not flagged.
 - SJ-011: topic_map tags P2023-030 (UNOPS S3i sustainable-infrastructure initiative, which lists 'Health care' as one of four sectors among several) to this micro-topic; the question is a general infrastructure-financing item, not specifically about India's public health system. Weak/likely mis-tag.
+
+
+## Governance GOV-001..038 (3 Dec 2026)
+# GOV-001 to GOV-038 — conflicts and verification notes
+
+## 1. Corruption Perceptions Index rank — note vs official source conflict
+`Governance_Short_Notes.pdf` (p.3, used for GOV-017) states "India ranks 91st on the Corruption Perceptions Index." Transparency International's own CPI 2024 release (fetched at https://www.transparency.org/en/cpi/2024/index/ind) gives India's rank as **96th of 180 countries**, matching the figure independently reported across multiple outlets (Deccan Herald, The Wire, Drishti IAS) dated February 2025.
+- GOV-017 `data` card and GOV-035 `core` card both surface this discrepancy explicitly in their text and cite both the note and the official TI source, rather than picking one silently.
+- Recommendation: treat 96/180 (CPI 2024, Transparency International) as the authoritative figure for exam use; the note's "91st" figure may reflect an earlier CPI year (India was 93rd in CPI 2023, so neither 91 nor 96 matches 2023 either — the note's figure could not be traced to any specific CPI year during verification).
+
+## 2. PYQ ids not independently verified against full PYQ text/year database
+This build only had access to `topic_map.json`'s `pyq` id lists (e.g. `M2018-GS2-06`), not the underlying PYQ question-text database. All `pyq`-slot cards therefore:
+- Faithfully reproduce the exact ids listed in `topic_map.json` for each GOV-xxx entry (cross-checked programmatically; no id was altered, dropped, or invented).
+- Where `topic_map.json` lists ids shared across multiple GS2 sub-themes (e.g. GOV-010's NGO/civil-society PYQ list includes both Mains and Prelims ids spanning nine years), the card gives a best-effort thematic gloss of what the PYQ likely tested, phrased with "likely" to flag that this is inference, not a verified quote of the question.
+- No independent verification was possible that each id's *actual* question text matches the micro-topic's theme (e.g. that `M2022-GS2-17` really is about NGO regulation rather than a different GS2 sub-theme). If the skill's PYQ database is available in a later pass, these `pyq` cards should be spot-checked against actual question text, particularly for topics with long id lists (GOV-010, GOV-011, GOV-014, GOV-018).
+
+## 3. GOV-012 (co-operatives) — partial constitutional provision struck down
+GOV-012's `judgment` card notes that *Union of India v. Rajendra N. Shah* (2021) struck down the 97th Amendment's Part IX-B provisions as they applied to **state** co-operative societies, for want of the Article 368(2) state-ratification procedure, while upholding the provisions on **multi-state** co-operatives. Several popular test-prep sources state this distinction inconsistently (some imply the whole Part IX-B was struck down). The card and its `trap` slot explicitly flag this nuance; cite with care.
+
+## 4. Low note-coverage topics — official-source and general-knowledge reliance
+`Governance_Short_Notes.pdf`, `MLaxmikant(8e).pdf` (cached extract only covers constitutional-amendment content up to its own page ~76, not later civil-service/Lokpal/RTI chapters it lists in its table of contents) and `Indian_Polity_Mains_PART_2.pdf` do not substantively cover the following micro-topics in depth:
+- GOV-004 (housing/sanitation specifics), GOV-005 (Smart Cities/AMRUT), GOV-007 (Public Examinations Act), GOV-008 (RERA/BIS), GOV-012 (co-operatives, beyond the 97th Amendment summary), GOV-016 (Lokpal/PCA specifics), GOV-020 (JJM specifics), GOV-021 (PM Gati Shakti specifics), GOV-022 (PMGSY/PURA), GOV-023 (Aspirational Districts/Blocks specifics), GOV-024 (PM-KISAN/PMFBY specifics), GOV-025 (freebies debate), GOV-026 (LPG/regulatory-state specifics), GOV-027 (gender budgeting specifics), GOV-030 (CSR Section 135 specifics), GOV-035 (CPI specifics).
+- For these, cards cite official sources fetched directly during this build (PIB press releases, PRS Legislative Research bill summaries, Transparency International, a Companies Act Section 135 reference page) rather than the note files, per the brief's instruction to cite an official URL when a fact is not on a cited note page.
+- A number of `lens`/`trap`/`issues` cards on these topics are flagged `"verify":"general knowledge; not in cited source"` where the underlying legal/constitutional linkage (e.g. Article 21/38/47 framing) is standard UPSC-prep knowledge rather than a quote traceable to the one official URL attached as the card's source.
+
+## 5. Topic_map `sources` page numbers vs. located pages
+`topic_map.json`'s own `sources` field (e.g. GOV-001: "Governance_Short_Notes.pdf, p.13") reflects an approximate/legacy page reference. All note citations in the built cards instead use the page number returned by this build's own text-search locator (`gov_loc.py`), which finds the exact page where the cited phrase actually appears in the cached note text. Several of these computed page numbers differ from `topic_map.json`'s listed page (e.g. GOV-003's MGNREGA "Core of the Core" fact actually locates to p.47, not p.13 as topic_map's generic source field suggests). This is expected — `topic_map.json`'s `sources` field is a rough topical pointer, not a per-fact citation — but is noted here for transparency.
+
+## Build notes (not conflicts)
+- No micro-topic required an `na` entry; a GSN, Laxmikanth, or fetched official source was found for every required slot across all 38 GOV-xxx micro-topics.
+- Output: 646 cards across GOV-001–GOV-038, all passing the `json.loads` validity check, all ≤35 words, all carrying ≥1 source.
