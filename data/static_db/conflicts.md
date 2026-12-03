@@ -180,3 +180,94 @@ No conflicts found between cached notes and official sources during this pass. S
 current-affairs-adjacent topics (POL-108 Article 370, POL-116 Governor-State/Presidential
 Reference 2025, POL-117 GNCTD) were verified directly against scobserver.in judgement summaries
 rather than cached notes, since notes predate the November 2025 Presidential Reference opinion.
+
+
+## IR IR-031..074 (4 Dec 2026)
+# IR-031 to IR-074 — conflicts / mis-tags / verification notes
+
+## Mis-tagged or duplicated PYQs in topic_map
+
+- **IR-031** (Global conflicts — Russia-Ukraine, Israel-Gaza, energy security): topic_map lists
+  `M2016-GS2-18`, `M2017-GS2-19`, `M2025-GS2-19`. None of these actually test Russia-Ukraine or
+  Israel-Gaza. `M2016-GS2-18` is "Evaluate the economic and strategic dimensions of India's Look
+  East Policy..." — already correctly tagged to IR-020 (ASEAN/Act East) in the earlier batch.
+  `M2017-GS2-19` ("India's Energy Security... West Asian countries") is already correctly tagged
+  to IR-016 (India–West Asia). `M2025-GS2-19` is the same West-Asia-energy-security question,
+  textually near-identical to M2017-GS2-19, and fits IR-051 (Saudi/Gulf) far better than IR-031.
+  Treated this mt's pyq slot as "No PYQ" with a likely-angle note instead of forcing a bad fit.
+
+- **IR-036** (IMF/World Bank/AIIB): topic_map lists `P2012-Ec-Q134` among its PYQs. This id does
+  not exist in the repo's PYQ database (`pyq_db/`) under any year/paper searched — likely a
+  stale or malformed id. Not used in any card; flagging for correction upstream.
+
+- **P2016-052** ("The Economics of Ecosystems and Biodiversity (TEEB)... hosted by UNEP, IMF and
+  World Economic Forum") is listed under **both** IR-036 (IMF/WB) and IR-039 (UNESCO/ILO/UNHRC/
+  UNCLOS). Its actual subject (biodiversity economics) does not fit either mt well; it is at best
+  a loose, incidental IMF/WEF-institution mention. Not used as the primary PYQ citation for
+  either mt.
+
+- **P2017-006** ("TRAFFIC... bureau under UNEP") is listed under **both** IR-033 (UN/UNSC) and
+  IR-039 (UNESCO/ILO/UNHRC/UNCLOS). TRAFFIC is a UNEP/WWF wildlife-trade-monitoring programme,
+  unrelated to either UNSC/UNGA structure or UNESCO/ILO/UNHRC/UNCLOS specifically — a clear
+  mis-tag in both places. Not used as the anchor PYQ for either mt's `pyq` card.
+
+- Several other Prelims codes attached to IR-033/IR-035/IR-036/IR-039/IR-041 are generic
+  UN-agency or Bretton-Woods trivia (e.g. `P2014-079` Earth Hour/UNEP-UNESCO, `P2016-027` FAO's
+  GIAHS, `P2026-031`/`P2026-037`/`P2026-039` UNESCO heritage-site/geopark/lake-location items).
+  These only loosely support the mt's institutional theme (naming the sponsoring body) rather
+  than testing the institution's structure/mandate directly as the mt title implies. Cards use
+  the better-fitting PYQ where one exists and otherwise state a likely-angle "No PYQ" note.
+
+## Source-page mismatch
+
+- **IR-053** (India–France — Horizon 2047, Rafale, Indo-Pacific): topic_map cites
+  `IR_MAINS_2026.pdf, p.22` as this mt's source. Page 22 of the cached notes in fact covers
+  **India–Indonesia** relations (BrahMos deal, Sabang port, AITIGA), not France. The IR Mains
+  notes file has **no dedicated France section** anywhere (confirmed via full-text search for
+  "France", "Horizon 2047", "Rafale" — only one incidental "France" mention, on p.22, inside the
+  Indonesia section, listing France among Indonesia's diversified defence suppliers). All IR-053
+  cards in this batch are therefore built from a verified official/news source
+  (india-briefing.com's account of the July 2023 Horizon 2047 roadmap and gov.uk's India-UK
+  Vision 2035 page used for the neighbouring mt) rather than the cached note, flagged via the
+  mt's own `issues` card and absent any `N(22)` citation.
+
+## No PYQ in topic_map (handled with "No PYQ: ..." likely-angle notes)
+
+IR-032, IR-034, IR-038, IR-040, IR-042, IR-047, IR-048, IR-052, IR-053, IR-056, IR-057 (has one
+via N(17) PYQ — not applicable, has 2024 Mains), IR-061, IR-062, IR-063, IR-064, IR-065, IR-066,
+IR-069, IR-070, IR-072, IR-073, IR-074 all have an empty `pyq` list in topic_map. Each was given
+a "No PYQ: ..." style note identifying a plausible exam angle, per BRIEF instructions, rather
+than forcing an unrelated PYQ citation.
+
+## Notes-coverage gaps (used official/general-knowledge sources instead)
+
+- **IR-040** (Arms control — CCW, Ottawa, Wassenaar): no CCW or Wassenaar Arrangement mention in
+  either cached notes file. Ottawa Convention and BWC facts came from Vision PT365 (pp.64, 70);
+  CCW/Wassenaar/MTCR facts are general-knowledge, sourced to un.org/unoda pages rather than any
+  cached note page.
+- **IR-041** (OECD, FATF, WEF, Paris Club): OECD and Paris Club have no dedicated note coverage;
+  FATF is only mentioned as a glossary entry (IR notes p.43) and WEF only via its published-report
+  list (Vision PT365 p.25). OECD/Paris Club facts are general knowledge sourced to oecd.org and
+  clubdeparis.org.
+- **IR-047** (Vibrant Villages): absent from both cached notes files entirely. All facts sourced
+  from PIB/Freepress Journal/PM-office web results fetched during this build (outlay figures,
+  state-wise village counts, phase dates) — see citations in the jsonl.
+- **IR-048** (India–Taiwan/Tibet/Dalai Lama): no dedicated note section; core facts on the
+  unofficial representative-office arrangement sourced from a Wikipedia summary (acceptable as a
+  secondary pointer; flagged here for awareness since it is not a primary/official source) and
+  from Vision PT365's Taiwan Strait and Tibet-China Dispute Act mentions (pp.26, 45).
+- **IR-053** (France): see "Source-page mismatch" above.
+- **IR-074** (ISA/CDRI/GBA): CDRI and GBA facts came from un.org/sdgs and news coverage of
+  Jordan's 2026 accession, since the cached notes only cover ISA/LiFE in the climate-diplomacy
+  section (p.40), not CDRI or GBA specifically.
+
+## Build check
+
+`IR_031_074.jsonl`: 708 cards across all 44 mts (IR-031 to IR-074), every mt reaching its slot
+minimums (core x3, lens x1, judgment-or-committee x1, data x1, example x1, trap x1, pyq x1,
+significance x1, issues x2, counterpoint x1, wayforward x2, quote x1, crosslink x1).
+`IR_031_074.na.jsonl`: 40 entries for slots genuinely inapplicable (mostly `committee` for
+bilateral/informal-mechanism-only relationships where no standing treaty body exists, a few
+`judgment`, and `quote` where no attributed quote exists in the cached sources). Validated via
+`python3 ir_build2.py ir_e ir_f ir_g ir_h ir_i` (no ERR/INCOMPLETE lines) and
+`python3 -I -c "import json;[json.loads(l) for l in open(...)]"` on both output files.

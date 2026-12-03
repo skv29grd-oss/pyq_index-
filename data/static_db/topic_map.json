@@ -8607,7 +8607,10 @@
    "IR_MAINS_2026.pdf, p.18"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "judgment": "No court judgment or standing committee governs India's conflict responses; each crisis (Ukraine, Gaza, Iran-Israel) is managed through ad hoc MEA statements and evacuation operations."
+  }
  },
  "IR-032": {
   "paper": "GS2",
@@ -8620,7 +8623,10 @@
    "IR_MAINS_2026.pdf, p.39"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "judgment": "No judgment or standing committee governs multi-alignment as a doctrine; it is a diplomatic posture, not a treaty-bound commitment, evidenced across bilateral and multilateral choices case by case."
+  }
  },
  "IR-033": {
   "paper": "GS2",
@@ -8733,7 +8739,10 @@
    "IR_MAINS_2026.pdf, p.36"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "judgment": "No court judgment or standing committee adjudicates WHO reform; Pandemic Treaty negotiations proceed through member-state consensus at the World Health Assembly, which has repeatedly failed to reach final agreement."
+  }
  },
  "IR-038": {
   "paper": "GS2",
@@ -8780,7 +8789,10 @@
    "IR_MAINS_2026.pdf, p.13"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "quote": "No attributed thinker or committee quote on CCW/Ottawa/Wassenaar specifically appears in the cached notes; avoid an unattributed quote for this slot."
+  }
  },
  "IR-041": {
   "paper": "GS2",
@@ -8795,7 +8807,10 @@
    "IR_MAINS_2026.pdf, p.43"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "quote": "No attributed thinker or committee quote on OECD/FATF/WEF/Paris Club specifically appears in the cached notes; avoid an unattributed quote for this slot."
+  }
  },
  "IR-042": {
   "paper": "GS2",
@@ -8805,7 +8820,10 @@
   "pyq": [],
   "sources": [],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "quote": "No attributed thinker or committee quote on Interpol/Commonwealth Secretariat specifically appears in the cached notes; avoid an unattributed quote for this slot."
+  }
  },
  "POL-102": {
   "paper": "GS2",
@@ -9981,7 +9999,10 @@
    "IR_MAINS_2026.pdf, p.37"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "committee": "No standing treaty body governs Project Mausam; it operates as a Ministry of Culture initiative coordinated with the Archaeological Survey of India's Indian Ocean research partners."
+  }
  },
  "IR-044": {
   "paper": "GS2",
@@ -9995,7 +10016,11 @@
    "IR_MAINS_2026.pdf, p.6"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "judgment": "No court judgment or standing committee adjudicates the String of Pearls; it is a strategic-analysis framework, countered through India's own naval-basing and partnership diplomacy rather than any legal forum.",
+   "quote": "No single attributed thinker-quote on String of Pearls specifically appears in the cached notes beyond the keyword glossary definition; avoid an unattributed quote for this slot."
+  }
  },
  "IR-045": {
   "paper": "GS2",
@@ -10010,7 +10035,10 @@
    "IR_MAINS_2026.pdf, p.42"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "committee": "No standing committee administers the Gujral Doctrine; it is applied informally through Neighbourhood First bilateral diplomacy and MEA policy rather than a formal treaty body."
+  }
  },
  "IR-046": {
   "paper": "GS2",
@@ -10032,7 +10060,11 @@
   "pyq": [],
   "sources": [],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "committee": "No standing international treaty body governs VVP; it is a Ministry of Home Affairs-coordinated Centrally Sponsored Scheme implemented jointly with border states and union territories.",
+   "quote": "No attributed thinker or official quote on Vibrant Villages specifically appears in the cached notes; avoid an unattributed quote for this slot."
+  }
  },
  "IR-048": {
   "paper": "GS2",
@@ -10042,7 +10074,11 @@
   "pyq": [],
   "sources": [],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "judgment": "No judgment or standing committee governs India-Taiwan or India-Tibet policy; both are managed through unofficial representative offices and calibrated executive-branch diplomatic signalling rather than treaty mechanisms.",
+   "quote": "No attributed thinker or official quote on Taiwan/Tibet/Dalai Lama specifically appears in the cached notes; avoid an unattributed quote for this slot."
+  }
  },
  "IR-049": {
   "paper": "GS2",
@@ -10056,7 +10092,11 @@
    "IR_MAINS_2026.pdf, p.19"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "judgment": "No court judgment or standing bilateral committee governs India-Iran ties; Chabahar's legal status rests on a bilateral operations contract plus periodically renewed, revocable US sanctions carve-outs.",
+   "quote": "No single attributed thinker-quote on Chabahar specifically appears in the cached notes beyond the framing line already used in the significance slot; avoid an unattributed quote here."
+  }
  },
  "IR-050": {
   "paper": "GS2",
@@ -10070,7 +10110,11 @@
    "IR_MAINS_2026.pdf, p.18"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "committee": "No standing bilateral committee governs de-hyphenation; it is an executive foreign-policy posture applied case by case across defence-tech cooperation with Israel and diplomatic solidarity with Palestine.",
+   "quote": "No single attributed thinker-quote on de-hyphenation specifically appears in the cached notes beyond the keyword-glossary definition; avoid an unattributed quote for this slot."
+  }
  },
  "IR-051": {
   "paper": "GS2",
@@ -10096,7 +10140,10 @@
    "IR_MAINS_2026.pdf, p.13"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "judgment": "No judgment or standing committee resolves the Nijjar case's bilateral dispute; it remains an active law-enforcement and diplomatic matter rather than one settled through any joint mechanism."
+  }
  },
  "IR-053": {
   "paper": "GS2",
@@ -10108,7 +10155,12 @@
    "IR_MAINS_2026.pdf, p.22"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "judgment": "No judgment or standing committee governs India-France ties; the relationship runs through the Horizon 2047 roadmap and periodic strategic-dialogue mechanisms rather than treaty adjudication.",
+   "data": "Current bilateral trade figures for France are not verified in the cached notes; citing a specific number here risks inaccuracy, so this slot defers to Horizon 2047's qualitative scope instead.",
+   "quote": "No attributed thinker or committee quote on India-France ties appears in the cached notes; avoid an unattributed quote for this slot."
+  }
  },
  "IR-054": {
   "paper": "GS2",
@@ -10120,7 +10172,10 @@
    "IR_MAINS_2026.pdf, p.24"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "committee": "No standing bilateral committee adjudicates FTA implementation disputes; tariff-line phase-ins and the mobility partnership are monitored through periodic ministerial-level review mechanisms instead."
+  }
  },
  "IR-055": {
   "paper": "GS2",
@@ -10146,7 +10201,10 @@
    "IR_MAINS_2026.pdf, p.29"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "quote": "No single attributed thinker-quote on India-Australia ties appears in the cached notes beyond the framing summary already used in the core slot; avoid an unattributed quote here."
+  }
  },
  "IR-057": {
   "paper": "GS2",
@@ -10158,7 +10216,10 @@
    "IR_MAINS_2026.pdf, p.17"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "committee": "No standing bilateral treaty committee governs India-Central Asia ties collectively; engagement runs through the biennial India-Central Asia Summit format and the SCO-RATS counter-terrorism mechanism."
+  }
  },
  "IR-058": {
   "paper": "GS2",
@@ -10172,7 +10233,11 @@
    "IR_MAINS_2026.pdf, p.17"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "committee": "No single treaty body governs all these corridors jointly; INSTC operates under its founding 2000 intergovernmental agreement, IMEC through G20-linked MoUs, and Kaladan through a bilateral India-Myanmar framework.",
+   "quote": "No single attributed thinker-quote spans all these corridors jointly in the cached notes; avoid an unattributed composite quote for this slot."
+  }
  },
  "IR-059": {
   "paper": "GS2",
@@ -10186,7 +10251,10 @@
    "IR_MAINS_2026.pdf, p.26"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "committee": "No standing treaty committee governs India's Global South leadership claim; it operates through summit diplomacy (Voice of Global South Summits) and bilateral Lines-of-Credit programmes rather than a formal institution."
+  }
  },
  "IR-060": {
   "paper": "GS2",
@@ -10213,7 +10281,11 @@
    "IR_MAINS_2026.pdf, p.12"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "committee": "No single treaty body governs technology diplomacy; iCET, COMPACT and INDUS-X operate as working-group-based bilateral frameworks between India and the US rather than standing institutions.",
+   "quote": "No single attributed thinker-quote on iCET/COMPACT specifically appears in the cached notes; avoid an unattributed quote for this slot."
+  }
  },
  "IR-062": {
   "paper": "GS2",
@@ -10225,7 +10297,10 @@
    "IR_MAINS_2026.pdf, p.12"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "quote": "No single attributed thinker-quote on the 2025-26 US tariff dispute specifically appears in the cached notes; avoid an unattributed quote for this slot."
+  }
  },
  "IR-063": {
   "paper": "GS2",
@@ -10249,7 +10324,10 @@
    "IR_MAINS_2026.pdf, p.23"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "committee": "No standing committee adjudicates India's Ukraine-war position; it is managed through MEA statements, UNGA/UNSC voting choices, and continued bilateral engagement with both Russia and Western partners."
+  }
  },
  "IR-065": {
   "paper": "GS2",
@@ -10261,7 +10339,11 @@
    "IR_MAINS_2026.pdf, p.18"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "committee": "No single committee coordinates India's West Asia conflict response; MEA statements, UNGA voting and ad hoc evacuation operations (Operation Sindhu) are managed independently for each crisis.",
+   "quote": "No single attributed thinker-quote spans these simultaneous 2025 West Asia crises in the cached notes; avoid an unattributed composite quote for this slot."
+  }
  },
  "IR-066": {
   "paper": "GS2",
@@ -10273,7 +10355,10 @@
    "IR_MAINS_2026.pdf, p.18"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "quote": "No single attributed thinker-quote on Gulf diaspora welfare specifically appears in the cached notes beyond the general diaspora-diplomacy framing; avoid an unattributed quote for this slot."
+  }
  },
  "IR-067": {
   "paper": "GS2",
@@ -10285,7 +10370,11 @@
    "IR_MAINS_2026.pdf, p.28"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "committee": "The Ministry of External Affairs' diaspora-engagement wing administers PBD, OCI, and schemes like Know India Programme; no international treaty body governs India's diaspora-citizenship policy.",
+   "quote": "No single attributed thinker-quote on diaspora politics and remittances specifically appears in the cached notes beyond the general diaspora-diplomacy framing already cited for IR-029; avoid repeating an unattributed quote here."
+  }
  },
  "IR-068": {
   "paper": "GS2",
@@ -10335,7 +10424,10 @@
    "IR_MAINS_2026.pdf, p.21"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "quote": "No single attributed thinker-quote on IMO/UNCLOS specifically appears in the cached notes beyond the Vietnam-relationship framing already used; avoid an unattributed quote for this slot."
+  }
  },
  "IR-072": {
   "paper": "GS2",
@@ -10357,7 +10449,10 @@
   "pyq": [],
   "sources": [],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "quote": "No single attributed thinker-quote on UNHRC/UPR specifically appears in the cached notes; avoid an unattributed quote for this slot."
+  }
  },
  "IR-074": {
   "paper": "GS2",
@@ -10369,7 +10464,10 @@
    "IR_MAINS_2026.pdf, p.40"
   ],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "quote": "No single attributed thinker-quote on ISA/CDRI/GBA jointly appears in the cached notes; avoid an unattributed composite quote for this slot."
+  }
  },
  "ECO-001": {
   "paper": "GS3",
