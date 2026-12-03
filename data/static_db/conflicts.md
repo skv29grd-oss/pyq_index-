@@ -40,3 +40,16 @@
 - ECO-030: P2023-073 (beta, which fits ECO-028)
 
 - 17 cards carry "verify": quote/committee not found in the cited note (general knowledge); check before use.
+
+
+## Polity POL-001..030 (3 Dec 2026)
+# Conflicts found while building POL-001 to POL-030 (checked 2026-12-03)
+
+| Note (file, location) | Note says | Resolved position | Source |
+|---|---|---|---|
+| Indian_Polity_Mains_PART_1.pdf, Ch.3 | Quote "The Constitution is founded on the bedrock of the balance of power between the three organs of the State" attributed to Justice D.Y. Chandrachud in Kesavananda Bharati (1973) | The "bed-rock of the balance" line is from Minerva Mills (1980), and it is about balance between Parts III and IV (FRs and DPSPs), not the three organs. Cards use the Minerva wording. | https://api.sci.gov.in/jonew/judis/4488.pdf |
+| Indian_Polity_Mains_PART_1.pdf, Ch.3 | "The Preamble is the horoscope of the Constitution" attributed to N.A. Palkhivala | CECN 1-34.pdf (note 10) attributes "political horoscope" to K.M. Munshi and "identity card" to Palkhivala; cards follow CECN. Note-vs-note: no official source checked. | CECN 1-34.pdf, note 10 |
+| Indian_Polity_Mains_PART_1.pdf, Ch.1 | Constituent Assembly: 389 members = "292 elected + 97 Princely States" | 389 = 296 British India (292 provinces + 4 Chief Commissioners' provinces) + 93 princely states (Laxmikanth). Note-vs-note: no official source checked. | MLaxmikant(8e).pdf, p.39 |
+| Indian_Polity_Mains_PART_1.pdf, Ch.1 | Constituent Assembly took "2 years 11 months 17 days" | Laxmikanth: two years, 11 months and 18 days. Cards use 18 days. Note-vs-note: no official source checked. | MLaxmikant(8e).pdf, p.42 |
+| Indian_Polity_Mains_PART_1.pdf, Ch.8 | 1971 Emergency "overlapped with 1st emergency till 1968" | The 1962 Emergency ended in January 1968, before the December 1971 proclamation. The 1971 Emergency overlapped with the 1975 one. Not used in cards. Not checked against an official source. | - |
+| Indian_Polity_Mains_PART_2.pdf, Ch.4 | Way-forward list ties "105th Amendment" to Parliament restoring the Delhi LG's control over services | The 105th Amendment (2021) restored States' power to identify SEBCs. Delhi services came through the GNCTD (Amendment) Act 2023, an ordinary law. Cards use the 105th = SEBC position (also in Part 1, Ch.9). Not checked against an official source. | Indian_Polity_Mains_PART_1.pdf, Ch.9 |
