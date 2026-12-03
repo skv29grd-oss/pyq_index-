@@ -12899,7 +12899,10 @@
   ],
   "sources": [],
   "phase": 1,
-  "mains_marks": []
+  "mains_marks": [],
+  "na": {
+   "judgment": "No land-degradation judgment or committee in the sources. The notes mention a 2025 SC Aravalli ruling, but its final status (later recall or modification) could not be verified, so it was not carded."
+  }
  },
  "ENV-015": {
   "paper": "GS3",
@@ -17186,6 +17189,770 @@
    "Drive notes: Example Bank 2026; Strategy and mindset folder"
   ],
   "phase": 2,
+  "mains_marks": []
+ },
+ "ENV-028": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Ecosystem components — abiotic factors, limiting factors, law of tolerance, producers/consumers/decomposers",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.26",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.29"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-029": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Levels of ecological organisation — population, community, biome, ecotone, edge effect, ecological niche",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.33",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.35"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-030": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Principles of ecology — adaptation, variation, speciation, natural selection, evolution, extinction",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.37",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.41",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.43"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-031": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Biogeochemical cycles — carbon, nitrogen, methane, phosphorus and sulphur cycles",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.70",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.72",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.76",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.80",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.81"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-032": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Biotic interactions — mutualism, commensalism, parasitism, predation, competition, amensalism",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.58"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-033": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Biomagnification and bioaccumulation — pollutants across trophic levels (DDT, mercury)",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.67"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-034": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Terrestrial biomes — tropical rainforest, savanna, grassland, desert, taiga, tundra",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.106"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-035": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Aquatic ecosystems — lentic/lotic systems, lake stratification, estuaries and lagoons",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.115",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.87"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-036": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Ecosystem services and goods — provisioning, regulating, cultural, supporting; Millennium Ecosystem Assessment",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.118"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-037": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Species categories — keystone, flagship, umbrella, indicator, endemic, foundation species",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.126",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.129"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-038": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "India's biogeography — biogeographic realms, zones and provinces; India as a megadiverse country",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.130",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.131"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-039": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Causes and consequences of biodiversity loss — HIPPO drivers, Evil Quartet, sixth mass extinction",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.136",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.138",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.143"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-040": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Ex-situ conservation — zoos, gene banks, seed vaults, cryopreservation, botanical gardens",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.154"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-041": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Sacred groves, community conservation and people-led biodiversity protection",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.153"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-042": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Tiger conservation — Project Tiger, NTCA, tiger estimation (AITE), tiger reserves in news",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.178",
+   "PT365 Environment.pdf, p.13"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-043": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Big cat diplomacy — International Big Cat Alliance, Global Tiger Forum, snow leopard and small cats",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.190",
+   "PT365 Environment.pdf, p.13",
+   "PT365 Environment.pdf, p.14"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-044": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Elephant conservation — Project Elephant, elephant reserves, corridors, MIKE, elephant census",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.199",
+   "PT365 Environment.pdf, p.15"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-045": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Lion and rhino conservation — Asiatic lion (Gir, Project Lion), great one-horned rhino (IRV 2020)",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.196",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.204"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-046": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Aquatic and reptile flagships — river dolphins, crocodile project, sea turtles (Olive Ridley)",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.206",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.209",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.214",
+   "PT365 Environment.pdf, p.16",
+   "PT365 Environment.pdf, p.18"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-047": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Vulture conservation — diclofenac ban, Vulture Action Plan 2020-25, vulture safe zones",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.223",
+   "PT365 Environment.pdf, p.19"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-048": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Human-wildlife conflict — causes, crop raiding, man-eaters, compensation and mitigation",
+  "pyq": [],
+  "sources": [
+   "Environment_Ecology_UPSC_Mains_2026_Notes_lyst1785381565770.pdf, p.23"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-049": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "UNESCO Man and Biosphere programme — biosphere reserve zonation, criteria, World Network of Biosphere Reserves",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.148",
+   "PT365 Environment.pdf, p.8"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-050": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Environment (Protection) Act 1986 — framework law, delegated rules, decriminalisation (Jan Vishwas 2023)",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.541"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-051": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Water Act 1974, Air Act 1981 and pollution control boards (CPCB/SPCBs) — consent regime",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.539"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-052": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Wildlife trade regulation — CITES appendices, TRAFFIC, WCCB, WPA licensing rules 2024",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.167",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.172",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.557",
+   "PT365 Environment.pdf, p.34"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-053": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Forest Conservation Amendment 2023, Van (Sanrakshan Evam Samvardhan) Rules, deemed forest (Godavarman)",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.564",
+   "PT365 Environment.pdf, p.21"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-054": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Forest Rights Act 2006 — individual and community forest rights, gram sabha, implementation gaps",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.558"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-055": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "National Green Tribunal Act 2010 — jurisdiction, powers, principles applied, landmark orders",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.580",
+   "PT365 Environment.pdf, p.35"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-056": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Coastal Regulation Zone Notification 2019 — CRZ categories, ICRZMP, island protection zones",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.583"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-057": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Chemical safety and pesticide regulation — chemical accident rules, Insecticides Act, banned pesticides",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.593",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.594"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-058": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Global environmental milestones — Stockholm 1972, UNEP, Rio Earth Summit 1992, Agenda 21, Rio+20",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.475",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.477",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.480",
+   "PT365 Environment.pdf, p.53"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-059": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Convention on Migratory Species (CMS) — appendices, CoP outcomes, Central Asian Flyway",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.175"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-060": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Chemicals and waste conventions — Basel, Rotterdam (PIC) and Stockholm (POPs) conventions",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.353",
+   "PT365 Environment.pdf, p.57"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-061": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Minamata Convention on Mercury and heavy-metal pollution",
+  "pyq": [],
+  "sources": [
+   "PT365 Environment.pdf, p.58",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.362"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-062": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Global Plastics Treaty negotiations (INC) and plastic pollution science — microplastics",
+  "pyq": [],
+  "sources": [
+   "PT365 Environment.pdf, p.58",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.333"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-063": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Kyoto Protocol — Annex I targets, CDM, JI, emissions trading, Doha Amendment",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.490"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-064": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Paris Agreement architecture — temperature goal, Article 6 carbon markets, global stocktake, ETF",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.504",
+   "PT365 Environment.pdf, p.45"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-065": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "UNFCCC COP outcomes from COP26 to COP30 — Glasgow, Sharm el-Sheikh, Dubai, Baku, Belem",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.511",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.518",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.522",
+   "PT365 Environment.pdf, p.37",
+   "PT365 Environment.pdf, p.40"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-066": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "IPCC — structure, working groups, assessment cycles, AR6 key findings",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.452"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-067": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Climate and environment finance institutions — GEF, GCF, Adaptation Fund, NCQG",
+  "pyq": [],
+  "sources": [
+   "PT365 Environment.pdf, p.54",
+   "PT365 Environment.pdf, p.72"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-068": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Air pollutants — particulate matter, NOx, SOx, CO, VOCs, ground-level ozone, secondary pollutants",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.243",
+   "PT365 Environment.pdf, p.67",
+   "PT365 Environment.pdf, p.68"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-069": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Effects of air pollution — acid rain, smog, photochemical smog, health and crop impacts",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.264"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-070": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Pollution control technologies and standards — NAAQS, BS-VI, FGD, ESP, scrubbers, green firecrackers",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.282",
+   "PT365 Environment.pdf, p.69"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-071": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Heavy metals and emerging contaminants — mercury, lead, arsenic, cadmium, PFAS",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.362",
+   "PT365 Environment.pdf, p.68"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-072": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Highly polluting industries and industry categorisation (red, orange, green, white, blue)",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.373",
+   "PT365 Environment.pdf, p.64"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-073": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Contaminated sites, Environment Audit Rules 2025 and hazardous waste amendment rules",
+  "pyq": [],
+  "sources": [
+   "PT365 Environment.pdf, p.65",
+   "PT365 Environment.pdf, p.66",
+   "PT365 Environment.pdf, p.85"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-074": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Carbon sinks and sequestration — blue carbon, carbon footprint, CCUS, carbon dioxide removal",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.419",
+   "PT365 Environment.pdf, p.48"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-075": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Impacts of global warming — sea-level rise, glacier retreat, Arctic amplification, tipping points",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.426",
+   "PT365 Environment.pdf, p.49",
+   "PT365 Environment.pdf, p.51"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-076": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Coral bleaching and ocean acidification — causes, global bleaching events, reef restoration",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.446",
+   "PT365 Environment.pdf, p.28"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-077": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Short-lived climate pollutants — methane, black carbon, HFCs; Global Methane Pledge",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.76",
+   "PT365 Environment.pdf, p.49"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-078": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Planetary boundaries, climate tipping points and Earth system thresholds",
+  "pyq": [],
+  "sources": [
+   "PT365 Environment.pdf, p.51",
+   "PT365 Environment.pdf, p.52"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-079": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "India's carbon market and offsets — Green Credit Programme, GEI target rules 2025, CCTS mechanics",
+  "pyq": [],
+  "sources": [
+   "PT365 Environment.pdf, p.43",
+   "PT365 Environment.pdf, p.44"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-080": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Energy efficiency — ECBC, PAT scheme, star labelling, CAFE norms, ADEETIE",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.598",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.688",
+   "PT365 Environment.pdf, p.81"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-081": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Sustainable agriculture — organic and natural farming, nutrient management, bio-inputs",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.612",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.616",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.621",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.629",
+   "PT365 Environment.pdf, p.82"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-082": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Agroforestry and agricultural heritage — GIAHS, Sub-Mission on Agroforestry",
+  "pyq": [],
+  "sources": [
+   "PT365 Environment.pdf, p.83",
+   "PT365 Environment.pdf, p.84"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-083": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Water conservation and drought — Jal Shakti Abhiyan, Atal Bhujal, rainwater harvesting",
+  "pyq": [],
+  "sources": [
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.694",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.697",
+   "pmf_ias_environment_for_upsc_2024_25_3rd_edition_3nbsped_compress.pdf, p.707"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-084": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "Sand mining, environmental flows and river ecology",
+  "pyq": [],
+  "sources": [
+   "PT365 Environment.pdf, p.89",
+   "PT365 Environment.pdf, p.69"
+  ],
+  "phase": 1,
+  "mains_marks": []
+ },
+ "ENV-085": {
+  "paper": "GS3",
+  "subject": "Environment",
+  "line": "Conservation, environmental pollution and degradation, environmental impact assessment",
+  "title": "New conservation science — environmental DNA, functional de-extinction, IBAT, blue washing",
+  "pyq": [],
+  "sources": [
+   "PT365 Environment.pdf, p.32",
+   "PT365 Environment.pdf, p.33",
+   "PT365 Environment.pdf, p.35"
+  ],
+  "phase": 1,
   "mains_marks": []
  }
 }
