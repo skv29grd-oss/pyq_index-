@@ -171,3 +171,12 @@ No other PYQs in this batch's `pyq` lists looked mis-tagged against the official
 - **P3 (Indian_Polity_Mains_Part_3.pdf) extraction is column-jumbled** in places (OCR ran across multi-column layout), so some cited passages read as word-salad in the raw .txt even though the underlying facts (e.g., SIR/electoral-roll figures, delimitation freeze dates, PAC/CAG data) are genuine and were cross-checked against the surrounding text before citing.
 - **POL-139** (CEC Act 2023): the Anoop Baranwal interim formula (PM + LoP + CJI) was superseded by the 2023 Act's own panel (PM + Cabinet Minister + LoP, no CJI) — cards reflect the Act as currently in force, with a note that this composition is itself under legal challenge.
 - Two quote slots in this batch deliberately went to paraphrase-only "quote" cards drawn from a constitutional article's actual text (Art. 72, Art. 82, Art. 350B) rather than a note, since the note caches didn't carry an attributable direct quote for several entities (FSDC, sectoral regulators) — in those cases the quote cites the founding Act's long title instead of a person/committee quote.
+
+
+## Polity gap-fill POL-080..121 (4 Dec 2026)
+# POL gap-fill (POL-080..POL-121) — note vs. official conflicts
+
+No conflicts found between cached notes and official sources during this pass. Several facts for
+current-affairs-adjacent topics (POL-108 Article 370, POL-116 Governor-State/Presidential
+Reference 2025, POL-117 GNCTD) were verified directly against scobserver.in judgement summaries
+rather than cached notes, since notes predate the November 2025 Presidential Reference opinion.
