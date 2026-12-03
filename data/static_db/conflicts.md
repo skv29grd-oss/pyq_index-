@@ -78,3 +78,35 @@ Per brief, these cards carry a `"verify"` field instead of being backed by a pag
 
 ## No hard numerical conflicts found
 While building, no case was found where the IR_MAINS_2026 notes and an official source gave contradicting numbers/dates for the same fact; all core/data cards cite only the note page where the figure actually appears, or (for IR-024's IPEF pillar split) an official commerce.gov.in source. Where only general knowledge was available (see above), the `verify` field is used instead of inventing a page citation.
+
+
+## Polity POL-031..060 (3 Dec 2026)
+# Conflicts and mis-tagged PYQs found while building POL-031 to POL-060 (checked 2026-12-03)
+
+## Mis-tagged PYQs (topic-map matching errors, flagged not used as pyq-slot evidence)
+
+| mt | PYQ id | PYQ subject (actual) | Issue |
+|---|---|---|---|
+| POL-056 | P2011-ST-Q127 | Blu-ray Disc vs DVD (Science & Tech) | Unrelated to constitutional comparison; clear mismatch. |
+| POL-056 | P2018-034 | ASEAN free-trade partner countries | Unrelated to constitutional comparison; likely matched on country-list overlap. |
+| POL-056 | P2019-004 | Charter Act of 1813 (Modern History) | Belongs with the Government of India Acts/Company Rule topic (POL-001/002), not comparative constitutions. |
+| POL-056 | P2020-059 | District Central Cooperative Banks' credit delivery (Economy) | Unrelated to constitutional comparison. |
+| POL-056 | P2020-065 | G20 member countries (IR/Economy) | Unrelated to constitutional comparison. |
+| POL-058 | P2011-Pol-Q30 | National-minority-status rights (educational institutions, PM's 15-Point Programme) | Concerns minority rights, not Parliament's composition; mismatch. |
+| POL-058 | P2018-079 | 1920 renaming of a body to "Swarajya Sabha" (Modern History, Home Rule League) | Belongs with the national movement/History topic, not Parliament composition. |
+
+These were excluded from the `pyq` slot text for POL-056 and POL-058; the pyq cards for those two mts cite only the PYQs that genuinely test the stated theme.
+
+## Note vs. note / note vs. official-source conflicts
+
+| Note (file, location) | Note says | Resolved position | Basis |
+|---|---|---|---|
+| MCF Theme 5 LEGISLATURE 2.pdf (composition section) | One passage lists the President's powers as "nominate 12 members to the Rajya Sabha **and 2 members to the Lok Sabha** (from the Anglo-Indian community)" | The same note's own composition table correctly shows Lok Sabha's "Maximum Allowed Strength" as "552 (550 elected, 2 nominated — Anglo-Indian, **now abolished**)". The Anglo-Indian nomination to the Lok Sabha (and the State Assemblies) was abolished by the 104th Amendment Act, 2019, with effect from 25 January 2020. Cards for POL-058 use the correct, current position (nomination abolished) and do not repeat the outdated "President can nominate 2 to Lok Sabha" line. | Constitution (104th Amendment) Act, 2019, https://legislative.gov.in/constitution-of-india |
+| MCF Theme 6 JUDICIARY.pdf (Supreme Court/High Court powers table) | Describes Article 129/215 contempt power only in a comparative table on suo motu jurisdiction, without defining civil/criminal contempt | Civil and criminal contempt are statutory definitions under Section 2(b)/2(c) of the Contempt of Courts Act, 1971, not found verbatim in the cached note; POL-055 cards cite the Act (official, indiacode.nic.in) directly for these definitions rather than the note. | https://www.indiacode.nic.in/handle/123456789/1514 |
+| Indian_Polity_Mains_Part_3.pdf, p.2 ("PRS WAY ... CONTEMPORARY RELEVANCE") | Contains Lok Sabha productivity/criminalisation statistics (sitting days, % Bills passed without discussion, MPs with criminal charges) in a garbled, column-merged extraction that mixes several figures together and cannot be read reliably | The one hard number used in POL-058 (43% of 17th Lok Sabha MPs with declared criminal cases, 29% of these serious) was independently verified against ADR's report rather than trusted from the garbled note text; other qualitative claims about declining sitting days/scrutiny are kept general (no invented numbers) and cited to prsindia.org/sessiontrack instead of the garbled note. | https://adrindia.org/content/17th-lok-sabha-highest-number-mps-facing-criminal-charges-2004 ; https://prsindia.org/sessiontrack |
+
+## Gaps fixed in POL-031–POL-050 during this pass
+
+The following mts (built in an earlier session as `pol_d.py`) were missing a required `judgment` or `committee` card when first checked, and six core/data/trap/lens cards exceeded the 35-word limit or had a broken locator citation; both were corrected in this pass:
+- Word-count/locator fixes: POL-031 core (locator `T8:pith and substance#2` was failing due to a case-sensitivity bug in the shared `pol_loc.locate()` helper, now fixed), POL-031/035/037/038/041/042/043/045/046/047/048 — trimmed to ≤35 words.
+- Added missing judgment/committee: POL-037 (Punchhi Commission on cesses), POL-038 (14th Finance Commission devolution increase), POL-039 (Mohit Minerals, 2022), POL-040 (Cauvery SC verdict, 2018), POL-044 (National Commission on Urbanisation), POL-045 (Kishansing Tomar, 2006).
