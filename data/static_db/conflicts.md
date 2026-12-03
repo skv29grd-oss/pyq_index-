@@ -151,3 +151,23 @@ GOV-012's `judgment` card notes that *Union of India v. Rajendra N. Shah* (2021)
 ## Build notes (not conflicts)
 - No micro-topic required an `na` entry; a GSN, Laxmikanth, or fetched official source was found for every required slot across all 38 GOV-xxx micro-topics.
 - Output: 646 cards across GOV-001–GOV-038, all passing the `json.loads` validity check, all ≤35 words, all carrying ≥1 source.
+
+
+## Polity POL-122..147 (3 Dec 2026)
+# Conflicts / flags — POL-122 to POL-147
+
+## Mis-tagged PYQs (topic_map.json)
+
+- **POL-132** (`pyq: ['M2016-GS2-03', 'P2020-007', 'P2022-067']`)
+  - `P2020-007` is actually: *"A constitutional government by definition is a... (a) government by legislature (b) popular government (c) multi-party government (d) limited government"* — a definitions-of-government question (fits a POL-003-style "state/government" topic), not India's party-system evolution/one-party-dominance theme. Likely mis-tagged. The POL-122_147 card for POL-132's pyq slot does not cite this PYQ; it relies on M2016-GS2-03 only.
+  - `P2022-067` is a Vietnam economy/political-system Prelims question (fastest-growing economies, export-led growth, labour costs) where "multi-party political system" is only one minor statement among five about Vietnam's economic rise. The match to "India's party system" is tenuous at best — this looks like a keyword-matched mis-tag ("multi-party") rather than a genuine topical fit. Flagged; not used as the primary PYQ citation for POL-132.
+
+No other PYQs in this batch's `pyq` lists looked mis-tagged against the official question bank (verified M2021-GS2-15, M2015-GS2-05, M2022-GS2-12, M2019-GS2-03, M2021-GS2-05, M2013-GS2-17, M2014-GS2-07, M2014-GS2-08, P2019-069, M2013-GS2-08, M2023-GS2-07, P2019-049 all match their stated topics well).
+
+## Sourcing notes / limitations
+
+- **Laxmikanth (LX) cache** only covers pp.1-76 / Ch.1-4, which does not reach any of the chapters topic_map cites for POL-122–147 (Ch.18, 22, 23, 24, 30, 33, 35, 38, 43, 51, 62, 65, 66, 71, 79, 81, 83, 87, 95). No LX citations were used in this batch; MCF Themes 5/6/8/10, CECN, ECN (Constitution), and the Indian Polity Mains Part 1-3 caches were used instead, supplemented by official sources (legislative.gov.in constitution text, indiacode.nic.in acts, sci.gov.in/digiscr.sci.gov.in judgments, prsindia.org, egazette.gov.in, dopt.gov.in).
+- **POL-145, POL-146, POL-147** (sectoral regulators, financial-sector regulation, CCI) had **no sources listed** in topic_map.json. Cards for these three rely on official Acts (TRAI Act 1997, Electricity Act 2003, Competition Act 2002) and well-established general knowledge (FSDC, FSLRC) rather than the user's notes; several slots are marked with the general constitution/official-Act URL rather than a specific note page, since no note coverage exists for these topics in the current cache.
+- **P3 (Indian_Polity_Mains_Part_3.pdf) extraction is column-jumbled** in places (OCR ran across multi-column layout), so some cited passages read as word-salad in the raw .txt even though the underlying facts (e.g., SIR/electoral-roll figures, delimitation freeze dates, PAC/CAG data) are genuine and were cross-checked against the surrounding text before citing.
+- **POL-139** (CEC Act 2023): the Anoop Baranwal interim formula (PM + LoP + CJI) was superseded by the 2023 Act's own panel (PM + Cabinet Minister + LoP, no CJI) — cards reflect the Act as currently in force, with a note that this composition is itself under legal challenge.
+- Two quote slots in this batch deliberately went to paraphrase-only "quote" cards drawn from a constitutional article's actual text (Art. 72, Art. 82, Art. 350B) rather than a note, since the note caches didn't carry an attributable direct quote for several entities (FSDC, sectoral regulators) — in those cases the quote cites the founding Act's long title instead of a person/committee quote.
