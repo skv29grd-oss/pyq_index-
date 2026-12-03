@@ -2,15 +2,18 @@ r"""Static DB tools (v30). See skill/STATIC_DB.md.
 
   python3 pyq_index-/skill/static_db.py check          validate topic map, cards, ledger
   python3 pyq_index-/skill/static_db.py report         coverage % by paper and subject
-  python3 pyq_index-/skill/static_db.py gaps [Subject] micro-topics with missing mandatory slots
+  python3 pyq_index-/skill/static_db.py gaps [Subject] micro-topics with missing mandatory slots (Prelims)
+  python3 pyq_index-/skill/static_db.py gaps [Subject] --mains-marks   list Mains pointers left for Phase 2
 """
 import json, os, sys
 from collections import defaultdict
 HERE = os.path.dirname(os.path.abspath(__file__))
 DB = os.path.join(HERE, '..', 'data', 'static_db')
 SLOTS_MIN = {'core': 3, 'lens': 1, 'judgment|committee': 1, 'data': 1, 'example': 1, 'trap': 1, 'pyq': 1}
-SLOTS_MAINS = {'wayforward': 1}
-ALL_SLOTS = {'core', 'lens', 'judgment', 'committee', 'data', 'example', 'trap', 'pyq', 'wayforward', 'quote'}
+SLOTS_MAINS = {'significance': 1, 'issues': 2, 'counterpoint': 1, 'wayforward': 2, 'quote': 1, 'crosslink': 1}   # Phase 2 (after Prelims 2027): not built now
+MAINS_SLOTS = set(SLOTS_MAINS)
+PRELIMS_SLOTS = {'core', 'lens', 'judgment', 'committee', 'data', 'example', 'trap', 'pyq'}
+ALL_SLOTS = PRELIMS_SLOTS | MAINS_SLOTS
 
 
 def _load(name, default):
@@ -49,6 +52,10 @@ def main():
             assert c['slot'] in ALL_SLOTS, f"bad slot {c['slot']}"
             assert c['text'].strip() and len(c['text'].split()) <= 35, f"text empty or >35 words: {c['text'][:50]}"
             assert c.get('src'), f"card needs a source: {c['text'][:50]}"
+            assert c['slot'] in PRELIMS_SLOTS or '--mains' in sys.argv, f"Phase 1 is Prelims-only: Mains slot '{c['slot']}' not allowed yet; record a mains_marks pointer instead"
+        for mt, m in tm.items():
+            for mk in m.get('mains_marks', []):
+                assert set(mk) <= {'slot', 'note', 'url'} and mk.get('slot') in MAINS_SLOTS and mk.get('note'), f"{mt}: mains_marks entries are pointers only: slot + note (+url)"
         print('OK', len(tm), 'micro-topics,', len(cards()), 'cards')
     elif cmd == 'report':
         agg = defaultdict(lambda: [0, 0])
@@ -59,12 +66,20 @@ def main():
         for k, (a, b) in sorted(agg.items()):
             print(f'{k:45s} {a:4d}/{b:<4d} {100*a/b:5.1f}%')
         print(f"{'TOTAL':45s} {tot[0]:4d}/{tot[1]:<4d} {100*tot[0]/max(tot[1],1):5.1f}%")
+        marks = sum(len(m.get('mains_marks', [])) for m in tm.values())
+        print(f'Mains phase 2: {marks} pointers marked (no cards yet)')
         led = _load('file_ledger.json', {})
         if led:
             n = sum(1 for v in led.values() if v.get('status') in ('done', 'duplicate'))
             print(f'Note files processed: {n}/{len(led)}')
     elif cmd == 'gaps':
         subj = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith('--') else None
+        if '--mains-marks' in sys.argv:
+            for mt, m in tm.items():
+                for mk in m.get('mains_marks', []):
+                    if not subj or m['subject'] == subj:
+                        print(mt, '|', mk['slot'], '|', mk['note'])
+            return
         for mt, miss in st.items():
             if miss and (not subj or tm[mt]['subject'] == subj):
                 print(mt, '|', tm[mt]['title'], '| missing:', ', '.join(miss))

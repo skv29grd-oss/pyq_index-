@@ -1,6 +1,11 @@
 # Static DB — methodology to close every gap in the static portion (v30)
 
-Goal: 100% of the static syllabus held as short, sourced, exam-ready cards on GitHub (`data/static_db/`), so revision and the daily CA run both draw on one complete bank. Priority order follows the user's plan: **Prelims 23 May 2027 first**, Mains-only depth later.
+Goal: 100% of the static syllabus held as short, sourced, exam-ready cards on GitHub (`data/static_db/`), so revision and the daily CA run both draw on one complete bank. **Phase 1 (now → Prelims, 23 May 2027): Prelims slots only.** **Phase 2 (after Prelims): Mains slots.** Phase 1 must not become Mains-heavy.
+
+### Mains marks (Phase 1 rule)
+- Do not write Mains cards in Phase 1. When a note passage holds Mains material (significance, issues/challenges, counterpoint, way forward, quote, cross-paper link), record only a **pointer** on the micro-topic: `"mains_marks": [{"slot": "issues", "note": "<file title>, p.N", "url": "<drive link>"}]` — no text.
+- `static_db.py check` rejects Mains-slot cards in Phase 1; `report` counts the pointers; `gaps <Subject> --mains-marks` lists them for Phase 2.
+- Phase 2 slots (minimums): significance 1, issues 2, counterpoint 1, way forward 2, quote/thinker 1, cross-link 1; GS4 adds thinker, value and case-study angle. Phase 2 reads the pointers first, so no note is re-searched.
 
 ## 1. What "100%" means (measurable)
 The denominator is a fixed **Topic Map**, not the 64 broad syllabus lines.
@@ -16,7 +21,6 @@ The denominator is a fixed **Topic Map**, not the 64 broad syllabus lines.
 | Example / case | 1 | |
 | Prelims trap | 1 | the confusion examiners use |
 | PYQ link | 1 | PYQ IDs from the index, or `none-asked` |
-| Way forward / Mains line | 1 | Mains-phase slot; may be `deferred` until after Prelims |
 
 - **Coverage % = complete micro-topics ÷ all micro-topics**, reported per paper and subject by `skill/static_db.py report`. 100% = every micro-topic complete **and** every readable note file marked processed in the file ledger **and** every PYQ mapped to a micro-topic.
 
