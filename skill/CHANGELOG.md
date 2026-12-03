@@ -2,6 +2,9 @@
 
 Archived copies of every earlier version are in `skill/versions/v<N>_<YYYY-MM-DD>/` (date = day archived).
 
+## v32 — 2026-12-03
+- Static DB: GS2 and GS3 micro-topics now need Prelims + Mains cards (Mains slots allowed for GS2/GS3 only); other papers keep Phase 1. New Drive material for Environment, S&T, IR, Internal Security and DM added to the file ledger. User request, 3 Dec 2026.
+
 ## v31 — 2026-12-03
 - Static DB split into Phase 1 (Prelims slots, now) and Phase 2 (Mains slots, after Prelims 2027). Mains material is recorded only as `mains_marks` pointers (slot + note page, no text); check rejects Mains cards in Phase 1; report counts pointers; `gaps --mains-marks` lists them. User request, 3 Dec 2026.
 

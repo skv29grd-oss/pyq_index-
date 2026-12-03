@@ -1,4 +1,4 @@
-r"""Static DB tools (v30). See skill/STATIC_DB.md.
+r"""Static DB tools (v30; v32: GS2/GS3 need Prelims + Mains slots). See skill/STATIC_DB.md.
 
   python3 pyq_index-/skill/static_db.py check          validate topic map, cards, ledger
   python3 pyq_index-/skill/static_db.py report         coverage % by paper and subject
@@ -12,6 +12,7 @@ DB = os.path.join(HERE, '..', 'data', 'static_db')
 SLOTS_MIN = {'core': 3, 'lens': 1, 'judgment|committee': 1, 'data': 1, 'example': 1, 'trap': 1, 'pyq': 1}
 SLOTS_MAINS = {'significance': 1, 'issues': 2, 'counterpoint': 1, 'wayforward': 2, 'quote': 1, 'crosslink': 1}   # Phase 2 (after Prelims 2027): not built now
 MAINS_SLOTS = set(SLOTS_MAINS)
+MAINS_NOW = {'GS2', 'GS3'}   # v32: GS2 + GS3 build Prelims + Mains cards now; other papers stay Phase 1 (Prelims) with mains_marks pointers
 PRELIMS_SLOTS = {'core', 'lens', 'judgment', 'committee', 'data', 'example', 'trap', 'pyq'}
 ALL_SLOTS = PRELIMS_SLOTS | MAINS_SLOTS
 
@@ -35,7 +36,7 @@ def status(mains=False):
     if not mains:
         tm = {k: v for k, v in tm.items() if v.get('phase', 1) == 1}   # Phase-2 skeleton (GS4/Essay) not counted now
     for mt, m in tm.items():
-        need = dict(SLOTS_MIN, **(SLOTS_MAINS if mains else {}))
+        need = dict(SLOTS_MIN, **(SLOTS_MAINS if (mains or m['paper'] in MAINS_NOW) else {}))
         miss = []
         for slot, n in need.items():
             got = sum(have[mt][s] for s in slot.split('|'))
@@ -54,7 +55,7 @@ def main():
             assert c['slot'] in ALL_SLOTS, f"bad slot {c['slot']}"
             assert c['text'].strip() and len(c['text'].split()) <= 35, f"text empty or >35 words: {c['text'][:50]}"
             assert c.get('src'), f"card needs a source: {c['text'][:50]}"
-            assert c['slot'] in PRELIMS_SLOTS or '--mains' in sys.argv, f"Phase 1 is Prelims-only: Mains slot '{c['slot']}' not allowed yet; record a mains_marks pointer instead"
+            assert c['slot'] in PRELIMS_SLOTS or tm[c['mt']]['paper'] in MAINS_NOW or '--mains' in sys.argv, f"{c['mt']}: Mains slot '{c['slot']}' allowed now only for GS2/GS3; record a mains_marks pointer instead"
         for mt, m in tm.items():
             for mk in m.get('mains_marks', []):
                 assert set(mk) <= {'slot', 'note', 'url'} and mk.get('slot') in MAINS_SLOTS and mk.get('note'), f"{mt}: mains_marks entries are pointers only: slot + note (+url)"
@@ -68,6 +69,7 @@ def main():
         for k, (a, b) in sorted(agg.items()):
             print(f'{k:45s} {a:4d}/{b:<4d} {100*a/b:5.1f}%')
         print(f"{'TOTAL':45s} {tot[0]:4d}/{tot[1]:<4d} {100*tot[0]/max(tot[1],1):5.1f}%")
+        print('(GS2/GS3 count as complete only with Prelims + Mains slots, v32)')
         marks = sum(len(m.get('mains_marks', [])) for m in tm.values())
         print(f'Mains phase 2: {marks} pointers marked (no cards yet)')
         led = _load('file_ledger.json', {})

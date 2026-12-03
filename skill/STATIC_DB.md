@@ -2,6 +2,11 @@
 
 Goal: 100% of the static syllabus held as short, sourced, exam-ready cards on GitHub (`data/static_db/`), so revision and the daily CA run both draw on one complete bank. **Phase 1 (now → Prelims, 23 May 2027): Prelims slots only.** **Phase 2 (after Prelims): Mains slots.** Phase 1 must not become Mains-heavy.
 
+### v32: GS2 + GS3 now Prelims + Mains
+- Micro-topics with paper GS2 or GS3 are complete only with every Prelims slot **and** every Mains slot (significance 1, issues 2, counterpoint 1, way forward 2, quote 1, cross-link 1). Mains cards use the same card format (≤35 words, own words, source). `static_db.py check` allows Mains slots on GS2/GS3 only.
+- GS1, Prelims-only subjects (Science, History, Current Events) and GS4/Essay keep the Phase 1 rule below.
+- Gap material added by the user on 3 Dec 2026: PMF IAS Environment, PT365 Environment, PCN 1-5, Shivin Environment (handwritten), Vision PT365 IR 2026, Vision S&T (Apr–Nov 2025), S&T CA-6, GS-3 Internal Security merge, NDMA AiDRR guidelines. Environment and S&T topic maps are expanded from PMF IAS and PT365 chapter lists before cards are built.
+
 ### Mains marks (Phase 1 rule)
 - Do not write Mains cards in Phase 1. When a note passage holds Mains material (significance, issues/challenges, counterpoint, way forward, quote, cross-paper link), record only a **pointer** on the micro-topic: `"mains_marks": [{"slot": "issues", "note": "<file title>, p.N", "url": "<drive link>"}]` — no text.
 - `static_db.py check` rejects Mains-slot cards in Phase 1; `report` counts the pointers; `gaps <Subject> --mains-marks` lists them for Phase 2.
