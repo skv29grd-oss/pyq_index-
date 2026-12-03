@@ -110,3 +110,13 @@ These were excluded from the `pyq` slot text for POL-056 and POL-058; the pyq ca
 The following mts (built in an earlier session as `pol_d.py`) were missing a required `judgment` or `committee` card when first checked, and six core/data/trap/lens cards exceeded the 35-word limit or had a broken locator citation; both were corrected in this pass:
 - Word-count/locator fixes: POL-031 core (locator `T8:pith and substance#2` was failing due to a case-sensitivity bug in the shared `pol_loc.locate()` helper, now fixed), POL-031/035/037/038/041/042/043/045/046/047/048 — trimmed to ≤35 words.
 - Added missing judgment/committee: POL-037 (Punchhi Commission on cesses), POL-038 (14th Finance Commission devolution increase), POL-039 (Mohit Minerals, 2022), POL-040 (Cauvery SC verdict, 2018), POL-044 (National Commission on Urbanisation), POL-045 (Kishansing Tomar, 2006).
+
+
+## Social Justice SJ-001..040 (3 Dec 2026)
+# SJ-001..040 conflicts / mis-tagged PYQs / notes-vs-official discrepancies
+
+- SJ-012: topic_map tags M2020-GS2-17 ('Micro-Finance as an anti-poverty vaccine... evaluate the role of Self Help Groups') to this micro-topic; the question is about SHG microfinance/women's empowerment, not communicable disease. Likely mis-tag — it fits SJ-021/SJ-027/SJ-040 instead.
+- SJ-018: topic_map tags P2026-084 (India's 'Bharat Forecast System' weather model) to this micro-topic; the question is about a meteorology/IIT Delhi forecasting model, unrelated to higher-education policy. Likely mis-tag.
+- SJ-022: topic_map tags M2014-GS2-12 (Olympic athletes, state-sponsored talent hunts vs reward mechanisms) and P2026-023 (mangrove ecosystems/climate resilience) to this micro-topic; neither concerns hunger or food security. Likely mis-tags.
+- SJ-013: topic_map tags P2026-038 (FAO's 'Four Betters' for Blue Transformation / sustainable fisheries at UNOC 2025) to this micro-topic; the question is about marine fisheries policy, not NCDs/nutrition labelling. Likely mis-tag. P2016-048 (millets nutrition scheme) is a reasonable fit and was not flagged.
+- SJ-011: topic_map tags P2023-030 (UNOPS S3i sustainable-infrastructure initiative, which lists 'Health care' as one of four sectors among several) to this micro-topic; the question is a general infrastructure-financing item, not specifically about India's public health system. Weak/likely mis-tag.
