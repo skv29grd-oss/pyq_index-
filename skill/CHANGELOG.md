@@ -2,6 +2,9 @@
 
 Archived copies of every earlier version are in `skill/versions/v<N>_<YYYY-MM-DD>/` (date = day archived).
 
+## v30 — 2026-12-03
+- Static DB: `skill/STATIC_DB.md` (definition of 100%, card format, pipeline, 18-day build schedule, daily/weekly/monthly maintenance), `skill/static_db.py` (check, report, gaps), empty `data/static_db/` (topic map, cards, file ledger, conflicts log). Daily run gains §10. User request, 3 Dec 2026.
+
 ## v29 — 2026-12-03
 - Syllabus base sources: the user's Drive subject notes come first (drive.google.com links accepted by syllabus_base.py, each with a "note" field: file title and page, rendered as [Notes: …]); official links fill gaps. User request, 3 Dec 2026.
 
