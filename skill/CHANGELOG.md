@@ -2,6 +2,9 @@
 
 Archived copies of every earlier version are in `skill/versions/v<N>_<YYYY-MM-DD>/` (date = day archived).
 
+## v34 — 2026-12-04
+- New P-0a: every shortlisted candidate gets a q.py PYQ screen before selection. Drop reasons are only the cap or low exam value (no PYQ hit and no core syllabus hook); a missing source link is never a reason, the item is sourced under §8 and added to the recall bank. O-5 reply lists each dropped item with its reason and q.py result. §8 cross-references P-0a. User request, 4 Dec 2026, after the v33 December rerun dropped seven PYQ-linked items for want of links.
+
 ## v33 — 2026-12-04
 - Newspaper reading is tiered (new P-1a): Tier A (editorial/op-ed, Text & Context and explainers, national news, World, Science, business "In brief") read in full; Tier B (front page, State pages, rest of business, supplements) by headline + first paragraph; Tier C (sports except Prelims-able, city crime, entertainment, obituaries, classifieds, puzzles, ads) skipped. Unclear pages default to Tier A. I-1, P-1, run checklist and O-5 reply updated (reply names the Tier A sections read). User request, 4 Dec 2026.
 
