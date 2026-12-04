@@ -2,6 +2,9 @@
 
 Archived copies of every earlier version are in `skill/versions/v<N>_<YYYY-MM-DD>/` (date = day archived).
 
+## v33 — 2026-12-04
+- Newspaper reading is tiered (new P-1a): Tier A (editorial/op-ed, Text & Context and explainers, national news, World, Science, business "In brief") read in full; Tier B (front page, State pages, rest of business, supplements) by headline + first paragraph; Tier C (sports except Prelims-able, city crime, entertainment, obituaries, classifieds, puzzles, ads) skipped. Unclear pages default to Tier A. I-1, P-1, run checklist and O-5 reply updated (reply names the Tier A sections read). User request, 4 Dec 2026.
+
 ## v32 — 2026-12-03
 - Static DB: GS2 and GS3 micro-topics now need Prelims + Mains cards (Mains slots allowed for GS2/GS3 only); other papers keep Phase 1. New Drive material for Environment, S&T, IR, Internal Security and DM added to the file ledger. User request, 3 Dec 2026.
 
