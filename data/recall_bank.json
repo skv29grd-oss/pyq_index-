@@ -24200,5 +24200,380 @@
     "checked": "2026-12-04"
    }
   ]
+ },
+ "Industrial output — IIP new series, base 2022-23": {
+  "prelims": [
+   {
+    "text": "MoSPI revised the IIP base year from 2011-12 to 2022-23; the new series was first released on 1 June 2026.",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1780313993800_1a9135d6-31f5-4b01-be81-a5c58e59fbea_Press_Release_IIP_2022-23.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "The new IIP adds minor minerals, rare earth minerals, gas supply, water supply and sewerage and waste management.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026525875601.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "The 2011-12 and 2022-23 IIP series are linked by the Geometric Mean method.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026525875601.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "Since June 2026 MoSPI compiles the IIP with Output PPI as deflator, replacing the WPI-based version.",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1782727994645_1af6a37e-b7fb-4ee8-bf52-96fcea2a47e2_IIP_Press_release_May_2026.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "The Quick Estimate of IIP is released on the 28th of every month.",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034034695_65895831-21ce-48a0-91b9-d870b045084a_IIP_Press_Release_October_2026.pdf",
+    "checked": "2026-12-04"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "IIP grew 13.2% in October 2026, up from 6.7% (Quick Estimate) in September 2026.",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034034695_65895831-21ce-48a0-91b9-d870b045084a_IIP_Press_Release_October_2026.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Committee]",
+    "text": "A Technical Advisory Committee (TAC-IIP) guided the base revision; its report was released before the new series.",
+    "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779716417577_37f022e4-11c0-4ba5-a83f-7beafcb857bd_1779702577643-Report_of_TAC_IIP_Final.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "MoSPI released an Output PPI series with base 2022-23 on 15 June 2026, now used to compile IIP.",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1782727994645_1af6a37e-b7fb-4ee8-bf52-96fcea2a47e2_IIP_Press_release_May_2026.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Quick Estimates are revised in later releases under the IIP revision policy, so one-month spikes need caution.",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1790590696008_1b346687-0a5f-445a-83a2-28283c586094_IIP_Press_Release_August_2026.pdf",
+    "checked": "2026-12-04"
+   }
+  ]
+ },
+ "NBFC regulation — Upper Layer and Tata Sons listing": {
+  "prelims": [
+   {
+    "text": "RBI Scale Based Regulation (22 October 2021) puts NBFCs in Base, Middle, Upper and Top layers.",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12179&Mode=0",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "The Top Layer is ideally expected to stay empty.",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12179&Mode=0",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "Under the 2021 framework, government-owned NBFCs sat only in the Base or Middle Layer.",
+    "url": "https://www.rbi.org.in/scripts/bs_circularindexdisplay.aspx/BS_CircularIndexDisplay.aspx?Id=12179",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "Tata Sons Private Limited, a Core Investment Company, is on the RBI 2026-27 Upper Layer list (6 August 2026).",
+    "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63301",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "RBI June 2026 amendments moved Upper Layer identification to an asset-size test of ₹1,00,000 crore and above.",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63009",
+    "checked": "2026-12-04"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Upper Layer NBFCs follow Middle Layer rules plus extra norms on capital, governance and disclosure.",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12179",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Data]",
+    "text": "The framework keeps the top ten NBFCs by asset size always in the Upper Layer.",
+    "url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR9755816872919874356B69ED5CB3415DB20.PDF",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "June 2026 amendment directions also brought government-owned NBFCs into the Upper Layer.",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63009",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "RBI 2021 discussion paper cited regulatory arbitrage and systemic risk from large NBFCs as the case for scale-based rules.",
+    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=20316",
+    "checked": "2026-12-04"
+   }
+  ]
+ },
+ "Copyright and AI training — OpenAI v ANI and DPIIT model": {
+  "prelims": [
+   {
+    "text": "Section 52 of the Copyright Act, 1957 lists acts that are not infringement, such as fair dealing for research or review.",
+    "url": "https://copyright.gov.in/exceptions.aspx",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "Fair dealing under Section 52(1)(a) covers any work except a computer programme.",
+    "url": "https://copyright.gov.in/exceptions.aspx",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "DPIIT set up an eight-member committee on generative AI and copyright on 28 April 2025.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200741&reg=3&lang=1",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "Part 1 of the DPIIT working paper (December 2025) is titled One Nation One License One Payment.",
+    "url": "https://www.dpiit.gov.in/static/uploads/2025/12/ff266bbeed10c48e3479c941484f3525.pdf",
+    "checked": "2026-12-04"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Committee]",
+    "text": "The DPIIT paper proposes a hybrid model: blanket licence for AI training on lawfully accessed works, with royalties to rights holders.",
+    "url": "https://www.dpiit.gov.in/static/uploads/2025/12/ff266bbeed10c48e3479c941484f3525.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "It assessed voluntary licensing, a text-and-data-mining exception, and collective and extended collective licensing.",
+    "url": "https://www.dpiit.gov.in/static/uploads/2025/12/ff266bbeed10c48e3479c941484f3525.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The paper reviewed AI-copyright approaches in the US, Japan, UK, EU and Singapore.",
+    "url": "https://www.dpiit.gov.in/static/uploads/2025/12/ff266bbeed10c48e3479c941484f3525.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "India AI Governance Guidelines call copyright contested, with divergent views from tech firms, publishers and creators.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025115685601.pdf",
+    "checked": "2026-12-04"
+   }
+  ]
+ },
+ "India–UAE — CEPA, BIT and energy partnership": {
+  "prelims": [
+   {
+    "text": "India and the UAE signed the CEPA in February 2022.",
+    "url": "https://www.indembassyuae.gov.in/page/bilateral-economic-and-commercial-relations/",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "The India-UAE Bilateral Investment Treaty, signed in February 2024, took effect on 31 August 2024.",
+    "url": "https://www.indembassyuae.gov.in/page/bilateral-economic-and-commercial-relations/",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "An RBI-Central Bank of UAE MoU (15 July 2023) set up a Local Currency Settlement system for INR and AED.",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/India_UAE2024n.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "In FY 2024-25 the UAE was India fourth-largest crude source and largest LPG supplier.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=158628&amp=&ModuleId=3&amp=&reg=44&amp=&lang=1",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "The UAE is the only country participating in India Strategic Petroleum Reserve programme.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=158628&amp=&ModuleId=3&amp=&reg=44&amp=&lang=1",
+    "checked": "2026-12-04"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "India-UAE trade reached a record US$ 101.25 billion in FY 2025-26.",
+    "url": "https://www.indembassyuae.gov.in/page/bilateral-economic-and-commercial-relations/",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Example]",
+    "text": "In January 2026 both sides agreed to double bilateral trade to US$ 200 billion by 2032.",
+    "url": "https://www.indembassyuae.gov.in/page/bilateral-economic-and-commercial-relations/",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Over 4.5 million Indians live in the UAE, a living bridge of the relationship.",
+    "url": "https://mea.gov.in/media-briefings.htm?dtl%2F41140%2FTranscript_of_Special_Briefing_by_MEA_on_the_Prime_Ministers_visit_to_UAE_Netherlands_Sweden_Norway_and_Italy_May_13_2026=",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "An ISPRL-ADNOC agreement deepens UAE role in India strategic reserves and LNG and LPG storage.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2261611&reg=48&lang=2",
+    "checked": "2026-12-04"
+   }
+  ]
+ },
+ "Local body finance — 16th Finance Commission grants and audit": {
+  "prelims": [
+   {
+    "text": "The 16th Finance Commission (Chair: Arvind Panagariya) report for 2026-31 was tabled on 1 February 2026.",
+    "url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "It recommended ₹7,91,493 crore in grants for local governments for 2026-31.",
+    "url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "Rural local bodies get ₹4,35,236 crore and urban local bodies ₹3,56,257 crore.",
+    "url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "Rural local body grants are split into basic and performance components.",
+    "url": "https://www.indiabudget.gov.in/doc/16fc.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "Local body grants flow from Articles 280(3)(bb) and 280(3)(c).",
+    "url": "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2026/05/202605201532742448.pdf",
+    "checked": "2026-12-04"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "The 15th FC provided ₹4,36,361 crore for local bodies for 2021-26.",
+    "url": "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2026/05/202605201532742448.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Rural local bodies get a basic grant of ₹3,48,188 crore and a performance grant of ₹87,048 crore.",
+    "url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Committee]",
+    "text": "The 13th FC held that local bodies should share in the buoyancy of Union taxes.",
+    "url": "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2026/05/202605201532742448.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Most States have not devolved funds, functions and functionaries for urban planning to urban local bodies.",
+    "url": "https://prsindia.org/policy/report-summaries/reforms-in-urban-planning-capacity-in-india",
+    "checked": "2026-12-04"
+   }
+  ]
+ },
+ "Police reforms — DGP appointment and Prakash Singh directions": {
+  "prelims": [
+   {
+    "text": "Prakash Singh v Union of India (WP(C) 310 of 1996) was decided on 22 September 2006.",
+    "url": "https://api.sci.gov.in/jonew/judis/28072.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "States must pick the DGP from three senior-most officers empanelled by UPSC and give a minimum two-year tenure.",
+    "url": "https://www.mha.gov.in/sites/default/files/PoliceReforms(E)070410_0.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "Prakash Singh directed every State to set up a State Security Commission.",
+    "url": "https://www.mha.gov.in/sites/default/files/PoliceReforms(E)070410_0.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "A Police Establishment Board decides postings and transfers of officers below Deputy Superintendent rank.",
+    "url": "https://prsindia.org/policy/discussion-papers/police-reforms-india",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "A Committee on National Security and Central Police Personnel Welfare was set up on 2 January 2017 for DG-level central appointments.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=175277",
+    "checked": "2026-12-04"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Judgment]",
+    "text": "Prakash Singh directions were issued under Article 32 read with Article 142, to apply until legislatures enact laws.",
+    "url": "https://api.sci.gov.in/supremecourt/2020/25615/25615_2020_5_1501_31327_Judgement_16-Nov-2021.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "The Supreme Court held the concept of an acting DGP should not exist under Prakash Singh.",
+    "url": "https://www.drishtiias.com/pdf/1790401100.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Police is a State subject; the Centre can only persuade States to adopt reforms.",
+    "url": "https://www.mha.gov.in/sites/default/files/PoliceReforms(E)070410_0.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Replace the Police Act, 1861, one of the reform measures listed by the Home Ministry.",
+    "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2015-pdfs/ls-040815/2316.pdf",
+    "checked": "2026-12-04"
+   }
+  ]
+ },
+ "Tibet — Dalai Lama succession and Gaden Phodrang": {
+  "prelims": [
+   {
+    "text": "Panchsheel was first set out in the India-China Agreement on Trade and Intercourse with the Tibet region, 29 April 1954.",
+    "url": "https://www.mea.gov.in/Uploads/PublicationDocs/191_panchsheel.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "Panchsheel principles include mutual non-aggression, non-interference and peaceful co-existence.",
+    "url": "https://www.mea.gov.in/Uploads/PublicationDocs/191_panchsheel.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "On 1 April 1950 India became the first non-socialist bloc country to establish relations with the PRC.",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/India-china-072026.pdf",
+    "checked": "2026-12-04"
+   },
+   {
+    "text": "The India-China Special Representatives mechanism on the boundary was set up in 2003.",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/India-china-072026.pdf",
+    "checked": "2026-12-04"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Government of India takes no position on matters of faith and religion, including Dalai Lama succession (Rajya Sabha, 21 August 2025).",
+    "url": "https://mea.gov.in/rajya-sabha.htm?dtl%2F40022%2FQUESTION+NO3278+DALAI+LAMAS+SUCCESSION=",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "In 2003 India reiterated that it recognises the Tibet Autonomous Region as part of PRC territory.",
+    "url": "https://mea.gov.in/bilateral-documents.htm?dtl%2F6363%2FJoint+Declaration+by+the+Republic+of+India+an=",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The 2003 Joint Declaration records India one China policy as unaltered and bars anti-China political activity by Tibetans in India.",
+    "url": "https://mea.gov.in/bilateral-documents.htm?dtl%2F6363%2FJoint+Declaration+by+the+Republic+of+India+an=",
+    "checked": "2026-12-04"
+   },
+   {
+    "tag": "[Example]",
+    "text": "China marked Panchsheel 60th anniversary in Beijing on 28 June 2014, reiterating commitment to it.",
+    "url": "https://mea.gov.in/rajya-sabha.htm?dtl%2F23798%2FQ+NO2340+ADHERENCE+TO+=",
+    "checked": "2026-12-04"
+   }
+  ]
  }
 }
