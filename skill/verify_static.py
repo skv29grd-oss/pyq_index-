@@ -1,4 +1,4 @@
-r"""Static DB verification tools (v36, allowlist v39). Protocol: skill/VERIFY_STATIC.md.
+r"""Static DB verification tools (v36, allowlist v39, v40). Protocol: skill/VERIFY_STATIC.md.
 
 Run from anywhere; repo root is found from this file.
   python3 -I skill/verify_static.py precheck <MT-ID ...> [--bank pyq_bank.json]
@@ -39,7 +39,7 @@ TIER1_SEARCH = [
     'pib.gov.in', 'mha.gov.in', 'mea.gov.in', 'finmin.nic.in', 'indiabudget.gov.in', 'dea.gov.in', 'niti.gov.in',
     'rbi.org.in', 'mospi.gov.in', 'eci.gov.in', 'cag.gov.in', 'sci.gov.in', 'main.sci.gov.in', 'upsc.gov.in',
     'india.gov.in', 'prsindia.org', 'cvc.gov.in', 'nhrc.nic.in', 'ncw.nic.in', 'ncpcr.gov.in', 'education.gov.in',
-    'meity.gov.in', 'moef.gov.in', 'un.org', 'imf.org', 'worldbank.org', 'wto.org', 'who.int', 'icj-cij.org',
+    'meity.gov.in', 'moef.gov.in', 'sebi.gov.in', 'irdai.gov.in', 'pfrda.org.in', 'ibbi.gov.in', 'mohua.gov.in', 'un.org', 'imf.org', 'worldbank.org', 'wto.org', 'who.int', 'icj-cij.org',
     'icc-cpi.int', 'fatf-gafi.org', 'oecd.org', 'ilo.org', 'unesco.org',
 ]
 TIER2_SEARCH = ['drishtiias.com', 'nextias.com', 'vajiramandravi.com', 'thehindu.com', 'indianexpress.com']

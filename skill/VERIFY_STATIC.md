@@ -17,6 +17,9 @@ Goal: no unchecked fact in a card the reader will memorise. Builder and verifier
 - **Tier 2, coaching and analysis:** Drishti, Next IAS, Vajiram and Ravi, The Hindu, Indian Express. Use to find the primary page and to pass analysis cards. Coaching sites copy each other, so agreement between them is not verification. A fact card supported only by Tier 2 is stored `unverified`.
 - The verifier calls WebSearch with `allowed_domains` set to Tier 1 first; Tier 2 only if Tier 1 has no hit. If Tier 1 has nothing after two searches, the claim is `UNVERIFIABLE`; do not widen to other sites.
 - Batch with `--group` so cards that share a source sit together: open each source once and answer all its cards from it. Fetch with a narrow prompt (the section or paragraph needed), not the whole document.
+- Measured in the December 2026 run (208 cards): about 9k tokens per card in batches of 18 to 26 grouped cards; a 7-card pilot cost 16k per card. Tier 2 search failed (proxy HTTP 400), so only Tier 1 is usable. Plan batches of 20 to 25 cards grouped by topic and source.
+- Many 2025-26 cards were outdated or wrong when checked (rates, tariffs, bill status, index ranks). Ask the verifier to check the latest PRS, PIB, RBI and MoSPI releases for any card with a 2025+ date.
+- Corrected cards go to a second fresh verifier with the earlier source URLs as hints. If a corrected card keeps a sentence that stays unverifiable, delete that sentence; a card whose text is a strict subset of its SUPPORTED claims keeps its verified status.
 - Second vote only for `CONTRADICTED` and `OUTDATED` fact cards; analysis cards skip it.
 
 ## Verifier protocol (give this to the agent verbatim)

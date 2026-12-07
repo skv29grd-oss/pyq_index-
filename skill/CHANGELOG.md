@@ -2,6 +2,9 @@
 
 Archived copies of every earlier version are in `skill/versions/v<N>_<YYYY-MM-DD>/` (date = day archived).
 
+## v40 — 2026-12-07
+- Verifier Tier 1 list adds sebi.gov.in, irdai.gov.in, pfrda.org.in, ibbi.gov.in and mohua.gov.in. VERIFY_STATIC.md adds the measured cost from the December 2026 run (about 9k tokens per card in grouped batches of 18 to 26), the rule to check the latest releases for 2025+ cards, and the rules for corrected cards (second fresh verifier with source hints; unverifiable sentences deleted; a subset of SUPPORTED claims keeps verified). Data: 208 December cards rewritten and checked (data/static_db/verification/dec2026/). User request, 7 Dec 2026.
+
 ## v39 — 2026-12-07
 - Static DB verification uses a source allowlist (`verify_static.py`, `VERIFY_STATIC.md`): verifier searches only Tier 1 (official and primary: India Code, legislative.gov.in, sansad.in, PIB, ministries, RBI, MoSPI, ECI, CAG, sci.gov.in, UPSC, PRS, UN bodies) and Tier 2 (Drishti, Next IAS, Vajiram and Ravi, The Hindu, Indian Express). A fact card is marked verified only on a Tier 1 source; Tier 2 can pass analysis cards and helps find the primary page. `batch --group` puts cards that share a source next to each other so the source is opened once; `domains` prints the lists for WebSearch `allowed_domains`. User request, 7 Dec 2026, to cut verification tokens.
 
