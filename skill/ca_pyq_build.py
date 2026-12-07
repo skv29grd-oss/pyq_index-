@@ -22,6 +22,7 @@ of today's rows only. This script is the single source of truth for the look —
 import argparse, csv, json, math, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import syllabus_base as SB   # v28
+import subtopic_map as SM    # v38
 from collections import Counter, OrderedDict
 from datetime import datetime, timedelta
 from openpyxl import Workbook
@@ -438,6 +439,49 @@ def build(rows, out_xlsx, all_rows=None):
     wt.sheet_properties.tabColor = '548235'
     wt.page_setup.orientation = 'landscape'
 
+    # ---------- Sheet 3b: Subtopic Cards (v38): one card per logged subtopic, from the Static DB via data/subtopic_map.json ----------
+    wc = wb.create_sheet('Subtopic Cards')
+    wc.column_dimensions['A'].width = 20; wc.column_dimensions['B'].width = 100
+    wc.sheet_view.showGridLines = False
+    SMAP, SCARDS = SM.load_map(), SM.load_cards()
+    rc, shown, skipped = 1, 0, 0
+    for e in reg:
+        rows_ = SM.render(e['sub'], SMAP, SCARDS, mains=e['tag'].startswith(('GS2', 'GS3')))
+        base = SB.render(e['sub'], SBASE)
+        if not rows_ and not base:
+            skipped += 1
+            continue
+        shown += 1
+        wc.merge_cells(start_row=rc, start_column=1, end_row=rc, end_column=2)
+        c = wc.cell(rc, 1, f"{e['sub']}   \u00b7   score {e['score']}   \u00b7   {e['best']}")
+        c.font = F(bold=True, color='FFFFFF'); c.fill = fill(NAVY)
+        c.alignment = Alignment(vertical='center', horizontal='left', indent=1, wrap_text=True)
+        wc.row_dimensions[rc].height = max(26, est_height(c.value, 118))
+        rc += 1
+        card = [('Syllabus', e['tag'], 'tag'), ('PYQ years', f"{', '.join(e['yrs']) or chr(0x2014)}   \u2014   {' + '.join(e['paps']) or chr(0x2014)}", 'years')]
+        card += [(lab, txt, 'slot') for lab, txt in rows_] + ([('Syllabus base', base, 'base')] if base else [])
+        for label, val, kind in card:
+            a, b = wc.cell(rc, 1, label), wc.cell(rc, 2, val)
+            a.font = F(bold=True, color=SLATE); a.alignment = TOP
+            a.border = Border(bottom=THIN); b.border = Border(bottom=THIN); b.alignment = TOP
+            b.font = F(bold=True, color=SLATE) if kind == 'tag' else F(bold=True, color=NAVY) if kind == 'years' else F()
+            if kind == 'base':
+                b.fill = fill('FFF7E6')
+            elif kind == 'slot' and label in ('Prelims trap',):
+                b.fill = fill('FDECEA')
+            elif kind == 'slot' and label in ('Significance', 'Issues', 'Counterpoint', 'Way forward', 'Quote', 'Cross-link'):
+                b.fill = fill('F4F9F1')
+            wc.row_dimensions[rc].height = max(est_height(val, 100), est_height(label, 20))
+            rc += 1
+        wc.row_dimensions[rc].height = 10
+        rc += 2
+    if not shown:
+        wc.cell(1, 1, 'No static cards yet for the logged subtopics.').font = F()
+    wc.freeze_panes = 'A1'
+    wc.sheet_properties.tabColor = 'C55A11'
+    wc.page_setup.orientation = 'portrait'
+    print(f'Subtopic Cards: {shown} subtopics with static content, {skipped} without')
+
     # ---------- Sheet 4: High-Probability (7 days) (v22): weekly ranked themes ----------
     wq = wb.create_sheet('High-Probability (7 days)')
     end = max((x[0] for x in (all_rows if all_rows is not None else rows)), default='')
@@ -547,6 +591,7 @@ def build(rows, out_xlsx, all_rows=None):
         ('Revision Cards', 'Read-first view. One card per news item, newest day first; two columns so it reads on a phone without sideways scrolling.'),
         ('Master Log', 'The same data as a filterable table. Filter Match = Direct or a GS Area; sort by PYQ Years.'),
         ('Topic Register', 'Topic-wise Mains revision: one row per syllabus subtopic across all months (from 31 Oct 2026, when the Syllabus Tag starts). It grows with every CA date: all dates, every headline, all PYQ years and papers, the latest Prelims and Mains recall and the V&R syllabus base. Sorted by Score.'),
+        ('Subtopic Cards', 'Static revision card per logged subtopic, same order as the Topic Register: Core, Lens, Judgment, Committee, Data, Example, Prelims trap and, for GS2/GS3, Significance, Issues, Counterpoint, Way forward, Quote, Cross-link, then the Syllabus base block. Cards come from the Static DB through data/subtopic_map.json. Marks: \u2713 verified against a primary source, ? not yet verified (check before relying on it), \u26a0 disputed. A subtopic with no static content yet is not shown.'),
         ('High-Probability (7 days)', 'The 15 highest-scoring subtopics that appeared in the last 7 days of the log. Score = (number of distinct PYQ years + 1) \u00d7 number of CA dates: often asked and keeps returning in the news = likely in 2027. The +1 keeps never-asked (Emerging) themes in the ranking.'),
         ('PYQ Year Frequency', 'How many logged items link to each PYQ year, and how many of those are Direct.'),
         ('PYQ Bank', 'Every past question matched in these rows, once: PYQ ID, paper, year, full text, how many CA items matched it and on which dates (most-matched first). From 4 Nov 2026 the data CSV stores PYQ IDs; the cards and Master Log show the full text from the bank.'),

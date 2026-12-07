@@ -2,6 +2,9 @@
 
 Archived copies of every earlier version are in `skill/versions/v<N>_<YYYY-MM-DD>/` (date = day archived).
 
+## v38 — 2026-12-07
+- New workbook tab "Subtopic Cards" (`ca_pyq_build.py`, after Topic Register): one card per logged subtopic with the Static DB cards in slot order (Core, Lens, Judgment, Committee/report, Data, Example, Prelims trap; GS2/GS3 also Significance, Issues, Counterpoint, Way forward, Quote, Cross-link) and the Syllabus base block. New `skill/subtopic_map.py` + `data/subtopic_map.json` (346 subtopics reviewed: 292 mapped to micro-topics, 54 no match). Cards are read from the Static DB at build time (no copy); verification marks ✓ / ? / ⚠; micro-topic ids replaced by readable names. How to Use lists the tab. §10 step 5 added. User request, 7 Dec 2026.
+
 ## v37 — 2026-12-07
 - Static DB frozen as a reference (no bulk build, no verification sweep, no daily/weekly static maintenance). Daily run writes the Syllabus base only for subtopics that appear in the day's rows (§9), reusing verified Static DB cards when a matching micro-topic exists. §10 rewritten; STATIC_DB.md bannered. Reason: token cost of building and verifying the whole bank. User request, 7 Dec 2026.
 
