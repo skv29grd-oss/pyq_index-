@@ -1,3 +1,5 @@
+> **FROZEN (v37, 7 Dec 2026).** The Static DB is kept as a reference only. The build schedule (section 4), daily and weekly maintenance (section 5) and the verification sweep are not run. Static content is written per subtopic as it appears in the daily CA run (SKILL.md section 10). State at freeze: 344 of 944 micro-topics complete (GS2 Polity, IR, Social Justice, Governance 100%; Economy 30/88, Environment 15/85; the rest not started); 3 topics verified (POL-116, IR-064, SJ-026).
+
 # Static DB — methodology to close every gap in the static portion (v30)
 
 Goal: 100% of the static syllabus held as complete, sourced, exam-ready cards on GitHub (`data/static_db/`), so revision and the daily CA run both draw on one complete bank. **Phase 1 (now → Prelims, 23 May 2027): Prelims slots only.** **Phase 2 (after Prelims): Mains slots.** Phase 1 must not become Mains-heavy.

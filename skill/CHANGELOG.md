@@ -2,6 +2,9 @@
 
 Archived copies of every earlier version are in `skill/versions/v<N>_<YYYY-MM-DD>/` (date = day archived).
 
+## v37 — 2026-12-07
+- Static DB frozen as a reference (no bulk build, no verification sweep, no daily/weekly static maintenance). Daily run writes the Syllabus base only for subtopics that appear in the day's rows (§9), reusing verified Static DB cards when a matching micro-topic exists. §10 rewritten; STATIC_DB.md bannered. Reason: token cost of building and verifying the whole bank. User request, 7 Dec 2026.
+
 ## v36 — 2026-12-07
 - Static DB verification: new `skill/verify_static.py` (precheck, batch with planted-error canaries, score, apply, vreport) and `skill/VERIFY_STATIC.md` (pre-check, fresh verifier agents that never see the builder's reasoning, second vote on contradictions, 95% canary catch rate before real use, separate fixer). Cards gain `verified` (official | analysis | unverified | contradicted | outdated | disputed), `verified_on`, `vsource`; card text is never changed by `apply`. User request, 7 Dec 2026 (GS2 first, pilot on POL-116, IR-064, SJ-026).
 
