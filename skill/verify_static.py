@@ -1,4 +1,4 @@
-r"""Static DB verification tools (v36). Protocol: skill/VERIFY_STATIC.md.
+r"""Static DB verification tools (v36, allowlist v39). Protocol: skill/VERIFY_STATIC.md.
 
 Run from anywhere; repo root is found from this file.
   python3 -I skill/verify_static.py precheck <MT-ID ...> [--bank pyq_bank.json]
@@ -11,6 +11,8 @@ Run from anywhere; repo root is found from this file.
         write verified / verified_on / vsource into cards.jsonl (text never changed); contradictions go to the fix queue
   python3 -I skill/verify_static.py vreport [PAPER]
         verified counts per subject
+  python3 -I skill/verify_static.py domains
+        print the Tier 1 / Tier 2 allowlists (JSON) to pass as WebSearch allowed_domains (v39)
 
 Card id (cid) = "<MT>#<n>", n = 1-based order of that micro-topic's cards in cards.jsonl.
 """
@@ -29,6 +31,27 @@ OFFICIAL_HOSTS = {
     'worldbank.org', 'who.int', 'icj-cij.org', 'icc-cpi.int', 'unesco.org', 'ilo.org', 'oecd.org', 'fatf-gafi.org',
     'ncert.nic.in', 'education.gov.in', 'meity.gov.in', 'nhrc.nic.in', 'ncw.nic.in', 'ncpcr.gov.in', 'cvc.gov.in',
 }
+# v39 source allowlist. Verifier searches only these domains (WebSearch allowed_domains).
+# Tier 1 = official or primary: can mark a fact card verified. Tier 2 = coaching / analysis: finds the primary
+# page, and can pass analysis cards, but never marks a fact card verified on its own.
+TIER1_SEARCH = [
+    'indiacode.nic.in', 'legislative.gov.in', 'egazette.gov.in', 'sansad.in', 'loksabha.nic.in', 'rajyasabha.nic.in',
+    'pib.gov.in', 'mha.gov.in', 'mea.gov.in', 'finmin.nic.in', 'indiabudget.gov.in', 'dea.gov.in', 'niti.gov.in',
+    'rbi.org.in', 'mospi.gov.in', 'eci.gov.in', 'cag.gov.in', 'sci.gov.in', 'main.sci.gov.in', 'upsc.gov.in',
+    'india.gov.in', 'prsindia.org', 'cvc.gov.in', 'nhrc.nic.in', 'ncw.nic.in', 'ncpcr.gov.in', 'education.gov.in',
+    'meity.gov.in', 'moef.gov.in', 'un.org', 'imf.org', 'worldbank.org', 'wto.org', 'who.int', 'icj-cij.org',
+    'icc-cpi.int', 'fatf-gafi.org', 'oecd.org', 'ilo.org', 'unesco.org',
+]
+TIER2_SEARCH = ['drishtiias.com', 'nextias.com', 'vajiramandravi.com', 'thehindu.com', 'indianexpress.com']
+
+
+def tier(u):
+    if is_official(u) or host(u) in TIER1_SEARCH:
+        return 1
+    h = host(u)
+    return 2 if any(h == d or h.endswith('.' + d) for d in TIER2_SEARCH) else 0
+
+
 ABSOLUTES = re.compile(r'\b(only|never|always|all|every|none|first|last|largest|smallest|highest|lowest|sole|entire)\b', re.I)
 
 
@@ -164,6 +187,8 @@ def mutate(text, rng, used=None):
 
 
 def cmd_batch(args):
+    group = '--group' in args
+    args = [a for a in args if a != '--group']
     donors = opt(args, '--canaries', '')
     per = int(opt(args, '--per', '3'))
     keyf = opt(args, '--key', None)
@@ -195,8 +220,12 @@ def cmd_batch(args):
             cards.append({'cid': cid, 'topic': tm[d]['title'], 'slot': c['slot'], 'kind': 'fact', 'text': new,
                           'sources': [s.get('url') or s.get('note') for s in c['src']]})
             key[cid] = {'donor_cid': c['_cid'], 'original': orig, 'planted': rep, 'what': desc}
-    rng.shuffle(cards)
-    json.dump({'cards': cards}, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if group:
+        # v39: cards that rely on the same first source sit together so the verifier opens each source once
+        cards.sort(key=lambda x: (next((u for u in x['sources'] if u and u.startswith('http') and 'drive.google' not in u), '~'), x['cid']))
+    else:
+        rng.shuffle(cards)
+    json.dump({'allowed_domains': {'tier1': TIER1_SEARCH, 'tier2': TIER2_SEARCH}, 'cards': cards}, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     if keyf:
         json.dump(key, open(keyf, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'batch {out}: {len(cards)} cards ({len(key)} canaries)')
@@ -275,6 +304,10 @@ def cmd_apply(args):
     print(f'applied to {changed} cards; fix queue +{len(fixq)}')
 
 
+def cmd_domains(args):
+    print(json.dumps({'tier1': TIER1_SEARCH, 'tier2': TIER2_SEARCH}, indent=1))
+
+
 def cmd_vreport(args):
     paper = args[0] if args else None
     tm = topic_map()
@@ -291,7 +324,7 @@ def cmd_vreport(args):
 
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
-    fn = {'precheck': cmd_precheck, 'batch': cmd_batch, 'score': cmd_score, 'apply': cmd_apply, 'vreport': cmd_vreport}.get(cmd)
+    fn = {'precheck': cmd_precheck, 'batch': cmd_batch, 'score': cmd_score, 'apply': cmd_apply, 'vreport': cmd_vreport, 'domains': cmd_domains}.get(cmd)
     if not fn:
         sys.exit(__doc__)
     fn(sys.argv[2:])

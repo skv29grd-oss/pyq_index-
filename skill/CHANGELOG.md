@@ -2,6 +2,9 @@
 
 Archived copies of every earlier version are in `skill/versions/v<N>_<YYYY-MM-DD>/` (date = day archived).
 
+## v39 — 2026-12-07
+- Static DB verification uses a source allowlist (`verify_static.py`, `VERIFY_STATIC.md`): verifier searches only Tier 1 (official and primary: India Code, legislative.gov.in, sansad.in, PIB, ministries, RBI, MoSPI, ECI, CAG, sci.gov.in, UPSC, PRS, UN bodies) and Tier 2 (Drishti, Next IAS, Vajiram and Ravi, The Hindu, Indian Express). A fact card is marked verified only on a Tier 1 source; Tier 2 can pass analysis cards and helps find the primary page. `batch --group` puts cards that share a source next to each other so the source is opened once; `domains` prints the lists for WebSearch `allowed_domains`. User request, 7 Dec 2026, to cut verification tokens.
+
 ## v38 — 2026-12-07
 - New workbook tab "Subtopic Cards" (`ca_pyq_build.py`, after Topic Register): one card per logged subtopic with the Static DB cards in slot order (Core, Lens, Judgment, Committee/report, Data, Example, Prelims trap; GS2/GS3 also Significance, Issues, Counterpoint, Way forward, Quote, Cross-link) and the Syllabus base block. New `skill/subtopic_map.py` + `data/subtopic_map.json` (346 subtopics reviewed: 292 mapped to micro-topics, 54 no match). Cards are read from the Static DB at build time (no copy); verification marks ✓ / ? / ⚠; micro-topic ids replaced by readable names. How to Use lists the tab. §10 step 5 added. User request, 7 Dec 2026.
 
