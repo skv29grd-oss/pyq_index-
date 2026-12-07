@@ -39,7 +39,7 @@ The denominator is a fixed **Topic Map**, not the 64 broad syllabus lines.
 2. **Extract**: read each `text` file once (Drive read), cache text in the workspace (never pushed), pull cards into micro-topics.
 3. **OCR track**: scanned/handwritten and >60 MB files are split or OCR'd (download → `pdftoppm` + `tesseract`), then treated as text.
 4. **Gap fill**: `static_db.py gaps <subject>` lists missing slots; fill from official sources first, then other notes. Never invent; if no source, mark slot `N/A` with reason.
-5. **Verify**: schema + link allowlist + slot completeness (`static_db.py check`); fact-check every Core/Data/Judgment card against its official link; cross-note contradictions go to `data/static_db/conflicts.md` (e.g. MCF Bodies on ECI search committee) with the resolved version.
+5. **Verify**: independent verifier agents per `skill/VERIFY_STATIC.md` (v36); schema + link allowlist + slot completeness (`static_db.py check`); fact-check every Core/Data/Judgment card against its official link; cross-note contradictions go to `data/static_db/conflicts.md` (e.g. MCF Bodies on ECI search committee) with the resolved version.
 6. **Publish**: commit cards, ledger, report; rebuild the per-paper revision workbook; the Topic Register's Syllabus base column is filled from the micro-topics a CA subtopic maps to.
 
 ## 4. Build schedule (one subject block per working session, Prelims-first)

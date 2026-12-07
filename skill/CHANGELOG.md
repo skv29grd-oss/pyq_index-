@@ -2,6 +2,9 @@
 
 Archived copies of every earlier version are in `skill/versions/v<N>_<YYYY-MM-DD>/` (date = day archived).
 
+## v36 — 2026-12-07
+- Static DB verification: new `skill/verify_static.py` (precheck, batch with planted-error canaries, score, apply, vreport) and `skill/VERIFY_STATIC.md` (pre-check, fresh verifier agents that never see the builder's reasoning, second vote on contradictions, 95% canary catch rate before real use, separate fixer). Cards gain `verified` (official | analysis | unverified | contradicted | outdated | disputed), `verified_on`, `vsource`; card text is never changed by `apply`. User request, 7 Dec 2026 (GS2 first, pilot on POL-116, IR-064, SJ-026).
+
 ## v35 — 2026-12-07
 - Static DB: removed the 35-word cap on card text. `static_db.py check` now only requires non-empty text; STATIC_DB.md card format says length follows the content (complete sentences, one idea per card, no trimming of meaning or context). Own words, a source on every card and the official-link rule are unchanged. Existing cards are not rewritten. User request, 7 Dec 2026.
 
