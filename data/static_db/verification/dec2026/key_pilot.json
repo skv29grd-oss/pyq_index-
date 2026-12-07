@@ -1,0 +1,14 @@
+{
+ "CX-01": {
+  "donor_cid": "POL-116#7",
+  "original": "Union",
+  "planted": "State",
+  "what": "body changed"
+ },
+ "CX-02": {
+  "donor_cid": "POL-116#8",
+  "original": "2025",
+  "planted": "2023",
+  "what": "year changed"
+ }
+}
