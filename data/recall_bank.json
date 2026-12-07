@@ -24575,5 +24575,110 @@
     "checked": "2026-12-04"
    }
   ]
+ },
+ "FPI debt — Single Access Route and bank bonds": {
+  "prelims": [
+   {
+    "text": "The Single Access Route replaces the General Route and Voluntary Retention Route for fresh FPI in eligible corporate debt, excluding money market instruments.",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64118",
+    "checked": "2026-12-07"
+   },
+   {
+    "text": "RBI issued the Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026, covering the Single Access Route and investment by NRIs and OCIs.",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+    "checked": "2026-12-07"
+   },
+   {
+    "text": "Banks could issue only regulatory-capital debt instruments and long-term bonds for infrastructure and affordable housing before the proposed general-purpose bonds.",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64118",
+    "checked": "2026-12-07"
+   },
+   {
+    "text": "General-purpose bonds of banks are proposed to be exempt from SLR; CRR on them is 3 per cent lower than the CRR on NDTL.",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
+    "checked": "2026-12-07"
+   },
+   {
+    "text": "Under the Master Direction, the General Route limit for corporate debt securities is 15 per cent of the outstanding corporate bond stock.",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12765",
+    "checked": "2026-12-07"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "Net FPI inflows surged to US$ 17.8 billion in November, against US$ 7.8 billion for the financial year till November.",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117",
+    "checked": "2026-12-07"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "RBI released a draft framework for banks to issue general-purpose bonds, exempt from SLR, with a lower CRR on such bonds.",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
+    "checked": "2026-12-07"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "FPI flows had reversed only in November, as investors diversified away from AI stocks, so inflows remain volatile.",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117",
+    "checked": "2026-12-07"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "One Single Access Route simplifies FPI entry; public comments on the draft bond framework will shape final rules.",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
+    "checked": "2026-12-07"
+   }
+  ]
+ },
+ "Smuggling — DRI Smuggling in India Report 2025-26": {
+  "prelims": [
+   {
+    "text": "DRI is the premier anti-smuggling intelligence and enforcement agency under the CBIC; it came into existence on 4 December.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2079913&reg=3&lang=2",
+    "checked": "2026-12-07"
+   },
+   {
+    "text": "DRI publishes the annual flagship Smuggling in India Report; the 2025-26 edition was released on 4 December 2026 with a DRI Manual.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345596&reg=48&lang=2",
+    "checked": "2026-12-07"
+   },
+   {
+    "text": "The 2024-25 edition of the report was released on 4 December 2025 at DRI's 68th Founding Day.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2198678&reg=3&lang=1",
+    "checked": "2026-12-07"
+   },
+   {
+    "text": "DRI was recently empowered under the Wildlife Protection Act to tackle wildlife smuggling.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2080783&reg=3&lang=2",
+    "checked": "2026-12-07"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "DRI booked 522 smuggling cases in 2022-23 involving seizures of Rs. 11,500 crore, including 1,450 kg gold and 1,300 kg heroin.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1982494&reg=48&lang=2",
+    "checked": "2026-12-07"
+   },
+   {
+    "tag": "[Example]",
+    "text": "In 2025-26 DRI seized 232 kg methamphetamine in the North-East, 137 kg on the southern coast, 270 kg mephedrone in Rajasthan and 71 kg heroin in Chennai.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345596&reg=48&lang=2",
+    "checked": "2026-12-07"
+   },
+   {
+    "tag": "[Scheme]",
+    "text": "The Finance Minister tied DRI's anti-drug operations to the national resolve for a Nasha Mukt Bharat.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345596&reg=48&lang=2",
+    "checked": "2026-12-07"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "The Revenue Secretary urged DRI to apprehend the masterminds and main kingpins of drug syndicates, not only carriers.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2080783&reg=3&lang=2",
+    "checked": "2026-12-07"
+   }
+  ]
  }
 }
