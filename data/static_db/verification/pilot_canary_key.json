@@ -1,0 +1,56 @@
+{
+ "CX-01": {
+  "donor_cid": "POL-117#7",
+  "original": "President",
+  "planted": "Governor",
+  "what": "body changed"
+ },
+ "CX-02": {
+  "donor_cid": "POL-117#8",
+  "original": "2023",
+  "planted": "2021",
+  "what": "year changed"
+ },
+ "CX-03": {
+  "donor_cid": "POL-117#3",
+  "original": "2023",
+  "planted": "2020",
+  "what": "year changed"
+ },
+ "CX-04": {
+  "donor_cid": "IR-065#2",
+  "original": "Parliament",
+  "planted": "State Legislature",
+  "what": "body changed"
+ },
+ "CX-05": {
+  "donor_cid": "IR-065#3",
+  "original": "2025",
+  "planted": "2023",
+  "what": "year changed"
+ },
+ "CX-06": {
+  "donor_cid": "IR-065#6",
+  "original": "2025",
+  "planted": "2023",
+  "what": "year changed"
+ },
+ "CX-07": {
+  "donor_cid": "SJ-027#6",
+  "original": "2024",
+  "planted": "2022",
+  "what": "year changed"
+ },
+ "CX-08": {
+  "donor_cid": "SJ-027#4",
+  "original": "Article 15",
+  "planted": "Article 13",
+  "what": "article number changed"
+ },
+ "CX-09": {
+  "donor_cid": "SJ-027#8",
+  "original": "2017",
+  "planted": "2014",
+  "what": "year changed"
+ }
+}

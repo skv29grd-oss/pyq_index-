@@ -271,3 +271,12 @@ bilateral/informal-mechanism-only relationships where no standing treaty body ex
 `judgment`, and `quote` where no attributed quote exists in the cached sources). Validated via
 `python3 ir_build2.py ir_e ir_f ir_g ir_h ir_i` (no ERR/INCOMPLETE lines) and
 `python3 -I -c "import json;[json.loads(l) for l in open(...)]"` on both output files.
+
+
+## Verification pilot (7 Dec 2026): POL-116, IR-064, SJ-026
+Canary test: 9 of 9 planted errors caught. First pass on 50 real cards; second vote on 8 flagged; fixes re-verified. Details in `data/static_db/verification/`.
+- POL-116#4 fixed: the TN judgment (8 Apr 2025) declared B.K. Pavitra (2019) per incuriam on justiciability of reservation of Bills, not on Article 361 immunity.
+- POL-116 quote card removed: "ceremonial conduit" is not in the 8 Apr 2025 judgment; quote slot set N/A in topic_map.
+- IR-064#3 fixed: iCET was replaced by TRUST on 13 Feb 2025.
+- SJ-026#2 fixed: the Idate Commission's mandate was listing and assessing DNT communities; a permanent commission was its recommendation.
+- DISPUTED (second verifier disagreed, human to decide): POL-116#2 and #5 (first said the 8 Apr 2025 holdings were superseded by the Presidential Reference opinion of 20 Nov 2025; second found them supported as statements of that judgment; card should add the Reference's qualification), IR-064#7 (wording on discounted oil and "only the condemnation vote"), SJ-026#4 ("often outside the SC/ST process entirely" overstated).
