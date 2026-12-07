@@ -53,7 +53,7 @@ def main():
         for c in cards():
             assert c['mt'] in tm, f"card for unknown micro-topic: {c['mt']}"
             assert c['slot'] in ALL_SLOTS, f"bad slot {c['slot']}"
-            assert c['text'].strip() and len(c['text'].split()) <= 35, f"text empty or >35 words: {c['text'][:50]}"
+            assert c['text'].strip(), f"text empty: {c['text'][:50]}"
             assert c.get('src'), f"card needs a source: {c['text'][:50]}"
             assert c['slot'] in PRELIMS_SLOTS or tm[c['mt']]['paper'] in MAINS_NOW or '--mains' in sys.argv, f"{c['mt']}: Mains slot '{c['slot']}' allowed now only for GS2/GS3; record a mains_marks pointer instead"
         for mt, m in tm.items():

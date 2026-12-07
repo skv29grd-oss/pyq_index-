@@ -2,6 +2,9 @@
 
 Archived copies of every earlier version are in `skill/versions/v<N>_<YYYY-MM-DD>/` (date = day archived).
 
+## v35 — 2026-12-07
+- Static DB: removed the 35-word cap on card text. `static_db.py check` now only requires non-empty text; STATIC_DB.md card format says length follows the content (complete sentences, one idea per card, no trimming of meaning or context). Own words, a source on every card and the official-link rule are unchanged. Existing cards are not rewritten. User request, 7 Dec 2026.
+
 ## v34 — 2026-12-04
 - New P-0a: every shortlisted candidate gets a q.py PYQ screen before selection. Drop reasons are only the cap or low exam value (no PYQ hit and no core syllabus hook); a missing source link is never a reason, the item is sourced under §8 and added to the recall bank. O-5 reply lists each dropped item with its reason and q.py result. §8 cross-references P-0a. User request, 4 Dec 2026, after the v33 December rerun dropped seven PYQ-linked items for want of links.
 

@@ -1,9 +1,9 @@
 # Static DB — methodology to close every gap in the static portion (v30)
 
-Goal: 100% of the static syllabus held as short, sourced, exam-ready cards on GitHub (`data/static_db/`), so revision and the daily CA run both draw on one complete bank. **Phase 1 (now → Prelims, 23 May 2027): Prelims slots only.** **Phase 2 (after Prelims): Mains slots.** Phase 1 must not become Mains-heavy.
+Goal: 100% of the static syllabus held as complete, sourced, exam-ready cards on GitHub (`data/static_db/`), so revision and the daily CA run both draw on one complete bank. **Phase 1 (now → Prelims, 23 May 2027): Prelims slots only.** **Phase 2 (after Prelims): Mains slots.** Phase 1 must not become Mains-heavy.
 
 ### v32: GS2 + GS3 now Prelims + Mains
-- Micro-topics with paper GS2 or GS3 are complete only with every Prelims slot **and** every Mains slot (significance 1, issues 2, counterpoint 1, way forward 2, quote 1, cross-link 1). Mains cards use the same card format (≤35 words, own words, source). `static_db.py check` allows Mains slots on GS2/GS3 only.
+- Micro-topics with paper GS2 or GS3 are complete only with every Prelims slot **and** every Mains slot (significance 1, issues 2, counterpoint 1, way forward 2, quote 1, cross-link 1). Mains cards use the same card format (own words, no word cap, source). `static_db.py check` allows Mains slots on GS2/GS3 only.
 - GS1, Prelims-only subjects (Science, History, Current Events) and GS4/Essay keep the Phase 1 rule below.
 - Gap material added by the user on 3 Dec 2026: PMF IAS Environment, PT365 Environment, PCN 1-5, Shivin Environment (handwritten), Vision PT365 IR 2026, Vision S&T (Apr–Nov 2025), S&T CA-6, GS-3 Internal Security merge, NDMA AiDRR guidelines. Environment and S&T topic maps are expanded from PMF IAS and PT365 chapter lists before cards are built.
 
@@ -30,7 +30,7 @@ The denominator is a fixed **Topic Map**, not the 64 broad syllabus lines.
 - **Coverage % = complete micro-topics ÷ all micro-topics**, reported per paper and subject by `skill/static_db.py report`. 100% = every micro-topic complete **and** every readable note file marked processed in the file ledger **and** every PYQ mapped to a micro-topic.
 
 ## 2. Card format (one JSON line per card)
-`{"mt": "<micro-topic id>", "slot": "core|lens|judgment|committee|data|example|trap|pyq|wayforward|quote", "text": "<≤35 words, own words>", "src": [{"note": "<file title>, p.N", "url": "https://drive.google.com/file/d/<id>/view"}, {"url": "<official link>"}], "checked": "YYYY-MM-DD"}`
+`{"mt": "<micro-topic id>", "slot": "core|lens|judgment|committee|data|example|trap|pyq|wayforward|quote", "text": "<own words; as long as the content needs — no word cap; complete sentences, one idea per card, meaning and context never trimmed for length>", "src": [{"note": "<file title>, p.N", "url": "https://drive.google.com/file/d/<id>/view"}, {"url": "<official link>"}], "checked": "YYYY-MM-DD"}`
 - Own words only: no copying paragraphs of paid notes; the repo holds facts + pointers, not the notes.
 - Every Core/Data/Judgment card needs one official link (Constitution, Act, PIB, PRS, ministry, RBI, NCERT, UN) **in addition to** the note pointer, unless the fact is purely conceptual.
 
