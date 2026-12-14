@@ -2,6 +2,14 @@
 
 Archived copies of every earlier version are in `skill/versions/v<N>_<YYYY-MM-DD>/` (date = day archived).
 
+## v41 — 2026-12-14
+- Drop criteria rewritten (P-0a). Syllabus gate (D1); 0-5 score (syllabus line, genuine PYQ hit on the exact fact or parent theme, static anchor, Mains angle, Prelims hook), keep at 3 or more; the only valid codes are D1 no syllabus line, D2 same-day duplicate, D3 no policy angle, D4 cap (only when the cap is reached), D5 event unverifiable, D6 score 2 or less. Always-keep categories exempt from D3 only; single-entity regulator penalties and probes are not systemic. Why: on the 8-14 Dec run, 7 of 20 drops were invalid (cap used with 4-7 rows per day, items with a PYQ hit or syllabus hook dropped as low value) and the q.py result was claimed but not run for every drop.
+- Every drop is logged in `dropped_YYYY-MM-DD.json` with the pasted q.py result; verify requires and checks it from 15 Dec 2026. Fewer than 8 newspaper rows on a date must list the Tier A headlines not made rows. Second pass before the build rescues wrongly dropped items.
+- P-4 classification: hand-check q.py hits (keyword hits are often spurious), include a parent-theme pattern; Emerging must pass four tests (syllabus line, static anchor, policy weight, question-able) with coverage in several sources as tie-break.
+- P-0b sourcing ladder: primary publishers, then recall-bank parent-theme facts, then at most 3 secondary bullets. A row that still falls short and scores 3 or more may be kept with `thin_source` (2-3 verified bullets per column, at most 2 rows a day, never filled from memory). A missing static source is never a drop reason.
+- `verify.py`: accepts `thin_source`, checks the drop log, warns on a thin day, and its tab-name and tab-colour check now expects the Subtopic Cards tab (it failed on every v38+ workbook).
+- P-2 (a continuation of an earlier day is a new row) is unchanged, but D2 now says it must add a new figure, ruling, decision or text.
+
 ## v40 — 2026-12-07
 - Verifier Tier 1 list adds sebi.gov.in, irdai.gov.in, pfrda.org.in, ibbi.gov.in and mohua.gov.in. VERIFY_STATIC.md adds the measured cost from the December 2026 run (about 9k tokens per card in grouped batches of 18 to 26), the rule to check the latest releases for 2025+ cards, and the rules for corrected cards (second fresh verifier with source hints; unverifiable sentences deleted; a subset of SUPPORTED claims keeps verified). Data: 208 December cards rewritten and checked (data/static_db/verification/dec2026/). User request, 7 Dec 2026.
 

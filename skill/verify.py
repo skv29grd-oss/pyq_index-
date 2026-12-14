@@ -14,7 +14,7 @@ HEAD = ['Date', 'GS Area', 'Syllabus Tag', 'Match', 'CA Topic / Headline', 'Prel
         'Source', 'V&R Recall (Vajiram & Ravi)']
 
 wb = openpyxl.load_workbook(XLSX, rich_text=True)
-assert wb.sheetnames == ['Revision Cards', 'Master Log', 'Topic Register', 'High-Probability (7 days)', 'PYQ Year Frequency', 'PYQ Bank', 'How to Use']
+assert wb.sheetnames == ['Revision Cards', 'Master Log', 'Topic Register', 'Subtopic Cards', 'High-Probability (7 days)', 'PYQ Year Frequency', 'PYQ Bank', 'How to Use']
 ml = wb['Master Log']
 assert [c.value for c in ml[1]] == HEAD
 
@@ -70,7 +70,11 @@ def host_ok(u):
 TAGS24 = ('[Provision]', '[Judgment]', '[Committee]', '[Data]', '[Scheme]', '[Example]', '[Way forward]', '[Counterpoint]', '[Ethics]')
 def check_v24(o, t):
     assert not o.get('vr_facts') and not o.get('vr_topic') and not o.get('vr'), f'v24: no V&R fields: {t}'
-    assert 4 <= len(o['prelims']) <= 6 and 4 <= len(o['mains']) <= 6, f'v24: 4-6 Prelims and 4-6 Mains bullets: {t}'
+    thin = o.get('thin_source')
+    assert thin is None or (isinstance(thin, str) and thin.strip()), f'v41: thin_source must be a non-empty reason: {t}'
+    lo = 2 if thin else 4                              # v41: thin_source rows keep only verified bullets (2-3 per column)
+    hi = 3 if thin else 6
+    assert lo <= len(o['prelims']) <= hi and lo <= len(o['mains']) <= hi, f'v24/v41: {lo}-{hi} Prelims and {lo}-{hi} Mains bullets: {t}'
     assert 'Why it matters:' in o['topic'] and len(o['topic'].split()) <= 60, f'v24: topic = news hook + "Why it matters:", <=60 words: {t}'
     n_sec = 0
     for b in o['prelims'] + o['mains']:
@@ -226,7 +230,7 @@ design = [
     ('print title', str(ml.print_title_rows).replace('$', '') == '1:1'),
     ('Calibri 12', {(c.font.name, c.font.sz) for ws in wb for r in ws.iter_rows() for c in r if c.value is not None} == {('Calibri', 12)}),
     ('body wraps', all(c.alignment.wrap_text for c in ml[2])),
-    ('tab colours', [wb[n].sheet_properties.tabColor.rgb[-6:] for n in wb.sheetnames] == ['1F3864', '2E75B6', '548235', 'C55A11', '44546A', '8497B0', 'A6A6A6']),
+    ('tab colours', [wb[n].sheet_properties.tabColor.rgb[-6:] for n in wb.sheetnames] == ['1F3864', '2E75B6', '548235', 'C55A11', 'C55A11', '44546A', '8497B0', 'A6A6A6']),
     ('register freeze/filter', wb['Topic Register'].freeze_panes == 'C2' and wb['Topic Register'].auto_filter.ref == f"A1:K{wb['Topic Register'].max_row}"),
     ('bank freeze/filter', wb['PYQ Bank'].freeze_panes == 'B2' and wb['PYQ Bank'].auto_filter.ref == f"A1:H{wb['PYQ Bank'].max_row}"),
 ]
@@ -256,4 +260,25 @@ hp = [r for r in wb['High-Probability (7 days)'].iter_rows(min_row=3, values_onl
 assert len(hp) <= 15 and [r[0] for r in hp] == list(range(1, len(hp) + 1)), 'High-Probability: ranks 1..n, at most 15'
 assert all(hp[i][1] >= hp[i + 1][1] for i in range(len(hp) - 1)), 'High-Probability: score order'
 assert all(r[7] for r in hp), 'High-Probability: every theme has a CA date this week'
+# ---- v41: drop log and thin_source checks (drop log required from 15 Dec 2026) ----
+assert sum(1 for o in today if o.get('thin_source')) <= 2, 'v41: at most 2 thin_source rows per date'
+DROP_FROM = '2026-12-15'
+if today[0]['date'] >= DROP_FROM:
+    dpath = os.path.join(os.path.dirname(os.path.abspath(TODAY_JSON)), f"dropped_{today[0]['date']}.json")
+    assert os.path.exists(dpath), f'v41: drop log missing: {dpath} (P-0a)'
+    dropped = json.load(open(dpath, encoding='utf-8'))
+    assert isinstance(dropped, list), 'v41: dropped json must be a list'
+    nn = sum(1 for o in today if o['source'].startswith(NEWS)); nw = len(today) - nn
+    for d in dropped:
+        t = str(d.get('item', ''))[:50]
+        assert d.get('item') and d.get('page') is not None and d.get('reason'), f'v41: item, page and reason required: {t}'
+        assert d.get('code') in ('D1', 'D2', 'D3', 'D4', 'D5', 'D6'), f'v41: drop code must be D1-D6: {t}'
+        assert isinstance(d.get('score'), int) and 0 <= d['score'] <= 5, f'v41: score must be an integer 0-5: {t}'
+        assert d['code'] != 'D6' or d['score'] <= 2, f'v41: D6 needs score <= 2: {t}'
+        assert d['code'] != 'D1' or d['score'] <= 2, f'v41: D1 (no syllabus line) cannot score above 2: {t}'
+        q = str(d.get('q', '')).strip()
+        assert q and (re.search(r'\b[PME]20\d\d-', q) or 'none' in q.lower()), f'v41: paste the q.py result (PYQ IDs, or "none" plus patterns): {t}'
+        assert d['code'] != 'D4' or nn >= 15 or nw >= 5, f'v41: D4 (cap) only when the day has 15 newspaper or 5 web rows: {t}'
+    if nn < 8:
+        print(f'WARNING v41: only {nn} newspaper rows; the drop log lists {len(dropped)} candidates. Confirm every Tier A headline without a row is listed with a code.')
 print('OK', len(today), 'items,', ml.max_row - 1, 'Master Log sub-rows')
