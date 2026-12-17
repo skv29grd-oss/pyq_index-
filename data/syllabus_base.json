@@ -8753,5 +8753,300 @@
   },
   "trap": "The Act recognises women as farmers without land title — landless cultivators, labourers and pastoralists qualify; a Gram Sabha resolution precedes the certificate.",
   "checked": "2026-12-03"
+ },
+ "Indigenous GPU — C-DAC and IndiaAI compute": {
+  "static": [
+   {
+    "text": "Cabinet approved the IndiaAI Mission in March 2024 with an outlay of ₹10,371.92 crore over five years.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=157282&ModuleId=3&reg=3&lang=1"
+   },
+   {
+    "text": "IndiaAI Mission has seven pillars, beginning with the IndiaAI Compute Pillar.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2178092&reg=3&lang=2"
+   },
+   {
+    "text": "Compute pillar onboarded over 38,000 GPUs against an initial target of 10,000, offered to start-ups and researchers at subsidised rates.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2178092&reg=3&lang=2"
+   },
+   {
+    "text": "AIKosh is the national platform sharing datasets and models.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2225781&reg=3&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "GPU — graphics processing unit, the parallel processor used to train and run AI models.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=157282&ModuleId=3&reg=3&lang=1"
+   },
+   {
+    "text": "IndiaAI Compute Pillar — shared GPU capacity provided to eligible users at subsidised cost.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2178092&reg=3&lang=2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Shared IndiaAI compute capacity has expanded to over 45,000 GPUs.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=150860&ModuleId=16&reg=3&lang=1"
+   },
+   {
+    "tag": "[Example]",
+    "text": "IndiaAI aims at 'Making AI in India and Making AI Work for India'.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=157282&ModuleId=3&reg=3&lang=1"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Flow: Cabinet approval, compute pillar, GPU empanelment, subsidised access, AIKosh datasets, applications."
+   }
+  ],
+  "links": {
+   "register": [
+    "Semiconductors — India Semiconductor Mission",
+    "Supercomputing — National Supercomputing Mission",
+    "AI data centres — Andhra Pradesh cabinet investments"
+   ],
+   "papers": [
+    "GS3: indigenisation of technology",
+    "GS3: IT and computers"
+   ]
+  },
+  "trap": "IndiaAI Mission is run by the Ministry of Electronics and IT, not DST; GPUs are procured from private providers and rented out, not manufactured domestically.",
+  "checked": "2026-12-17"
+ },
+ "Women's reservation — Nari Shakti Vandan Adhiniyam and delimitation": {
+  "static": [
+   {
+    "text": "The 106th Amendment Act, 2023 inserted Articles 330A and 332A for one-third reservation of seats for women.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/Constitution_106th_(A)_Act,%202023.pdf"
+   },
+   {
+    "text": "Article 330A(2): as nearly as may be, one-third of seats reserved for SCs and STs go to women of those groups.",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/677f65dda7c606ba1d13b8430af70555.pdf"
+   },
+   {
+    "text": "Article 330A(3): one-third of all directly elected Lok Sabha seats, including SC/ST women's seats, are reserved for women.",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/677f65dda7c606ba1d13b8430af70555.pdf"
+   },
+   {
+    "text": "The original 2023 Act was to take effect only after a post-census delimitation exercise.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=150905&NoteId=150905&ModuleId=16&reg=48&lang=1"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Delimitation — redrawing of constituency boundaries by a Delimitation Commission after a Census.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Delimitation_Bill,_2026.pdf"
+   },
+   {
+    "text": "Article 334A — makes women's reservation operative after delimitation, rotating seats after each exercise.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/Constitution_106th_(A)_Act,%202023.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Articles 239AA, 330A, 332A and 334A give one-third reservation in the Lok Sabha, State Assemblies and Delhi Assembly, including within SC/ST seats.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Delimitation_Bill,_2026.pdf"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The Delimitation Bill directs the Commission to follow Articles 81, 82, 170, 330, 330A, 332, 332A and 334A.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Delimitation_Bill,_2026.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Flow: Amendment, Census, delimitation, seat identification, rotation after each exercise."
+   }
+  ],
+  "links": {
+   "register": [
+    "Delimitation — Article 82, seat freeze, Census",
+    "Constitutional amendment — Article 368 and State ratification",
+    "Parliament sessions — Article 85, prorogation"
+   ],
+   "papers": [
+    "GS2: Parliament and State legislatures",
+    "GS1: role of women"
+   ]
+  },
+  "trap": "The 106th Amendment adds Articles 330A, 332A and 334A; it does not reserve seats in the Rajya Sabha or Legislative Councils.",
+  "checked": "2026-12-17"
+ },
+ "Siang Upper project — pre-feasibility surveys and local protests": {
+  "static": [
+   {
+    "text": "NHPC lists the Upper Siang Multipurpose Project in Arunachal Pradesh at 11,200 MW.",
+    "url": "https://www.powermin.gov.in/static/uploads/2025/08/9a1538e549f8d42103d20127cb830d0b.pdf"
+   },
+   {
+    "text": "CWC officials told the Jal Shakti MoS that an Upper Siang project would greatly benefit Assam in flood management.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1690471&reg=48&lang=2"
+   },
+   {
+    "text": "India and China set up an Expert Level Mechanism on trans-border rivers in November 2006.",
+    "url": "https://www.jalshakti-dowr.gov.in/static/uploads/2024/05/2023022017.pdf"
+   },
+   {
+    "text": "The Brahmaputra flood-season hydrological data MoU, signed in 2002, was renewed in 2008, 2013 and 2018.",
+    "url": "https://www.jalshakti-dowr.gov.in/static/uploads/2024/05/997297f54ac7a907ad664389b81e5b5e.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Lower riparian — a downstream State or country with established user rights over a river.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=132646&reg=48&lang=2"
+   },
+   {
+    "text": "Multipurpose project — one dam serving power, flood moderation and irrigation.",
+    "url": "https://www.powermin.gov.in/static/uploads/2025/08/9a1538e549f8d42103d20127cb830d0b.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "China's Zangmu project on the Brahmaputra main stream became fully operational in October 2015.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=132646&reg=48&lang=2"
+   },
+   {
+    "tag": "[Example]",
+    "text": "As a lower riparian with established user rights, India has raised dam concerns with China at the highest levels.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=132646&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Flow: Yarlung Tsangpo in Tibet, Siang in Arunachal, Brahmaputra in Assam, Jamuna in Bangladesh."
+   }
+  ],
+  "links": {
+   "register": [
+    "India-China LAC — ITBP face-offs in Arunachal",
+    "India-China LAC — Corps Commander talks, Arunachal sector",
+    "Critical minerals — National Critical Mineral Mission"
+   ],
+   "papers": [
+    "GS1: geography of resources",
+    "GS2: India and neighbours"
+   ]
+  },
+  "trap": "The Siang is the Brahmaputra's course in Arunachal Pradesh, called Yarlung Tsangpo in Tibet; the project is Indian and is distinct from China's Zangmu dam.",
+  "checked": "2026-12-17"
+ },
+ "Quantum technology — National Quantum Mission": {
+  "static": [
+   {
+    "text": "National Quantum Mission (NQM) approved by the Union Cabinet on 19 April 2023, outlay ₹6,003.65 crore for 2023-24 to 2030-31; implemented by DST.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2111953&reg=48&lang=2"
+   },
+   {
+    "text": "Four Thematic Hubs: quantum computing, quantum communication, quantum sensing and metrology, quantum materials and devices.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1997785&reg=48&lang=2"
+   },
+   {
+    "text": "Targets: intermediate-scale quantum computers of 20-50 physical qubits in 3 years, 50-100 in 5 years, 50-1000 in 8 years.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2115324&reg=48&lang=2"
+   },
+   {
+    "text": "Aim includes satellite-based secure quantum communication between two ground stations over 2,000 km within India.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2115324&reg=48&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Qubit — a quantum bit that can exist in superposition of 0 and 1.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2111953&reg=48&lang=2"
+   },
+   {
+    "text": "Quantum key distribution (QKD) — key exchange whose security rests on quantum physics.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2318656&reg=3&lang=1"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Report]",
+    "text": "DST Task Force chaired by Dr Rajkumar Upadhyay prepared the plan for a quantum-safe ecosystem and migration to post-quantum cryptography.",
+    "url": "https://dst.gov.in/sites/default/files/Report_TaskForce_PQMigration_4Feb26%20(v1).pdf"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The 5.56 km free-space QKD link ran between BISAG-N and IIT Gandhinagar, with QNu Labs.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2318656&reg=3&lang=1"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Hub-Spoke-Spike: four T-Hubs link institutions, start-ups and industry."
+   }
+  ],
+  "links": {
+   "register": [
+    "Semiconductors — India Semiconductor Mission",
+    "Supercomputing — National Supercomputing Mission",
+    "Frontier AI and cyber defence — CERT-In"
+   ],
+   "papers": [
+    "GS3: S&T achievements",
+    "GS3: cyber security"
+   ]
+  },
+  "trap": "NQM is implemented by DST, not ISRO or DRDO; the 2,000 km target is satellite-based quantum communication, not fibre.",
+  "checked": "2026-12-17"
+ },
+ "Satellite internet — Starlink and space sector opening": {
+  "static": [
+   {
+    "text": "The Indian Space Policy 2023 lets non-government entities take part across the entire space value chain.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286011&reg=3&lang=1"
+   },
+   {
+    "text": "IN-SPACe is the autonomous single-window agency to authorise and promote space activities of government entities and NGEs.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026718925401.pdf"
+   },
+   {
+    "text": "FDI: up to 74% automatic in satellite manufacturing and operations, 49% in launch vehicles and spaceports, 100% in components.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286011&reg=3&lang=1"
+   },
+   {
+    "text": "IN-SPACe gives private players access to ISRO launch pads, testing facilities and expertise.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226614&reg=48&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "GMPCS — Global Mobile Personal Communication by Satellite, the DoT authorisation for satellite telecom services.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286011&reg=3&lang=1"
+   },
+   {
+    "text": "LEO — low earth orbit satellites that give low-latency internet.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/15-10-2026"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Investment in Indian space start-ups rose from US$100.5 million in 2021-22 to US$618.5 million by 31 March 2026.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336430&reg=48&lang=2"
+   },
+   {
+    "tag": "[Example]",
+    "text": "IN-SPACe provides private players access to ISRO launch pads and testing facilities.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226614&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Flow: DoT licence, IN-SPACe authorisation, spectrum assignment, gateway and terminals, service launch."
+   }
+  ],
+  "links": {
+   "register": [
+    "Private space sector — IN-SPACe, Space Policy 2023",
+    "Space security — doctrine, ASAT and PAROS",
+    "India-France space cooperation — TRISHNA"
+   ],
+   "papers": [
+    "GS3: space and IT",
+    "GS3: S&T"
+   ]
+  },
+  "trap": "IN-SPACe authorises space activity, while DoT licenses the telecom service.",
+  "checked": "2026-12-17"
  }
 }
