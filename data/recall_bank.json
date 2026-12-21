@@ -5040,6 +5040,26 @@
     "text": "India and Nepal signed a Treaty of Trade and Commerce at Kathmandu on 31 July 1950.",
     "url": "https://mea.gov.in/bilateral-documents.htm?dtl%2F6291%2FTreaty+of+Trade+and+Commerce=",
     "checked": "2026-11-24"
+   },
+   {
+    "text": "The Joint Vision for Viksit Bharat and Samunnat Nepal, adopted in November 2026, has ten pillars.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340383&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "A High-Level Monitoring Group led by Nepal's Foreign Secretary and India's Ambassador meets at least once every six months.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340383&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "India announced development assistance of ₹15,000 crore: ₹3,500 crore as grant and ₹11,500 crore as rupee Line of Credit.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340383&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Phase II of the Motihari-Amlekhgunj petroleum pipeline was dedicated during the visit.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2340389&reg=48&lang=2",
+    "checked": "2026-12-22"
    }
   ],
   "mains": [
@@ -5066,6 +5086,30 @@
     "text": "Use the more than 40 bilateral mechanisms, including the Joint Commission, on border, power, water and railways.",
     "url": "https://www.mea.gov.in/Portal/ForeignRelation/Nepal-000doc.pdf",
     "checked": "2026-11-24"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Of the ₹15,000 crore assistance, the ₹11,500 crore Line of Credit is for energy projects.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340383&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Scheme]",
+    "text": "Connectivity plans include Jayanagar-Bardibas and Jogbani-Biratnagar rail lines and UPI linkage with Nepal's payment system.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340383&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Use the Monitoring Group and Joint Commission to speed Pancheshwar, cross-border transmission and pending rail links.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340383&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Hydropower cooperation builds on the Joint Vision Document for Power Sector Cooperation and the Long Term Power Trade Agreement.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2340389&reg=48&lang=2",
+    "checked": "2026-12-22"
    }
   ]
  },
@@ -27220,6 +27264,255 @@
     "tag": "[Way forward]",
     "text": "Publish a summary of public feedback and give it to the standing committee examining the Bill.",
     "url": "https://prsindia.org/articles-by-prs-team/when-the-state-listens",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Energy security — global energy order and India's import dependence": {
+  "prelims": [
+   {
+    "text": "India relies on imports for about 88% of its crude oil and 50% of its natural gas needs.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2121952",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "India crossed 300 GW of non-fossil installed capacity on 31 July 2026, over 54% of the total.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296782&reg=48&lang=1",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "India ranks third globally in installed renewable energy capacity.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298869&reg=48&lang=1",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Coal imports by thermal power plants fell to 45.4 million tonnes in 2025-26, from 62.5 million tonnes in 2024-25.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298869&reg=48&lang=1",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "India aims to raise nuclear power capacity to 100 GW by 2047.",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150868&reg=19&lang=4",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "Heavy reliance on imported crude and gas exposes India to supply and price shocks from wars and chokepoints.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2121952",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Example]",
+    "text": "India reached over half its installed power capacity from non-fossil sources five years ahead of its 2030 target.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296782&reg=48&lang=1",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Scheme]",
+    "text": "Exploration licensing rounds aim to cut import dependence by raising domestic oil and gas output.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2121952",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Pair non-fossil capacity with domestic energy resources, nuclear and new technologies to secure supply while cleaning the mix.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298869&reg=48&lang=1",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Leader of Opposition — statutory recognition and Speaker's role": {
+  "prelims": [
+   {
+    "text": "The offices of Leader of Opposition in Lok Sabha and Rajya Sabha were created by an Act of Parliament on 1 November 1977.",
+    "url": "https://www.mpa.gov.in/static/uploads/2026/09/bc676c73d2eb46d2802297624d13c541.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Speaker recognises the Leader of Opposition in Lok Sabha and the Chairman recognises it in Rajya Sabha, under section 2 of the 1977 Act.",
+    "url": "https://www.mpa.gov.in/static/uploads/2026/09/bc676c73d2eb46d2802297624d13c541.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The recognition by the Chairman or Speaker under the 1977 Act is final and conclusive for the purposes of that section.",
+    "url": "https://www.mpa.gov.in/static/uploads/2025/07/b1d599b8f08db287ba8c4baa078bb26d.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Salary and Allowances of Leaders of Opposition in Parliament Act, 1977 is Act 33 of 1977.",
+    "url": "https://www.indiacode.nic.in/handle/123456789/1622?locale=en",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Parliament's 1977 Act ties recognition to leadership of the opposition party with the greatest numerical strength, as recognised by the presiding officer.",
+    "url": "https://www.mpa.gov.in/static/uploads/2025/07/b1d599b8f08db287ba8c4baa078bb26d.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Statutory finality for a presiding officer's recognition sits uneasily with judicial review when the choice itself is disputed.",
+    "url": "https://www.mpa.gov.in/static/uploads/2025/07/b1d599b8f08db287ba8c4baa078bb26d.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Salary and allowances of Leaders of Opposition are administered by the Ministry of Parliamentary Affairs.",
+    "url": "https://www.mpa.gov.in/static/uploads/2026/09/bc676c73d2eb46d2802297624d13c541.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Apply recorded, objective tests of numerical strength before recognising a Leader of Opposition during a party split.",
+    "url": "https://www.mpa.gov.in/static/uploads/2025/08/17131f9e83a6c90c69cacae8a39af971.pdf",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Municipal delimitation — wards, Article 243ZA and court bar": {
+  "prelims": [
+   {
+    "text": "Article 243R requires each municipal area to be divided into wards, with seats filled by direct election.",
+    "url": "https://www.mohua.gov.in/static/uploads/2025/10/c12718170e0681be03d162fd8b7e0f56.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Article 243ZG bars courts from questioning laws on municipal delimitation made under Article 243ZA.",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/8e3828fa91baa94f3aaa74cdc4152cf2.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Constitution (74th Amendment) Act, 1992 added the constitutional framework for Municipalities.",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/8e3828fa91baa94f3aaa74cdc4152cf2.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "State legislatures may give MPs and MLAs representation in municipalities by law.",
+    "url": "https://www.mohua.gov.in/static/uploads/2025/10/c12718170e0681be03d162fd8b7e0f56.pdf",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Article 243ZG limits judicial review of municipal delimitation laws, raising the stakes of fair ward-drawing by the State.",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/8e3828fa91baa94f3aaa74cdc4152cf2.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "A court bar protects election timelines but can shield unequal wards from scrutiny.",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/8e3828fa91baa94f3aaa74cdc4152cf2.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Wards are the basic unit of municipal representation, so malapportioned wards dilute the value of some votes.",
+    "url": "https://www.mohua.gov.in/static/uploads/2025/10/c12718170e0681be03d162fd8b7e0f56.pdf",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Science diplomacy — South Asia Satellite and neighbourhood space ties": {
+  "prelims": [
+   {
+    "text": "The South Asia Satellite (GSAT-9) was launched on GSLV-F09 from Sriharikota on 5 May 2017.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026621898801.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The satellite was built by ISRO and funded entirely by India; Pakistan did not join the project.",
+    "url": "https://www.pib.gov.in/newsite/printrelease.aspx?relid=161611&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "GSAT-9 covers India's neighbours including Afghanistan, Bangladesh, Bhutan, Maldives, Nepal and Sri Lanka.",
+    "url": "https://www.pib.gov.in/newsite/printrelease.aspx?relid=161611&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Group Captain Shubhanshu Shukla flew on Axiom Mission 4, becoming the first Indian to visit the International Space Station.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=154615&ModuleId=3",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Example]",
+    "text": "The South Asia Satellite used space cooperation to improve communication and disaster links among neighbours.",
+    "url": "https://www.pib.gov.in/newsite/printrelease.aspx?relid=161611&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Axiom-4 gave India operational experience in astronaut training and international collaboration before crewed missions.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026621898801.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "A satellite offered as a gift did not create joint institutions with the region, and Pakistan stayed out.",
+    "url": "https://www.pib.gov.in/newsite/printrelease.aspx?relid=161611&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Convert one-off space gifts into shared programmes on disasters, weather and environment across the neighbourhood.",
+    "url": "https://www.pib.gov.in/newsite/printrelease.aspx?relid=161611&reg=48&lang=2",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Women elected representatives — proxy representation and safety": {
+  "prelims": [
+   {
+    "text": "Women are about 49.75% of nearly 24.04 lakh elected Panchayat representatives.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158331&id=158331&lang=1&reg=5",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Ministry of Panchayati Raj launched the Nirbhay Raho initiative to strengthen women's safety in Panchayats.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238655&reg=3&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Sashakt Panchayat-Netri Abhiyan provides a specialised training module for women elected representatives under RGSA.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226324&reg=3&lang=1",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "About 1.49 lakh women representatives have been trained under the specialised module.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158331&id=158331&lang=1&reg=5",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "Panchayati Raj Institutions have about 14.5 lakh elected women representatives, about 46% of the total.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150216&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Proxy representation by male relatives can hollow out reserved seats despite numbers.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226324&reg=3&lang=1",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Scheme]",
+    "text": "Sashakt Panchayat-Netri Abhiyan and women-friendly Gram Panchayat models build leadership and safety.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238655&reg=3&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Extend protection and grievance mechanisms against abuse to women representatives in urban local bodies too.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238655&reg=3&lang=2",
     "checked": "2026-12-22"
    }
   ]
