@@ -11638,6 +11638,26 @@
     "text": "NCDC issues an Ebola virus fact sheet for health workers in India.",
     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/Ebola%20Virus%20Fact%20Sheet%20.pdf",
     "checked": "2026-12-02"
+   },
+   {
+    "text": "WHO declared the Bundibugyo Ebola outbreak a Public Health Emergency of International Concern in May 2026.",
+    "url": "https://www.afro.who.int/health-topics/ebola-disease/outbreak-drc-26",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "There is no licensed vaccine or approved therapeutic for Bundibugyo virus disease.",
+    "url": "https://www.afro.who.int/health-topics/ebola-disease/outbreak-drc-26",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "This is DR Congo's 17th Ebola outbreak since the virus was identified in 1976.",
+    "url": "https://www.afro.who.int/health-topics/ebola-disease/outbreak-drc-26",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "PHEIC determinations are made under the International Health Regulations.",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+    "checked": "2026-12-22"
    }
   ],
   "mains": [
@@ -11664,6 +11684,30 @@
     "text": "Use early supportive care and approved treatments, with screening of travellers from affected countries.",
     "url": "https://www.who.int/news-room/fact-sheets/detail/ebola-disease",
     "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Data]",
+    "text": "WHO reported a crude case fatality ratio of about 49% in early December 2026.",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Insecurity, population movement and trade routes have hampered outbreak control.",
+    "url": "https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Emergency declarations raise funds and attention but cannot replace weak local health systems.",
+    "url": "https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Sustain surveillance, contact tracing, community engagement and port-of-entry screening.",
+    "url": "https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026",
+    "checked": "2026-12-22"
    }
   ]
  },
@@ -31258,6 +31302,156 @@
     "tag": "[Way forward]",
     "text": "Pair heritage recognition with clean ghats and protection of local water bodies.",
     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167207",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Industrial water security — Tamil Nadu water stress": {
+  "prelims": [
+   {
+    "text": "NITI Aayog's Composite Water Management Index said 600 million Indians face high to extreme water stress.",
+    "url": "https://www.niti.gov.in/sites/default/files/2023-03/CompositeWaterManagementIndex-CWMI.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "NITI Aayog projected water demand to be twice the available supply by 2030.",
+    "url": "https://www.niti.gov.in/sites/default/files/2023-03/CompositeWaterManagementIndex-CWMI.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "India was placed 120th among 122 countries in the water quality index cited by CWMI.",
+    "url": "https://www.niti.gov.in/sites/default/files/2023-03/CompositeWaterManagementIndex-CWMI.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "NITI Aayog released CWMI 2.0 in 2019 with the Jal Shakti Ministry.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1582772",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "CWMI warned of an eventual 6% GDP loss from water scarcity.",
+    "url": "https://www.niti.gov.in/sites/default/files/2023-03/CompositeWaterManagementIndex-CWMI.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Scheme]",
+    "text": "CWMI ranks States on water management to spur competitive federalism.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1582772",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "State averages hide over-exploited districts, so uniform rules can mislead investment decisions.",
+    "url": "https://www.niti.gov.in/sites/default/files/2023-03/CompositeWaterManagementIndex-CWMI.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Price industrial water by local availability and expand reuse, recycling and zero liquid discharge.",
+    "url": "https://www.niti.gov.in/sites/default/files/2023-03/CompositeWaterManagementIndex-CWMI.pdf",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Char Dham pilgrimage — carrying capacity and Himalayan safety": {
+  "prelims": [
+   {
+    "text": "The Supreme Court set up an oversight committee under Justice A.K. Sikri for the Char Dham road project.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1811832&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Char Dham highways pass through districts including Rudraprayag, Chamoli and Uttarkashi.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1811832&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Dharasu bend to Gangotri stretch lies in the Bhagirathi Eco-Sensitive Zone.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1593962&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Supreme Court in August 2019 formed a High Powered Committee on the Char Dham project's environmental issues.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1593962&reg=48&lang=2",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Judgment]",
+    "text": "The Supreme Court in December 2021 permitted 10 m wide carriageways on three strategic Char Dham highways.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1811832&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Helicopter services carried 67,064 pilgrims in the first phase of the 2026 season, with capped passenger loads.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278482&reg=48&lang=1",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Pilgrimage sustains local livelihoods, so blunt caps on numbers can hurt hill economies.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278482&reg=48&lang=1",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Link daily registration limits to carrying capacity, health screening and disaster preparedness.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1593962&reg=48&lang=2",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Visa regime rationalisation — nine categories": {
+  "prelims": [
+   {
+    "text": "MHA reduced main visa categories from 13 to 9 and sub-categories from 49 to 23.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335182&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Tourist Visa has been renamed Visitor Visa, with V-1 and V-2 sub-categories.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335182&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The e-visa facility is available to nationals of 172 countries.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335182&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The B-4 Production Investment Business Visa is granted only on the e-visa platform.",
+    "url": "https://boi.mha.gov.in/boi/contents/visa-oci/apply-for-visa/list-of-visas",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "B-1 covers long-term licence-based business activity and B-2 short-term contract-based activity.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335182&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Scheme]",
+    "text": "A separate production investment visa serves foreign specialists for installation, training and technology transfer.",
+    "url": "https://boi.mha.gov.in/boi/contents/visa-oci/apply-for-visa/list-of-visas",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Easier entry must be matched by screening, overstay tracking and protection of local employment.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335182&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Pair simpler forms with time-bound processing and integrated immigration databases.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335182&reg=48&lang=2",
     "checked": "2026-12-22"
    }
   ]
