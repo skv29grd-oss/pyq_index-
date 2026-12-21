@@ -28496,5 +28496,205 @@
     "checked": "2026-12-22"
    }
   ]
+ },
+ "Electoral technology — EVM, VVPAT and verification": {
+  "prelims": [
+   {
+    "text": "An EVM has three units: the ballot unit, the control unit and the VVPAT.",
+    "url": "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "EVM units are standalone and non-networked.",
+    "url": "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Supreme Court decided ADR v. Election Commission on EVM-VVPAT verification on 26 April 2024.",
+    "url": "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "A Symbol Loading Unit loads candidates' serial numbers, names and symbols into the VVPAT.",
+    "url": "https://www.eci.gov.in/Documents/evm-manual-2026.pdf",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Judgment]",
+    "text": "ADR v. ECI (2024) allowed checking of burnt memory in 5% of EVMs per Assembly constituency on a candidate's request.",
+    "url": "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Symbol Loading Units are kept in safe custody by the Returning Officer before candidates or their representatives.",
+    "url": "https://www.eci.gov.in/Documents/evm-manual-2026.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "The Court noted the EVM design is rudimentary and cannot connect to third-party input devices.",
+    "url": "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Let candidates and parties witness symbol loading and verification to build trust.",
+    "url": "https://www.eci.gov.in/Documents/evm-manual-2026.pdf",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "International criminal law — genocide and war crimes in Indian law": {
+  "prelims": [
+   {
+    "text": "India ratified the 1949 Geneva Conventions in November 1950.",
+    "url": "https://treaties.un.org/pages/showdetails.aspx?objid=0800000280158b1a",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Geneva Conventions Act, 1960 punishes grave breaches committed within or outside India.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1559/3/a1960-6.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Wilful killing of a protected person under the 1960 Act attracts death or life imprisonment.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1559/3/a1960-6.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Other grave breaches under the Act attract up to fourteen years' imprisonment.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1559/3/a1960-6.pdf",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Courts take cognizance under the 1960 Act only on a complaint by the Government or its notified officer.",
+    "url": "https://upload.indiacode.nic.in/view-casepdf?type=act&id=AC_CEN_10_10_00004_196006_1517807318923",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "The 1960 Act gives effect to the four Geneva Conventions of 1949.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1559/3/a1960-6.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Ordinary penal provisions already punish killing and grievous hurt, so a separate atrocity code is contested.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1559/3/a1960-6.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Define genocide and crimes against humanity in domestic law and widen access to prosecution.",
+    "url": "https://upload.indiacode.nic.in/view-casepdf?type=act&id=AC_CEN_10_10_00004_196006_1517807318923",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Green India Mission — forest cover targets and delivery gaps": {
+  "prelims": [
+   {
+    "text": "The Green India Mission is one of the eight missions under the National Action Plan on Climate Change.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2113339&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "It targets 5 million hectares of added forest or tree cover and quality improvement on another 5 million hectares.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2113339&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "It also aims to raise forest-based income of about 3 million households.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2113339&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Mission combines adaptation and mitigation to enhance carbon sinks.",
+    "url": "https://moef.gov.in/uploads/2017/08/Revised%20Mission%20Document.pdf",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Scheme]",
+    "text": "The Mission links forest restoration with biodiversity, water services and livelihoods of forest-dependent communities.",
+    "url": "https://moef.gov.in/uploads/2017/08/Revised%20Mission%20Document.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Data]",
+    "text": "The 2015 to 2016 start of activities means delivery lagged the Mission's approval.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2113339&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Forest cover gains also come from other schemes, so Mission-only figures understate total effort.",
+    "url": "https://moef.gov.in/uploads/2017/08/Revised%20Mission%20Document.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Fix assured funding and responsibility for convergence with CAMPA and rural employment works.",
+    "url": "https://moef.gov.in/uploads/2017/08/Revised%20Mission%20Document.pdf",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "FPI disclosure — SEBI Additional Disclosure Framework": {
+  "prelims": [
+   {
+    "text": "SEBI's circular of 24 August 2023 mandated granular ownership disclosures by certain foreign portfolio investors.",
+    "url": "https://www.sebi.gov.in/sebi_data/meetingfiles/jul-2024/1719916513421_1.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "A trigger is holding over 50% of Indian equity assets in a single corporate group.",
+    "url": "https://www.sebi.gov.in/sebi_data/meetingfiles/jul-2024/1719916513421_1.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The size trigger was raised from ₹25,000 crore to ₹50,000 crore.",
+    "url": "https://www.sebi.gov.in/reports-and-statistics/publications/aug-2026/SEBI%20ANNUAL%20REPORT%202025_26.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "SEBI issued a consultation paper on 20 November 2026 to review the framework.",
+    "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=4&smid=35&ssid=38",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "The framework guards against circumvention of minimum public shareholding norms through concentrated foreign holdings.",
+    "url": "https://www.sebi.gov.in/sebi_data/meetingfiles/jul-2024/1719916513421_1.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "It also addresses possible circumvention of Press Note 3 on investment from land-border countries.",
+    "url": "https://www.sebi.gov.in/sebi_data/meetingfiles/jul-2024/1719916513421_1.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Look-through disclosure raises compliance costs and may deter some foreign investors.",
+    "url": "https://www.sebi.gov.in/reports-and-statistics/publications/aug-2026/SEBI%20ANNUAL%20REPORT%202025_26.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Use risk-based triggers, and review thresholds through public consultation.",
+    "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=4&smid=35&ssid=38",
+    "checked": "2026-12-22"
+   }
+  ]
  }
 }
