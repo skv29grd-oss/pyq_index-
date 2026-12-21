@@ -9590,6 +9590,11 @@
     "text": "The Tenth Schedule was added by the 52nd Amendment Act, 1985.",
     "url": "https://PRSINDIA.org/files/parliament/discussion_papers/Anti-Defection%20Law%20Intent%20and%20Impact_0.pdf",
     "checked": "2026-12-02"
+   },
+   {
+    "text": "The 91st Amendment, 2003 omitted paragraph 3, ending the one-third split defence.",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/1bc0ff014a6cd9946d181eb268f1259b.pdf",
+    "checked": "2026-12-22"
    }
   ],
   "mains": [
@@ -9640,6 +9645,12 @@
     "text": "PRS discusses vesting disqualification decisions in an independent authority to cut delays and bias.",
     "url": "https://PRSINDIA.org/files/parliament/discussion_papers/Anti-Defection%20Law%20Intent%20and%20Impact_0.pdf",
     "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "Subhash Desai (2023) held that the split defence is no longer available in disqualification proceedings.",
+    "url": "https://api.sci.gov.in/supremecourt/2022/20234/20234_2022_1_1502_44512_Judgement_11-May-2023.pdf",
+    "checked": "2026-12-22"
    }
   ]
  },
@@ -19803,6 +19814,11 @@
     "text": "Section 13(1): taking part in or abetting unlawful activity is punishable with imprisonment up to seven years and fine.",
     "url": "https://www.indiacode.nic.in/bitstream/123456789/1470/3/A1967-37.pdf",
     "checked": "2026-12-02"
+   },
+   {
+    "text": "UAPA section 43D(5) bars bail if the court finds reasonable grounds that the accusation is prima facie true.",
+    "url": "https://digiscr.sci.gov.in/admin/judgement_file/judgement_pdf/2021/volume%201/Part%20I/2021_1_443-452_1702461686.pdf",
+    "checked": "2026-12-22"
    }
   ],
   "mains": [
@@ -19829,6 +19845,12 @@
     "text": "Ensure timely Tribunal adjudication within the six-month limit and reasoned review of renewals so bans stay proportionate.",
     "url": "https://www.indiacode.nic.in/bitstream/123456789/1470/3/A1967-37.pdf",
     "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "K.A. Najeeb (2021): section 43D(5) does not stop constitutional courts granting bail for violation of fundamental rights.",
+    "url": "https://digiscr.sci.gov.in/admin/judgement_file/judgement_pdf/2021/volume%201/Part%20I/2021_1_443-452_1702461686.pdf",
+    "checked": "2026-12-22"
    }
   ]
  },
@@ -27813,6 +27835,206 @@
     "tag": "[Way forward]",
     "text": "Verify authorship in public book procurement and give heirs a simple complaint route.",
     "url": "https://www.wipo.int/wipolex/en/legislation/details/15814",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "J&K militancy — local governance and alienation": {
+  "prelims": [
+   {
+    "text": "J&K Reorganisation Act 2019, section 32: the UT Assembly cannot legislate on Public Order or Police.",
+    "url": "https://www.indiacode.nic.in/handle/123456789/12030",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "In October 2020 the J&K Panchayati Raj Act, 1989 was amended to create District Development Councils.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1686899&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "J&K panchayats were dissolved in December 2023 and elections were still pending in the Ministry's status note.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026125770701.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "In December 2023 the Supreme Court upheld the abrogation of Article 370 and asked for Assembly elections before September 2024.",
+    "url": "https://prsindia.org/policy/monthly-policy-review/december-2023",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "In the UT of J&K, police and public order lie outside the elected Assembly, limiting local accountability for security.",
+    "url": "https://prsindia.org/billtrack/the-jammu-and-kashmir-reorganisation-bill-2019",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Government data claim terrorism incidents in J&K fell 70% and civilian deaths 81% after Article 370 abrogation.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345205&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Falling incidents do not show normalcy while the lowest elected tier stays vacant.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026125770701.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Hold panchayat elections and use District Development Councils so local residents gain a stake in development and security.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1686899&reg=48&lang=2",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Public toilets — gender-inclusive infrastructure and women's work": {
+  "prelims": [
+   {
+    "text": "Rajeeb Kalita (2025) held access to sanitation, including court toilets, part of Article 21.",
+    "url": "https://api.sci.gov.in/supremecourt/2023/18264/18264_2023_14_1502_58489_Judgement_15-Jan-2025.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "ODF++ means all toilets are functional and maintained and faecal sludge and sewage are safely treated.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2270144&reg=3&lang=1",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "PLFS 2023-24: female labour force participation (age 15+, usual status) was 41.7%, male 78.8%.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2057970&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Swachh Bharat Mission-Urban built over 6.36 lakh community and public toilets.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2074251&reg=48&lang=2",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Judgment]",
+    "text": "The Supreme Court treated gender-sensitive, accessible toilets as a constitutional duty of the State under Article 21.",
+    "url": "https://api.sci.gov.in/supremecourt/2023/18264/18264_2023_14_1502_58489_Judgement_15-Jan-2025.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Female labour force participation rose from 23.3% in 2017-18 to 41.7% in 2023-24.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2074399",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Toilet construction counts do not measure whether public facilities are usable, safe or open to women workers.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2074251&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Move cities from open-defecation-free status to maintained ODF++ toilets, with safe women-friendly facilities in poor wards.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2270144&reg=3&lang=1",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Australia–Solomon Islands security pact — Pacific competition": {
+  "prelims": [
+   {
+    "text": "FIPIC, the Forum for India-Pacific Islands Cooperation, was launched in Fiji in November 2014.",
+    "url": "https://www.mea.gov.in/images/pdf/38005_Final-MEA-AR-2023-English.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "FIPIC has India and 14 Pacific Island Countries, including Solomon Islands, Fiji, Vanuatu and Papua New Guinea.",
+    "url": "https://www.mea.gov.in/images/pdf/38005_Final-MEA-AR-2023-English.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The third FIPIC Summit was held in Port Moresby on 22 May 2023.",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/PNG-bilateral_brief-2023.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Honiara is the capital of Solomon Islands, a Melanesian state in the South Pacific.",
+    "url": "https://www.mea.gov.in/images/pdf/38005_Final-MEA-AR-2023-English.pdf",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Scheme]",
+    "text": "At FIPIC III India announced a Fiji cardiology hospital, dialysis units and sea ambulances for all 14 island states.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1926273&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Example]",
+    "text": "India's FIPIC III action plan spans healthcare, cyberspace, clean energy, water and small enterprises.",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/India-Samoa_Bilateral_Brief_Oct_2023.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "India's Pacific outreach rests on periodic summits and development aid rather than security guarantees.",
+    "url": "https://www.mea.gov.in/images/pdf/38005_Final-MEA-AR-2023-English.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Deliver FIPIC III health and capacity projects on time to stay a credible development partner in the Pacific.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1926273&reg=48&lang=2",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Constitutional patriotism — loyalty to constitutional values": {
+  "prelims": [
+   {
+    "text": "Article 51A(a) makes it a duty to abide by the Constitution and respect its ideals and institutions.",
+    "url": "https://www.constitutionofindia.net/articles/article-51a-fundamental-duties/",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Fundamental Duties were inserted as Part IVA by the 42nd Amendment Act, 1976.",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/9f820a53b6e6840a459bde27eb5d24e5.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "26 November has been observed as Constitution Day since 2015.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1593530&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "On 25 November 1949 Ambedkar asked India to hold fast to constitutional methods.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1545034",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Example]",
+    "text": "Ambedkar warned that a good Constitution turns bad if those implementing it are not good.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1545034",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Ethics]",
+    "text": "Ambedkar held that political democracy must rest on social democracy of liberty, equality and fraternity.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1676172",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Loyalty to procedures alone may carry less emotional pull than religious or ethnic nationalism.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1545034",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Teach Fundamental Duties and constitutional values in civic life, not only on Constitution Day.",
+    "url": "https://www.constitutionofindia.net/articles/article-51a-fundamental-duties/",
     "checked": "2026-12-22"
    }
   ]
