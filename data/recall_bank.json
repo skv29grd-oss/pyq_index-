@@ -21005,6 +21005,16 @@
     "text": "The Release_UTRC@75 campaign ran from 16 July to 13 August 2022.",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1947873",
     "checked": "2026-12-02"
+   },
+   {
+    "text": "BNSS Section 479 caps undertrial detention and allows first-time offenders bond release at one-third of maximum term.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204624&reg=3&lang=1",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Section 479 BNSS excludes offences punishable with death or life imprisonment.",
+    "url": "https://api.sci.gov.in/supremecourt/2013/18545/18545_2013_4_10_57306_Order_19-Nov-2024.pdf",
+    "checked": "2026-12-22"
    }
   ],
   "mains": [
@@ -21031,6 +21041,30 @@
     "text": "Make Undertrial Review Committee reviews regular, as the release campaigns showed eligible prisoners can be freed quickly.",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1947873",
     "checked": "2026-12-02"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "BNSS 479 mandates bail after half the maximum sentence, subject to its exceptions.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2117796&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "The Supreme Court has pushed jail authorities to apply BNSS 479 to eligible undertrials.",
+    "url": "https://api.sci.gov.in/supremecourt/2013/18545/18545_2013_4_10_57306_Order_19-Nov-2024.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Bail on paper fails poor undertrials who cannot furnish bonds, cash security or local sureties.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2117796&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Use legal aid lawyers to seek relaxed bond conditions within days of a bail order.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2117796&reg=48&lang=2",
+    "checked": "2026-12-22"
    }
   ]
  },
@@ -31452,6 +31486,156 @@
     "tag": "[Way forward]",
     "text": "Pair simpler forms with time-bound processing and integrated immigration databases.",
     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335182&reg=48&lang=2",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Centre-State relations — Kurian Joseph Committee and Law Commission": {
+  "prelims": [
+   {
+    "text": "The Sarkaria Commission on Centre-State relations was set up in June 1983.",
+    "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=92686",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Sarkaria Commission recommended a permanent Inter-State Council under Article 263.",
+    "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=92686",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Punchhi Commission on Centre-State relations was headed by former Chief Justice M.M. Punchhi.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=147157&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Five Zonal Councils were created under the States Reorganisation Act, 1956.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1842780",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Committee]",
+    "text": "The Sarkaria Commission made 247 recommendations on Union-State arrangements.",
+    "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=92686",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Committee]",
+    "text": "The Punchhi Commission reported in 2010 on governance, fiscal relations and local self-government.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=160760&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "State-appointed committees lack statutory force, so their findings rarely bind the Union.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=160760&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Convene the Inter-State Council regularly as a standing forum for consultation and dispute resolution.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1842780",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Mega dams — Dibang Multipurpose Project and downstream safety": {
+  "prelims": [
+   {
+    "text": "The 2,880 MW Dibang Multipurpose Project is in Lower Dibang Valley district, Arunachal Pradesh.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2013022",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Dibang dam is billed as India's highest dam structure.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2013022",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "NHPC is the developer, with commissioning due in February 2032.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2013022",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Dam Safety Act, 2021 came into force on 30 December 2021.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246889&reg=1&lang=1",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Dam Safety Act 2021 requires owners to prepare an Emergency Action Plan for each specified dam.",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=1847099",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Data]",
+    "text": "The project costs over Rs 31,875 crore and aims at power generation and flood moderation.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2013022",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Flood moderation benefits do not remove downstream fears of dam-break and altered river flows.",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=1847099",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Hold downstream public hearings, share dam-break analysis and fund embankment protection before commissioning.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246889&reg=1&lang=1",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Repatriation of ancestral remains — Naga remains from Oxford": {
+  "prelims": [
+   {
+    "text": "Article 12 of UNDRIP recognises indigenous peoples' right to repatriation of their human remains.",
+    "url": "https://docs.un.org/en/A/HRC/45/35?direct=true",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Article 31 of UNDRIP covers control and protection of indigenous cultural heritage.",
+    "url": "https://docs.un.org/en/A/HRC/45/35?direct=true",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "UNESCO's 1970 Convention fights illicit trafficking of cultural property and aids its return.",
+    "url": "https://www.unesco.org/en/fight-illicit-trafficking",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The 1970 Convention has about 150 States Parties.",
+    "url": "https://www.unesco.org/en/fight-illicit-trafficking",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "UNDRIP asks States to enable repatriation through fair, transparent and effective mechanisms.",
+    "url": "https://docs.un.org/en/A/HRC/45/35?direct=true",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The UN Expert Mechanism urges indigenous peoples to advocate repatriation of remains and ceremonial objects.",
+    "url": "https://docs.un.org/en/A/HRC/45/35?direct=true",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "The 1970 Convention works between States and does not reach many colonial-era removals.",
+    "url": "https://www.unesco.org/en/fight-illicit-trafficking/about",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Pair community consent and provenance research with diplomatic support for return claims.",
+    "url": "https://docs.un.org/en/A/HRC/45/35?direct=true",
     "checked": "2026-12-22"
    }
   ]
