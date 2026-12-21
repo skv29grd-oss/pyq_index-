@@ -26720,5 +26720,110 @@
     "checked": "2026-12-21"
    }
   ]
+ },
+ "Juvenile Justice Act 2015 — preliminary assessment and heinous offences": {
+  "prelims": [
+   {
+    "text": "The JJ Act, 2015 groups offences by children into petty, serious and heinous offences, defined in Section 2.",
+    "url": "https://ncpcr.gov.in/uploads/16813797786437d1c2bea2a_guidelines-for-conducting-preliminary-assessment.pdf",
+    "checked": "2026-12-21"
+   },
+   {
+    "text": "A heinous offence is one with a minimum punishment of seven years or more under the IPC or any other law.",
+    "url": "https://ncpcr.gov.in/uploads/16813797786437d1c2bea2a_guidelines-for-conducting-preliminary-assessment.pdf",
+    "checked": "2026-12-21"
+   },
+   {
+    "text": "Preliminary assessment under Section 15 decides whether a child aged 16 to 18 accused of a heinous offence should be tried as an adult.",
+    "url": "https://www.ncpcr.gov.in/uploads/167282289263b5406cb13e1_guidelines-on-preliminary-assessment.pdf",
+    "checked": "2026-12-21"
+   },
+   {
+    "text": "The Juvenile Justice Board must dispose of the preliminary assessment within three months of the child's first production before it.",
+    "url": "https://ncpcr.gov.in/uploads/16813797786437d1c2bea2a_guidelines-for-conducting-preliminary-assessment.pdf",
+    "checked": "2026-12-21"
+   },
+   {
+    "text": "The Board assesses the child's mental and physical capacity to commit the offence and ability to understand its consequences.",
+    "url": "https://ncpcr.gov.in/uploads/16813797786437d1c2bea2a_guidelines-for-conducting-preliminary-assessment.pdf",
+    "checked": "2026-12-21"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Section 15(1): the Board assesses capacity, understanding of consequences and the circumstances of the offence, with psychologists or psycho-social workers assisting where it lacks such members.",
+    "url": "https://ncpcr.gov.in/uploads/16813797786437d1c2bea2a_guidelines-for-conducting-preliminary-assessment.pdf",
+    "checked": "2026-12-21"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "If the Board finds a need for trial as an adult, it may transfer the case to the Children's Court having jurisdiction.",
+    "url": "https://ncpcr.gov.in/uploads/16813797786437d1c2bea2a_guidelines-for-conducting-preliminary-assessment.pdf",
+    "checked": "2026-12-21"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "The Supreme Court examined proceedings from a Section 15 preliminary assessment in Master Bholu (Crl. Appeal 950/2022); NCPCR's guidelines build on it.",
+    "url": "https://mphc.gov.in/PDF/web_pdf/JJC/UPLOADED/239.PDF",
+    "checked": "2026-12-21"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Boards should keep assessment to its sole aim: deciding whether a 16-18-year-old should be tried as an adult for a heinous offence.",
+    "url": "https://www.ncpcr.gov.in/uploads/167282289263b5406cb13e1_guidelines-on-preliminary-assessment.pdf",
+    "checked": "2026-12-21"
+   }
+  ]
+ },
+ "Nipah virus — zoonotic outbreaks and WHO guidance": {
+  "prelims": [
+   {
+    "text": "Fruit bats of the Pteropodidae family are the natural host of the Nipah virus.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/nipah-virus",
+    "checked": "2026-12-21"
+   },
+   {
+    "text": "WHO estimates the case fatality rate of Nipah virus infection at 40% to 75%.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/nipah-virus",
+    "checked": "2026-12-21"
+   },
+   {
+    "text": "There are currently no approved drugs or vaccines for Nipah virus infection.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/nipah-virus",
+    "checked": "2026-12-21"
+   },
+   {
+    "text": "The incubation period ranges from 3 to 14 days; the main diagnostic test is real-time RT-PCR.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/nipah-virus",
+    "checked": "2026-12-21"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "WHO puts the Nipah case fatality rate at 40% to 75%, and it varies with surveillance and clinical management in affected areas.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/nipah-virus",
+    "checked": "2026-12-21"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Humans can be infected by consuming raw date palm juice contaminated by infected fruit bats; WHO says India reports outbreaks periodically, including in 2026.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/nipah-virus",
+    "checked": "2026-12-21"
+   },
+   {
+    "tag": "[Scheme]",
+    "text": "WHO has identified Nipah virus infection as a priority disease for its Research and Development Blueprint.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/nipah-virus",
+    "checked": "2026-12-21"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Prevention should first cut bat access to date palm sap and other fresh food products, for example by covering sap collection sites.",
+    "url": "https://www.who.int/vietnam/news/fact-sheets/detail/nipah-virus",
+    "checked": "2026-12-21"
+   }
+  ]
  }
 }
