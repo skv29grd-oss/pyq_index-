@@ -9048,5 +9048,424 @@
   },
   "trap": "IN-SPACe authorises space activity, while DoT licenses the telecom service.",
   "checked": "2026-12-17"
+ },
+ "Rights of Nature — legal personhood of rivers and mountains": {
+  "static": [
+   {
+    "text": "Ecuador (2008) was the first country to recognise the rights of Nature, in Article 71 of its Constitution (Pacha Mama).",
+    "url": "https://iucn.org/news/environmental-law/202104/insight-cultural-and-spiritual-value-water"
+   },
+   {
+    "text": "Mohd Salim v State of Uttarakhand (20 March 2017): the High Court recognised the Ganga and Yamuna as legal persons.",
+    "url": "https://leap.unep.org/en/countries/in/national-case-law/mohd-salim-v-state-uttarakhand-others"
+   },
+   {
+    "text": "Lalit Miglani v State of Uttarakhand extended legal personality to glaciers including Gangotri and Yamunotri, lakes, forests, wetlands and springs.",
+    "url": "https://kslu.karnataka.gov.in/storage/pdf-files/Book2.pdf"
+   },
+   {
+    "text": "Articles 48A and 51A(g) were introduced by the 42nd Amendment, 1976.",
+    "url": "https://api.sci.gov.in/supremecourt/2025/22324/22324_2025_2_52_61466_Judgement_07-May-2025.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Juristic person: a non-human entity the law treats as holding rights and duties; Mohd Salim relied on the Hindu idol precedent.",
+    "url": "https://leap.unep.org/en/countries/in/national-case-law/mohd-salim-v-state-uttarakhand-others"
+   },
+   {
+    "text": "Rights of Nature: legal recognition of nature’s own rights and protections.",
+    "url": "https://wedocs.unep.org/items/c5ca793d-b582-48d8-8994-11d268af9aad"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Judgment]",
+    "text": "M.K. Ranjitsinh (2024 INSC 280): right against the adverse impact of climate change.",
+    "url": "https://api.sci.gov.in/supremecourt/2023/51059/51059_2023_1_1502_56228_Judgement_03-Oct-2024.pdf"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Ecuador’s 2008 Constitution, Article 71, gives Pacha Mama the right to exist, persist, maintain and regenerate.",
+    "url": "https://iucn.org/news/environmental-law/202104/insight-cultural-and-spiritual-value-water"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Nature as resource → nature as object of State duty (48A) → nature as rights-holder with guardians."
+   }
+  ],
+  "links": {
+   "register": [
+    "Aravalli Hills — uniform definition and mining regulation",
+    "NGT Act 2010 — polluter pays and restitution"
+   ],
+   "papers": [
+    "GS4: ecocentrism versus anthropocentrism",
+    "Essay: humans as part of nature"
+   ]
+  },
+  "trap": "Uttarakhand High Court declared the Ganga and Yamuna legal persons, but the Supreme Court stayed it in 2017. Ecuador did it by Constitution, not court ruling.",
+  "checked": "2026-12-22"
+ },
+ "Snakebite envenoming — NAPSE and regional antivenom": {
+  "static": [
+   {
+    "text": "WHO listed snakebite envenoming as a highest-priority neglected tropical disease in June 2017.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming"
+   },
+   {
+    "text": "NAPSE is India’s National Action Plan for Prevention and Control of Snakebite Envenoming; it aims to halve deaths by 2030.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2013803&reg=48&lang=2"
+   },
+   {
+    "text": "NAPSE follows the One Health approach, covering human, wildlife, tribal and animal health components.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2013803&reg=48&lang=2"
+   },
+   {
+    "text": "The World Health Assembly adopted a resolution on snakebite envenoming in 2018.",
+    "url": "https://www.who.int/publications/i/item/9789241515641"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Envenoming: the harm caused by venom after the bite of a venomous snake.",
+    "url": "https://ncdc.mohfw.gov.in/uploads/pdf/NATIONAL-ACTION-PLAN-FOR-PREVENTION-AND-CONTROL-OF-SNAKEBITE-ENVENOMING-NAPSE.pdf"
+   },
+   {
+    "text": "Category A neglected tropical disease: the WHO list on which snakebite envenoming was placed after a 2017 recommendation.",
+    "url": "https://www.who.int/publications/i/item/9789241515641"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Globally 1.8–2.7 million people are envenomed each year.",
+    "url": "https://www.who.int/news/item/05-02-2023-regional-action-plan-for-prevention-and-control-of-snakebite-envenoming-in-south-east-asia-2022-2030"
+   },
+   {
+    "tag": "[Report]",
+    "text": "WHO strategy: four objectives — communities, safe treatment, stronger health systems, partnerships.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming"
+   },
+   {
+    "tag": "[Example]",
+    "text": "NAPSE uses the One Health approach across human, wildlife, tribal and animal health.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2013803&reg=48&lang=2"
+   }
+  ],
+  "links": {
+   "register": [
+    "Tribal health — infant deaths and sickle cell disease",
+    "Climate and health — NPCCHH and heat-health action plans"
+   ],
+   "papers": [
+    "GS2: rural health access",
+    "GS3: indigenous biotechnology"
+   ]
+  },
+  "trap": "NAPSE targets halving deaths and disability by 2030, not elimination. WHO listed snakebite as an NTD in 2017; the World Health Assembly resolution came in 2018.",
+  "checked": "2026-12-22"
+ },
+ "ART Act 2021 — oocyte donation and regulation of clinics": {
+  "static": [
+   {
+    "text": "The Assisted Reproductive Technology (Regulation) Act, 2021 is Act No. 42 of 2021.",
+    "url": "https://prsindia.org/files/bills_acts/acts_parliament/2021/The%20Assisted%20Reproductive%20Technology%20%28Regulation%29%20Act,%202021.pdf"
+   },
+   {
+    "text": "ART banks may obtain oocytes only from women aged 23 to 35 years.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/17031/1/aA2021-42.pdf"
+   },
+   {
+    "text": "A woman may donate eggs only once in her life; not more than seven eggs may be retrieved.",
+    "url": "https://prsindia.org/billtrack/prs-products/issues-for-consideration"
+   },
+   {
+    "text": "The Surrogacy Act’s National Board also serves as the National ART and Surrogacy Board.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/17031/1/aA2021-42.pdf"
+   },
+   {
+    "text": "A single donor’s gametes may not be supplied to more than one commissioning party.",
+    "url": "https://prsindia.org/billtrack/prs-products/issues-for-consideration"
+   }
+  ],
+  "terms": [
+   {
+    "text": "National Registry: the National ART and Surrogacy Registry under section 9 of the ART Act.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/17031/1/aA2021-42.pdf"
+   },
+   {
+    "text": "ART bank: the registered entity that screens gamete donors, collects and stores semen and provides oocyte donors.",
+    "url": "https://prsindia.org/billtrack/the-assisted-reproductive-technology-regulation-bill-2020"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Report]",
+    "text": "PRS: ART and surrogacy Bills differed on registration and eligibility without a clear reason.",
+    "url": "https://prsindia.org/billtrack/prs-products/prs-legislative-brief-3512"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Semen donors must be 21-55 years old; oocyte donors 23-35.",
+    "url": "https://prsindia.org/billtrack/the-assisted-reproductive-technology-regulation-bill-2020"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Donor → registered ART bank → ART clinic → commissioning party, with every step reported to the National Registry."
+   }
+  ],
+  "links": {
+   "register": [
+    "Women in higher judiciary — substantive equality",
+    "Maternal health — caesarean deliveries in private hospitals"
+   ],
+   "papers": [
+    "GS4: commodification of the body and informed consent",
+    "GS1: women and poverty"
+   ]
+  },
+  "trap": "ART Act (42 of 2021) and Surrogacy Act (47 of 2021) are separate laws that share one National Board and one Registry.",
+  "checked": "2026-12-22"
+ },
+ "Supplementary demands for grants — Article 115": {
+  "static": [
+   {
+    "text": "Article 115 allows supplementary demands when the authorised amount proves insufficient or a new service needs funds.",
+    "url": "https://dea.gov.in/files/budget_division_documents/BUDGET_MANUAL_FINAL_15_11_22.pdf"
+   },
+   {
+    "text": "Supplementary demands may be token, technical or cash.",
+    "url": "https://dea.gov.in/files/budget_division_documents/BUDGET_MANUAL_FINAL_15_11_22.pdf"
+   },
+   {
+    "text": "Expenditure charged on the Consolidated Fund is not put to vote, though either House may discuss it.",
+    "url": "https://dea.gov.in/files/budget_division_documents/BUDGET_MANUAL_FINAL_15_11_22.pdf"
+   },
+   {
+    "text": "Lok Sabha may assent to, refuse or reduce a demand for grant.",
+    "url": "https://dea.gov.in/files/budget_division_documents/BUDGET_MANUAL_FINAL_15_11_22.pdf"
+   },
+   {
+    "text": "Demands for grants require the President’s recommendation under Article 113(3).",
+    "url": "https://dea.gov.in/files/budget_division_documents/Final%20PDF%20of%20supplementary%20demands%202024-25%2010.03.25_0.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Technical supplementary: use of savings in one section of a grant for another section.",
+    "url": "https://cag.gov.in/uploads/download_audit_report/2022/10%20Appendices%20%20Final-062f79208c8f0b6.45552982.pdf"
+   },
+   {
+    "text": "Token supplementary: a nominal demand that allows savings to be re-appropriated for a New Service.",
+    "url": "https://dea.gov.in/files/budget_division_documents/Final%20PDF%20of%20supplementary%20demands%202024-25%2010.03.25_0.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Report]",
+    "text": "CAG flagged supplementary grants where spending stayed below the original provision.",
+    "url": "https://cag.gov.in/uploads/old_reports/union/union_compliance/2000/Civil/2000_book1/chapter15.pdf"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Second batch 2024-25: net cash outgo of ₹51,462.86 crore.",
+    "url": "https://dea.gov.in/files/budget_division_documents/Final%20PDF%20of%20supplementary%20demands%202024-25%2010.03.25_0.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Budget (112) → Demands (113) → Appropriation Bill (114) → Supplementary or excess grants (115) → Vote on account (116)."
+   }
+  ],
+  "links": {
+   "register": [
+    "Parliament sessions — Article 85, prorogation",
+    "GST — collections, GST 2.0"
+   ],
+   "papers": [
+    "GS2: parliamentary control over finance",
+    "GS4: financial propriety"
+   ]
+  },
+  "trap": "Rajya Sabha can discuss but not vote on Demands for Grants. Charged expenditure is discussed but never voted, in either House.",
+  "checked": "2026-12-22"
+ },
+ "Arthashastra — Kautilya and ancient Indian statecraft": {
+  "static": [
+   {
+    "text": "The Arthashastra has 15 adhikaranas (books), 150 adhyayas (chapters) and 180 prakaranas (sections).",
+    "url": "https://www.unesco.org/en/articles/unesco-inscribes-arthasastra-mahabharata-and-rajatarangini-memory-world-asia-pacific-regional"
+   },
+   {
+    "text": "A sixteenth-century palm-leaf manuscript of the Arthashastra is preserved at the Oriental Research Institute, Mysuru.",
+    "url": "https://indianembassyjakarta.gov.in/users/assets/pdf/press/press__1732942163.pdf"
+   },
+   {
+    "text": "R. Shamasastry rediscovered the Arthashastra in 1905 and published it in 1909.",
+    "url": "https://ncert.nic.in/pdf/module/BMD/BMD_7-3S.pdf"
+   },
+   {
+    "text": "Kautilya’s state had seven limbs, the Saptanga.",
+    "url": "https://ncert.nic.in/pdf/module/BMD/BMD_7-3S.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Saptanga: the seven limbs of Kautilya’s State.",
+    "url": "https://ncert.nic.in/pdf/module/BMD/BMD_7-3S.pdf"
+   },
+   {
+    "text": "Svadharma: the duty each person, including the king, must observe.",
+    "url": "https://ncert.nic.in/pdf/module/BMD/BMD_7-3S.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Example]",
+    "text": "Five elements of a successful state: administration, prosperity, welfare, diplomacy, military preparedness.",
+    "url": "https://ncert.nic.in/pdf/module/BMD/BMD_7-3S.pdf"
+   },
+   {
+    "tag": "[Report]",
+    "text": "UNESCO describes it as joining statecraft, economics, administration, diplomacy, law and military strategy.",
+    "url": "https://www.unesco.org/en/articles/unesco-inscribes-arthasastra-mahabharata-and-rajatarangini-memory-world-asia-pacific-regional"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Mandala: the king at the centre, neighbour as rival, neighbour’s neighbour as ally."
+   }
+  ],
+  "links": {
+   "register": [
+    "Antiquities — retrieval and the 1970 UNESCO Convention",
+    "Intangible cultural heritage — Henna on UNESCO Representative List"
+   ],
+   "papers": [
+    "GS4: Kautilya on corruption and the welfare of subjects",
+    "GS2: realism in foreign policy"
+   ]
+  },
+  "trap": "UNESCO’s Memory of the World covers documents; it is not the World Heritage List or the Intangible Cultural Heritage list.",
+  "checked": "2026-12-22"
+ },
+ "Agriculture in the Seventh Schedule — Concurrent List debate": {
+  "static": [
+   {
+    "text": "Agriculture, including agricultural education and research and protection against pests, is Entry 14 of the State List.",
+    "url": "https://www.constitutionofindia.net/schedules/list-ii-state-list/"
+   },
+   {
+    "text": "Entry 33 of the Concurrent List covers trade, production, supply and distribution of foodstuffs, cattle fodder, raw cotton and raw jute.",
+    "url": "https://www.constitutionofindia.net/schedules/list-iii-concurrent-list/"
+   },
+   {
+    "text": "The Constitution (Third Amendment) Act, 1954 substituted Entry 33 of the Concurrent List.",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/d4b13be535b5e11a6784f227c57cf084.pdf"
+   },
+   {
+    "text": "Changing any Seventh Schedule List needs ratification by half of the States under Article 368.",
+    "url": "https://www.constitutionofindia.net/articles/article-368-power-of-parliament-to-amend-the-constitution-and-procedure-therefor/"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Entry 14, List II: agriculture, including agricultural education and research, protection against pests and prevention of plant diseases.",
+    "url": "https://www.constitutionofindia.net/schedules/list-ii-state-list/"
+   },
+   {
+    "text": "Concurrent List: matters on which Parliament and State Legislatures share law-making power.",
+    "url": "https://www.constitutionofindia.net/schedules/list-iii-concurrent-list/"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Committee]",
+    "text": "National Commission on Farmers: insert agriculture in the Concurrent List.",
+    "url": "https://prsindia.org/policy/report-summaries/swaminathan-report-national-commission-farmers"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The 2020 farm laws were defended under Entry 33 of the Concurrent List.",
+    "url": "https://prsindia.org/bills/state-legislative-briefs/the-farmers-produce-trade-and-commerce-promotion-and-facilitation-maharashtra-amendment-bill-2021"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Two circles, State control (Entry 14) and shared trade powers (Entry 33), overlapping at agricultural marketing."
+   }
+  ],
+  "links": {
+   "register": [
+    "Constitutional amendment — Article 368 and State ratification",
+    "MSP — Rabi Marketing Season 2027-28"
+   ],
+   "papers": [
+    "GS3: agricultural marketing reform",
+    "Essay: cooperative federalism"
+   ]
+  },
+  "trap": "Agriculture is in the State List, but trade in foodstuffs is in the Concurrent List. Amending any Seventh Schedule List needs State ratification.",
+  "checked": "2026-12-22"
+ },
+ "Green Credit Programme — eco-restoration of degraded forest land": {
+  "static": [
+   {
+    "text": "Green Credit Rules, 2023 were notified on 12 October 2023 under the Environment (Protection) Act, 1986.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240640&reg=3&lang=1"
+   },
+   {
+    "text": "ICFRE, Dehradun is the Administrator of the Green Credit Programme.",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS205_Ultv5F.pdf"
+   },
+   {
+    "text": "Credits can be claimed only after five years of restoration and a minimum canopy density of 40%.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240640&reg=3&lang=1"
+   },
+   {
+    "text": "The Green Credit Programme is part of the LiFE movement; the initiative was launched on the sidelines of COP 28.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1989495&reg=48&lang=2"
+   },
+   {
+    "text": "The programme’s methodology was revised on 29 August 2025.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240640&reg=3&lang=1"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Green credit: a tradable incentive for voluntary environment-positive action under the 2023 Rules.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1989495&reg=48&lang=2"
+   },
+   {
+    "text": "Eco-restoration under the programme: afforestation of degraded forest land with a site-suited mixture of indigenous species.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240640&reg=3&lang=1"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Credits are claimable after five years of restoration and 40% canopy density.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240640&reg=3&lang=1"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Launched on the sidelines of COP 28 as part of the LiFE movement.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1989495&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Degraded land identified → approved → selected by entity → five-year restoration → credit issued."
+   }
+  ],
+  "links": {
+   "register": [
+    "Green India Mission — forest cover targets and delivery gaps",
+    "Carbon markets — CCTS and international coalitions"
+   ],
+   "papers": [
+    "GS3: market instruments in conservation",
+    "GS4: corporate environmental responsibility"
+   ]
+  },
+  "trap": "Green credits work independently of the carbon credit scheme, and ICFRE, not the CPCB or BEE, is the administrator.",
+  "checked": "2026-12-22"
  }
 }

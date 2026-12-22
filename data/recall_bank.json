@@ -4516,6 +4516,12 @@
     "text": "ICI measures production of eight core industries only, so a low base or one sector can drive headline growth.",
     "url": "https://eaindustry.nic.in/eight_core_infra/eight_infra.pdf",
     "checked": "2026-11-21"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Read core data alongside weights and multi-month averages, since electricity alone carries about 31% of the new index.",
+    "url": "https://eaindustry.nic.in/uploaded_files/ici/ICI_FAQS.pdf",
+    "checked": "2026-12-22"
    }
   ]
  },
@@ -7181,6 +7187,16 @@
     "text": "High Court judges are appointed under Articles 217 and 224, following the Memorandum of Procedure.",
     "url": "https://www.doj.gov.in/static/uploads/2025/09/24190e293f572a9ed92f6725e938d073.pdf",
     "checked": "2026-12-22"
+   },
+   {
+    "text": "Supreme Court strength has risen from 8 judges in 1950 to 34 in 2019 and 38 in 2026.",
+    "url": "https://www.sci.gov.in/about-department/history/",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Supreme Court (Number of Judges) Amendment Bill, 2026 raised judges other than the CJI from 33 to 37.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Supreme_Court_%28Number_of_Judges%29_%28A%29_Bill_2026.pdf",
+    "checked": "2026-12-22"
    }
   ],
   "mains": [
@@ -7212,6 +7228,12 @@
     "tag": "[Provision]",
     "text": "For High Court appointments, views of the concerned State government are obtained under the Memorandum of Procedure.",
     "url": "https://www.doj.gov.in/static/uploads/2026/04/b7b4da487543be9a9f1d1558d06d76d2.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Data]",
+    "text": "On 1 November 2026 the Allahabad High Court had 104 judges against a sanctioned 160, a vacancy of 56.",
+    "url": "https://www.doj.gov.in/static/uploads/2026/11/d7c875ba19987baa5298027cdcc3ea19.pdf",
     "checked": "2026-12-22"
    }
   ]
@@ -16272,6 +16294,16 @@
     "text": "Bureau of Immigration functions are given statutory backing under the Act.",
     "url": "https://prsindia.org/billtrack/prs-products/prs-bill-summary-1742387092",
     "checked": "2026-12-02"
+   },
+   {
+    "text": "OCI does not amount to dual citizenship and confers no political rights.",
+    "url": "https://www.mea.gov.in/overseas-citizenship-of-india-scheme",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "OCI cardholders have no Article 16 right to equality of opportunity in public employment.",
+    "url": "https://www.mea.gov.in/overseas-citizenship-of-india-scheme",
+    "checked": "2026-12-22"
    }
   ],
   "mains": [
@@ -25564,6 +25596,12 @@
     "text": "Regional rotation is a convention, not a rule: the selection text fixes only the Council-recommendation and Assembly-appointment sequence.",
     "url": "https://www.un.org/pga/wp-content/uploads/sites/110/2025/11/A_RES_79_327-EN-1.pdf",
     "checked": "2026-12-21"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Use General Assembly resolution 79/327’s open nominations and dialogues to press the Council for time-bound recommendations.",
+    "url": "https://www.un.org/pga/wp-content/uploads/sites/110/2025/11/A_RES_79_327-EN-1.pdf",
+    "checked": "2026-12-22"
    }
   ]
  },
@@ -32252,6 +32290,461 @@
     "tag": "[Way forward]",
     "text": "Pair third-party inspection with an independent appeal route; the law bars judicial recourse against inspectors' decisions.",
     "url": "https://prsindia.org/billtrack/prs-products/prs-legislative-brief-1733127337",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Rights of Nature — legal personhood of rivers and mountains": {
+  "prelims": [
+   {
+    "text": "Ecuador (2008) was the first country to recognise the rights of Nature, in Article 71 of its Constitution (Pacha Mama).",
+    "url": "https://iucn.org/news/environmental-law/202104/insight-cultural-and-spiritual-value-water",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Mohd Salim v State of Uttarakhand (20 March 2017): the High Court recognised the Ganga and Yamuna as legal persons.",
+    "url": "https://leap.unep.org/en/countries/in/national-case-law/mohd-salim-v-state-uttarakhand-others",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Lalit Miglani v State of Uttarakhand extended legal personality to glaciers including Gangotri and Yamunotri, lakes, forests, wetlands and springs.",
+    "url": "https://kslu.karnataka.gov.in/storage/pdf-files/Book2.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Articles 48A and 51A(g) were introduced by the 42nd Amendment, 1976.",
+    "url": "https://api.sci.gov.in/supremecourt/2025/22324/22324_2025_2_52_61466_Judgement_07-May-2025.pdf",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Judgment]",
+    "text": "Mohd Salim (2017) named the Namami Gange Director, Chief Secretary and Advocate General of Uttarakhand as persons to preserve the rivers.",
+    "url": "https://leap.unep.org/en/countries/in/national-case-law/mohd-salim-v-state-uttarakhand-others",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "M.K. Ranjitsinh (2024 INSC 280): the Supreme Court recognised a right against the adverse impact of climate change.",
+    "url": "https://api.sci.gov.in/supremecourt/2023/51059/51059_2023_1_1502_56228_Judgement_03-Oct-2024.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Articles 21, 48A and 51A(g), read together, mandate the State to protect the environment and safeguard forests.",
+    "url": "https://digiscr.sci.gov.in/html_view?dir=YWRtaW4vanVkZ2VtZW50X2ZpbGUvZWJvb2tzLzIwMjQvdm9sdW1lIDUvUGFydCBJLzIwMjQ1ODExNDIxNzE1NjgzMzEzLmh0bWw%3D&judgment_id=Mzc0MjA%3D",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "The Supreme Court stayed the Uttarakhand rulings in 2017, so river personhood has no operative force in India.",
+    "url": "https://kslu.karnataka.gov.in/storage/pdf-files/Book2.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Any personhood law should name guardians, fund them and define their duties and liabilities, beyond a bare declaration.",
+    "url": "https://wedocs.unep.org/items/c5ca793d-b582-48d8-8994-11d268af9aad",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Snakebite envenoming — NAPSE and regional antivenom": {
+  "prelims": [
+   {
+    "text": "WHO listed snakebite envenoming as a highest-priority neglected tropical disease in June 2017.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "NAPSE is India’s National Action Plan for Prevention and Control of Snakebite Envenoming; it aims to halve deaths by 2030.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2013803&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "NAPSE follows the One Health approach, covering human, wildlife, tribal and animal health components.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2013803&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The World Health Assembly adopted a resolution on snakebite envenoming in 2018.",
+    "url": "https://www.who.int/publications/i/item/9789241515641",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "An estimated 1.8–2.7 million people worldwide are envenomed by snakes every year.",
+    "url": "https://www.who.int/news/item/05-02-2023-regional-action-plan-for-prevention-and-control-of-snakebite-envenoming-in-south-east-asia-2022-2030",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Scheme]",
+    "text": "NAPSE gives States a broad framework to write their own snakebite action plans.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2013803&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "WHO’s strategy targets a 50% cut in deaths and disability by 2030 through communities, treatment, health systems and partnerships.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Victims are mainly poor rural people, so better antivenom alone will not help without reachable, equipped health centres.",
+    "url": "https://cdn.who.int/media/docs/default-source/ntds/snakebite-envenoming/recommendation-for-snakebite-envenoming-for-adoption-of-additional-ntd.pdf?sfvrsn=c5c37234_4%5D",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Ensure steady anti-snake-venom supply, trained staff, referral links and public education, as NAPSE lists.",
+    "url": "https://ncdc.mohfw.gov.in/uploads/pdf/NATIONAL-ACTION-PLAN-FOR-PREVENTION-AND-CONTROL-OF-SNAKEBITE-ENVENOMING-NAPSE.pdf",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "ART Act 2021 — oocyte donation and regulation of clinics": {
+  "prelims": [
+   {
+    "text": "The Assisted Reproductive Technology (Regulation) Act, 2021 is Act No. 42 of 2021.",
+    "url": "https://prsindia.org/files/bills_acts/acts_parliament/2021/The%20Assisted%20Reproductive%20Technology%20%28Regulation%29%20Act,%202021.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "ART banks may obtain oocytes only from women aged 23 to 35 years.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/17031/1/aA2021-42.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "A woman may donate eggs only once in her life; not more than seven eggs may be retrieved.",
+    "url": "https://prsindia.org/billtrack/prs-products/issues-for-consideration",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Surrogacy Act’s National Board also serves as the National ART and Surrogacy Board.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/17031/1/aA2021-42.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "A single donor’s gametes may not be supplied to more than one commissioning party.",
+    "url": "https://prsindia.org/billtrack/prs-products/issues-for-consideration",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Only a registered ART bank may screen gamete donors, collect and store semen, and provide oocyte donors.",
+    "url": "https://prsindia.org/billtrack/the-assisted-reproductive-technology-regulation-bill-2020",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Section 9 creates one National Registry of clinics and banks for both the ART and Surrogacy Acts.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/17031/1/aA2021-42.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "PRS noted that the ART and surrogacy Bills set different registration and eligibility rules without a clear reason.",
+    "url": "https://prsindia.org/billtrack/prs-products/prs-legislative-brief-3512",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Use the donor data that clinics must report to the National Registry to detect repeat donation and unregistered agents.",
+    "url": "https://prsindia.org/billtrack/prs-products/prs-legislative-brief-3512",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "PESA Act — Gram Sabha powers in Fifth Schedule areas": {
+  "prelims": [
+   {
+    "text": "PESA came into force on 24 December 1996 and covers Fifth Schedule areas in 10 States.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/nov/doc2021111811.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "PESA: the Gram Sabha or Panchayat must be consulted before land acquisition for development projects and resettlement in Scheduled Areas.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1973/1/A1996-40.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "PESA entrusts planning and management of minor water bodies in Scheduled Areas to Panchayats at the appropriate level.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1973/1/A1996-40.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Chhattisgarh notified its PESA Rules on 8 August 2022.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1876869",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The 73rd Amendment did not apply automatically to Scheduled Areas; PESA extended it with modifications.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251222742301.pdf",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Every Gram Sabha approves plans, programmes and projects for social and economic development before the Panchayat implements them.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1973/1/A1996-40.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Committee]",
+    "text": "The parliamentary review of PESA found several Gram Sabha powers under-used owing to low awareness and weak institutional support.",
+    "url": "https://prsindia.org/policy/report-summaries/review-of-panchayats-extension-to-the-scheduled-areas-act-1996",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Data]",
+    "text": "By December 2025, eight States had framed PESA Rules; Odisha and Jharkhand had only drafts.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=156625&ModuleId=3&reg=3&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "PESA mandates consultation, not consent, for land acquisition, which limits Gram Sabha leverage over projects.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1973/1/A1996-40.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Orient Gram Sabha members, run awareness drives in tribal languages and digitally record Gram Sabha proceedings.",
+    "url": "https://prsindia.org/policy/report-summaries/review-of-panchayats-extension-to-the-scheduled-areas-act-1996",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Supplementary demands for grants — Article 115": {
+  "prelims": [
+   {
+    "text": "Article 115 allows supplementary demands when the authorised amount proves insufficient or a new service needs funds.",
+    "url": "https://dea.gov.in/files/budget_division_documents/BUDGET_MANUAL_FINAL_15_11_22.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Supplementary demands may be token, technical or cash.",
+    "url": "https://dea.gov.in/files/budget_division_documents/BUDGET_MANUAL_FINAL_15_11_22.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Expenditure charged on the Consolidated Fund is not put to vote, though either House may discuss it.",
+    "url": "https://dea.gov.in/files/budget_division_documents/BUDGET_MANUAL_FINAL_15_11_22.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Lok Sabha may assent to, refuse or reduce a demand for grant.",
+    "url": "https://dea.gov.in/files/budget_division_documents/BUDGET_MANUAL_FINAL_15_11_22.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Demands for grants require the President’s recommendation under Article 113(3).",
+    "url": "https://dea.gov.in/files/budget_division_documents/Final%20PDF%20of%20supplementary%20demands%202024-25%2010.03.25_0.pdf",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "A technical supplementary lets savings in one section of a grant be used in another, after legislative approval.",
+    "url": "https://cag.gov.in/uploads/download_audit_report/2022/10%20Appendices%20%20Final-062f79208c8f0b6.45552982.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Data]",
+    "text": "The second batch for 2024-25 involved net cash outgo of ₹51,462.86 crore against ₹6,27,044.57 crore matched by savings or receipts.",
+    "url": "https://dea.gov.in/files/budget_division_documents/Final%20PDF%20of%20supplementary%20demands%202024-25%2010.03.25_0.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "CAG found grants where spending stayed below even the original provision, making large supplementary provisions unnecessary.",
+    "url": "https://cag.gov.in/uploads/old_reports/union/union_compliance/2000/Civil/2000_book1/chapter15.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Ministries should weigh resources already available and forecast additional needs with due caution before seeking supplementary grants.",
+    "url": "https://cag.gov.in/uploads/old_reports/union/union_compliance/2000/Civil/2000_book1/chapter15.pdf",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Arthashastra — Kautilya and ancient Indian statecraft": {
+  "prelims": [
+   {
+    "text": "UNESCO inscribed the Arthashastra, Mahabharata and Rajatarangini on the Memory of the World Asia-Pacific Regional Register in November 2026.",
+    "url": "https://www.unesco.org/en/articles/unesco-inscribes-arthasastra-mahabharata-and-rajatarangini-memory-world-asia-pacific-regional",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Arthashastra has 15 adhikaranas (books), 150 adhyayas (chapters) and 180 prakaranas (sections).",
+    "url": "https://www.unesco.org/en/articles/unesco-inscribes-arthasastra-mahabharata-and-rajatarangini-memory-world-asia-pacific-regional",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "A sixteenth-century palm-leaf manuscript of the Arthashastra is preserved at the Oriental Research Institute, Mysuru.",
+    "url": "https://indianembassyjakarta.gov.in/users/assets/pdf/press/press__1732942163.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "R. Shamasastry rediscovered the Arthashastra in 1905 and published it in 1909.",
+    "url": "https://ncert.nic.in/pdf/module/BMD/BMD_7-3S.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Kautilya’s state had seven limbs, the Saptanga.",
+    "url": "https://ncert.nic.in/pdf/module/BMD/BMD_7-3S.pdf",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Ethics]",
+    "text": "Kautilya ties the king’s happiness to that of his subjects, making welfare the test of rule.",
+    "url": "https://ncert.nic.in/pdf/module/BMD/BMD_7-3S.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Example]",
+    "text": "He treats public administration, economic prosperity, social welfare, diplomacy and military preparedness as the elements of a successful state.",
+    "url": "https://ncert.nic.in/pdf/module/BMD/BMD_7-3S.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Ethics]",
+    "text": "Duties came before rights, and svadharma bound everyone, including the king.",
+    "url": "https://ncert.nic.in/pdf/module/BMD/BMD_7-3S.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "The text was influential until the 12th century and then disappeared, so its sway over later polities is uncertain.",
+    "url": "https://ncert.nic.in/pdf/module/BMD/BMD_7-3S.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Survival through one Mysuru manuscript shows why manuscripts should be conserved and digitised systematically.",
+    "url": "https://gyanbharatam.gov.in/",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Agriculture in the Seventh Schedule — Concurrent List debate": {
+  "prelims": [
+   {
+    "text": "Agriculture, including agricultural education and research and protection against pests, is Entry 14 of the State List.",
+    "url": "https://www.constitutionofindia.net/schedules/list-ii-state-list/",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Entry 33 of the Concurrent List covers trade, production, supply and distribution of foodstuffs, cattle fodder, raw cotton and raw jute.",
+    "url": "https://www.constitutionofindia.net/schedules/list-iii-concurrent-list/",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Constitution (Third Amendment) Act, 1954 substituted Entry 33 of the Concurrent List.",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/d4b13be535b5e11a6784f227c57cf084.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Changing any Seventh Schedule List needs ratification by half of the States under Article 368.",
+    "url": "https://www.constitutionofindia.net/articles/article-368-power-of-parliament-to-amend-the-constitution-and-procedure-therefor/",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Committee]",
+    "text": "The National Commission on Farmers recommended inserting agriculture in the Concurrent List.",
+    "url": "https://prsindia.org/policy/report-summaries/swaminathan-report-national-commission-farmers",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "The Centre defended the 2020 farm laws as enacted under Entry 33 of the Concurrent List.",
+    "url": "https://prsindia.org/bills/state-legislative-briefs/the-farmers-produce-trade-and-commerce-promotion-and-facilitation-maharashtra-amendment-bill-2021",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "In 2004-05 the Agriculture Secretary told a parliamentary committee there was no such proposal; higher outlays to States were preferred.",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/66555/1/14_Agriculture_9.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Build State consensus first, since the change cannot take effect without ratification by half the States.",
+    "url": "https://www.constitutionofindia.net/articles/article-368-power-of-parliament-to-amend-the-constitution-and-procedure-therefor/",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "Green Credit Programme — eco-restoration of degraded forest land": {
+  "prelims": [
+   {
+    "text": "Green Credit Rules, 2023 were notified on 12 October 2023 under the Environment (Protection) Act, 1986.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240640&reg=3&lang=1",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "ICFRE, Dehradun is the Administrator of the Green Credit Programme.",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS205_Ultv5F.pdf",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "Credits can be claimed only after five years of restoration and a minimum canopy density of 40%.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240640&reg=3&lang=1",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The Green Credit Programme is part of the LiFE movement; the initiative was launched on the sidelines of COP 28.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1989495&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "text": "The programme’s methodology was revised on 29 August 2025.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240640&reg=3&lang=1",
+    "checked": "2026-12-22"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Restoration must use a mixture of indigenous species suited to the site.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240640&reg=3&lang=1",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Scheme]",
+    "text": "Under the 2025 revision, earned credits may be used once, including towards compensatory afforestation.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210100&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Letting credits count towards compensatory afforestation may ease forest diversion instead of adding new forest.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210100&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Green credits are generated independently of the carbon credit scheme, so one is not a substitute for the other.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1989495&reg=48&lang=2",
+    "checked": "2026-12-22"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Publish State-wise ecological outcomes and involve Joint Forest Management Committees and Gram Sabhas in restoration.",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS205_Ultv5F.pdf",
     "checked": "2026-12-22"
    }
   ]
