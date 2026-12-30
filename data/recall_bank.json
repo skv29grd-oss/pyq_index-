@@ -37021,5 +37021,55 @@
     "checked": "2026-12-30"
    }
   ]
+ },
+ "Right to be forgotten — Article 21 informational privacy": {
+  "prelims": [
+   {
+    "text": "A nine-judge Bench in K.S. Puttaswamy (24 August 2017) held privacy part of the right to life and personal liberty under Article 21.",
+    "url": "https://www.sci.gov.in/landmark-judgment-summaries/?judgment_year=2017",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Section 12 of the DPDP Act, 2023 gives a right to correction, completion, updating and erasure of personal data.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Section 8(7) requires erasure when consent is withdrawn or the purpose ends, unless law requires retention.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The DPDP Act excludes personal data that the Data Principal has herself made publicly available.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Judgment]",
+    "text": "Puttaswamy (2017) recognised privacy under Article 21 and the other freedoms guaranteed by Part III.",
+    "url": "https://www.sci.gov.in/landmark-judgment-summaries/?judgment_year=2017",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Section 12(3) allows refusal of erasure where retention is needed for the specified purpose or legal compliance.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Section 17(1)(b) lifts erasure duties for courts' judicial processing, so the statute does not by itself reach court records.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Frame court rules for name-masking of acquitted persons while keeping judgments accessible by case number.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf",
+    "checked": "2026-12-30"
+   }
+  ]
  }
 }
