@@ -36971,5 +36971,55 @@
     "tag": "[Way forward]"
    }
   ]
+ },
+ "Patent law — pre-grant opposition and proposed Patents Act changes": {
+  "prelims": [
+   {
+    "text": "Section 25(1) of the Patents Act, 1970 lets any person file a pre-grant opposition after publication and before grant.",
+    "url": "https://www.wipo.int/patent-judicial-guide/en/full-guide/india/6.2.2",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Post-grant opposition under Section 25(2) can be filed only by a 'person interested'.",
+    "url": "https://www.wipo.int/patent-judicial-guide/en/full-guide/india/6.2.2",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The Patents (Amendment) Act, 2005 opened pre-grant opposition to any person, earlier limited to persons interested.",
+    "url": "https://www.wipo.int/patent-judicial-guide/en/full-guide/india/6.2.2",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "No time limit is prescribed after publication for filing a pre-grant opposition.",
+    "url": "https://www.wipo.int/patent-judicial-guide/en/full-guide/india/6.2.2",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Grounds for pre-grant opposition under Section 25(1) form an exhaustive list.",
+    "url": "https://www.wipo.int/patent-judicial-guide/en/full-guide/india/6.2.2",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Pre-grant opposition works as an extension of examination, so standing requirements are kept relaxed.",
+    "url": "https://www.wipo.int/patent-judicial-guide/en/full-guide/india/6.2.2",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Limiting opposition to interested parties would reverse the 2005 widening and reduce third-party scrutiny of weak claims.",
+    "url": "https://www.wipo.int/patent-judicial-guide/en/full-guide/india/6.2.2",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Set timelines to curb delay without narrowing who may challenge weak patent claims.",
+    "url": "https://ipindia.gov.in/acts/patent-act-1970/section-25",
+    "checked": "2026-12-30"
+   }
+  ]
  }
 }
