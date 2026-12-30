@@ -2235,5 +2235,65 @@
  "Good Governance Day — indicators and grievance redress": {
   "mts": [],
   "checked": "2026-12-30"
+ },
+ "Microfinance — RBI regulatory framework and pseudo-consent": {
+  "mts": [
+   "GOV-011"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Coral reefs — bleaching, legal protection and monitoring": {
+  "mts": [
+   "ENV-007",
+   "ENV-013"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Molecular taxonomy — DNA barcoding and ZSI": {
+  "mts": [
+   "ENV-002"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Illegal mining — rat-hole coal mining ban in Meghalaya": {
+  "mts": [],
+  "checked": "2026-12-30"
+ },
+ "Disability — Indian Sign Language and the RPwD Act": {
+  "mts": [
+   "SJ-006"
+  ],
+  "checked": "2026-12-30"
+ },
+ "FPI disclosure — SEBI Additional Disclosure Framework": {
+  "mts": [
+   "ECO-028",
+   "ECO-026"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Critical minerals — recovery from red mud and mine waste": {
+  "mts": [
+   "ENV-015"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Remission — premature release of life convicts and judicial review": {
+  "mts": [
+   "POL-049"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Wetland birds — Lesser Adjutant stork": {
+  "mts": [
+   "ENV-003",
+   "ENV-004",
+   "ENV-007"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Culture schemes — Seva Bhoj Yojana and free community meals": {
+  "mts": [],
+  "checked": "2026-12-30"
  }
 }
