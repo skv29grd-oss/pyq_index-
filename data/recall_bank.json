@@ -33048,5 +33048,752 @@
     "checked": "2026-12-30"
    }
   ]
+ },
+ "Fiscal consolidation — FRBM targets and debt anchor": {
+  "prelims": [
+   {
+    "text": "The FRBM Act, 2003 was amended in 2018 to carry both fiscal deficit and debt targets.",
+    "url": "https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The Act limits the Centre’s fiscal deficit to 3% of GDP by 31 March 2021.",
+    "url": "https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Debt goals: general government 60% and Centre 40% of GDP by 31 March 2025.",
+    "url": "https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The 2018 changes followed the FRBM Review Committee chaired by N.K. Singh.",
+    "url": "https://prsindia.org/policy/monthly-policy-review/march-2018",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "The Centre’s medium-term goal is a debt-to-GDP ratio of 50±1% by FY31.",
+    "url": "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap02.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Fiscal deficit is currently the only operational target for consolidation.",
+    "url": "https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "The Centre still runs a revenue deficit, borrowing for spending that creates no assets.",
+    "url": "https://prsindia.org/files/budget/Finance_of_the_Central_Government_2019-20_to_2024-25.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Keep debt-to-GDP as the anchor and publish the full annual path that reaches it.",
+    "url": "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap02.pdf",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Gharial — survey, protection status and river habitat": {
+  "prelims": [
+   {
+    "text": "Gharial is Critically Endangered on the IUCN Red List.",
+    "url": "https://v1.wii.gov.in/nmcg/priority-species/reptiles/gharial",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "It is listed in Schedule I of the Wild Life (Protection) Act and CITES Appendix I.",
+    "url": "https://v1.wii.gov.in/nmcg/priority-species/reptiles/gharial",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Gharials live only in rivers with deep, clear, fast-flowing water.",
+    "url": "https://v1.wii.gov.in/nmcg/priority-species/reptiles/gharial",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Adult males carry a bulb-like “ghara” at the tip of the snout.",
+    "url": "https://v1.wii.gov.in/nmcg/priority-species/reptiles/gharial",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "The first synchronised multi-state survey (May–June 2026) recorded 510 nests and 9,449 hatchlings.",
+    "url": "https://wii.gov.in/uploads/media/pdf/announcements/37ars_programme_abstract.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Researchers put the gharial’s population decline at over 95%.",
+    "url": "https://wii.gov.in/uploads/media/pdf/announcements/37ars_programme_abstract.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Scheme]",
+    "text": "A National Action Plan for Gharial (2027–2036) has been released through the Wildlife Institute of India.",
+    "url": "https://wii.gov.in/news",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Repeat standardised nest and hatchling surveys across range States to guide river-habitat protection.",
+    "url": "https://wii.gov.in/uploads/media/pdf/announcements/37ars_programme_abstract.pdf",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Elections — AI-generated content, IT Rules and ECI directions": {
+  "prelims": [
+   {
+    "text": "IT Rules were amended on 10 February 2026 to cover synthetically generated information, including deepfakes.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245053&reg=3&lang=1",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Takedown on a court or government order must now happen within 3 hours, earlier 36.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&lang=2&reg=48",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Complaints on intimate imagery and impersonation must be addressed within 2 hours.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&lang=2&reg=48",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "ECI requires unlawful AI-generated election content to be acted upon within 3 hours of notice.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2253528&reg=3&lang=2",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Intermediaries must label permissible AI-generated content and attach traceable metadata.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291671&reg=48&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Parties and candidates must clearly label synthetic or AI-altered campaign content.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2253528&reg=3&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Very short takedown windows can push platforms to remove lawful political speech.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&lang=2&reg=48",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Pair platform safeguards with voter awareness and quick public rebuttals of false content.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2253528&reg=3&lang=2",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Medical regulation — State power over practice qualifications": {
+  "prelims": [
+   {
+    "text": "Medical education is Entry 25 of the Concurrent List, subject to Entry 66 of the Union List.",
+    "url": "https://api.sci.gov.in/supremecourt/2018/8366/8366_2018_33_1501_23732_Judgement_31-Aug-2020.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Entry 66, List I covers coordination and determination of standards in higher education.",
+    "url": "https://api.sci.gov.in/supremecourt/2018/8366/8366_2018_33_1501_23732_Judgement_31-Aug-2020.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Pith and substance looks at a law’s true nature to decide which List it falls in.",
+    "url": "https://api.sci.gov.in/supremecourt/2015/881/881_2015_9_1507_58088_Judgement_19-Dec-2024.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Mukhtiar Chand (1998) examined whether integrated Ayurveda and Unani holders may prescribe allopathic medicines.",
+    "url": "https://api.sci.gov.in/jonew/judis/12966.pdf",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Judgment]",
+    "text": "The Supreme Court (2020) held States keep Entry 25 powers though these yield to Union standards.",
+    "url": "https://api.sci.gov.in/supremecourt/2018/8366/8366_2018_33_1501_23732_Judgement_31-Aug-2020.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "Pith and substance lets courts test whether a State health law really regulates a Union-controlled qualification.",
+    "url": "https://api.sci.gov.in/supremecourt/2015/881/881_2015_9_1507_58088_Judgement_19-Dec-2024.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Rural doctor shortages drive States to widen who may prescribe, but competency must be assessed.",
+    "url": "https://api.sci.gov.in/jonew/judis/12966.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Expand trained doctors: Cabinet approved over 10,000 new medical seats at ₹15,034 crore (September 2025).",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2172069&reg=48&lang=2",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Allied and healthcare professions — NCAHP Act 2021": {
+  "prelims": [
+   {
+    "text": "The NCAHP Act, 2021 regulates education and registration of allied and healthcare professionals.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346613&lang=1&reg=48",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "A healthcare professional’s degree must be at least 3,600 hours over three to six years.",
+    "url": "https://prsindia.org/files/policy/policy_annual_policy_review/Annual%20Policy%20Review/2021-05-19/APR%202020-21.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "An allied health professional’s diploma or degree needs at least 2,000 hours over two to four years.",
+    "url": "https://prsindia.org/files/policy/policy_annual_policy_review/Annual%20Policy%20Review/2021-05-19/APR%202020-21.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "29 States and UTs have constituted State Allied and Healthcare Councils.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292345&lang=2&reg=48",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Scheme]",
+    "text": "Swasthya Sangam is the digital system for registering allied and healthcare professionals.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346613&lang=1&reg=48",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Data]",
+    "text": "NCAHP has finalised 18 competency-based curricula; enrolment portals went live in October 2024.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292345&lang=2&reg=48",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Notified regulations create Autonomous Boards under State councils for education, assessment, ethics and registration.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320314&reg=48&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Build State council capacity and credit prior experience so existing practitioners are not excluded.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320314&reg=48&lang=2",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "FDI — land-border countries and beneficial ownership": {
+  "prelims": [
+   {
+    "text": "Press Note 3 (17 April 2020) puts investors from land-border countries on the government route.",
+    "url": "https://www.dpiit.gov.in/static/uploads/2025/07/c7586a2dee61bf88f73512a46d8a9ab1.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The rule also applies where the beneficial owner is in, or a citizen of, such a country.",
+    "url": "https://www.dpiit.gov.in/static/uploads/2025/07/c7586a2dee61bf88f73512a46d8a9ab1.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Pakistani investors cannot enter defence, space or atomic energy even with approval.",
+    "url": "https://www.dpiit.gov.in/static/uploads/2025/07/c7586a2dee61bf88f73512a46d8a9ab1.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The 2026 change defines Beneficial Owner using criteria under the PMLA Rules, 2005.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237806&reg=3&lang=2",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "The beneficial-ownership test is applied at the level of the investor entity.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237806&reg=3&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Data]",
+    "text": "The 2026 amendment also provides expedited clearance for investments in specific sectors.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352952&reg=48&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "PN3 was brought to curb opportunistic takeovers of Indian firms during COVID-19.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1808806",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Keep security screening for control and give passive minority capital time-bound clearance.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237806&reg=3&lang=2",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Anti-doping — National Anti-Doping (Amendment) Bill, 2026": {
+  "prelims": [
+   {
+    "text": "The National Anti-Doping Act, 2022 gives effect to the UNESCO Convention against doping in sport.",
+    "url": "https://prsindia.org/billtrack/the-national-anti-doping-amendment-bill-2026",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The 2026 Bill was introduced in the Rajya Sabha on 21 December 2026.",
+    "url": "https://prsindia.org/billtrack/the-national-anti-doping-amendment-bill-2026",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Proposed: up to 5 years and ₹2 lakh fine for trafficking or administering prohibited substances.",
+    "url": "https://prsindia.org/billtrack/the-national-anti-doping-amendment-bill-2026",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "If athletes are under 18, or crime is organised or commercial: up to 10 years and ₹5 lakh.",
+    "url": "https://prsindia.org/billtrack/the-national-anti-doping-amendment-bill-2026",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "The 2022 Act made NADA a statutory body headed by a centrally appointed Director General.",
+    "url": "https://prsindia.org/theprsblog/lok-sabha-passes-a-bill-to-regulate-doping-in-sports",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "The 2025 amendment moved the power to form the Appeal Panel to the Centre.",
+    "url": "https://prsindia.org/files/policy/policy_annual_policy_review/Monthly%20Policy%20Review/2025-07-01/MPR_July_2025.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "NADA’s independence from government is a long-standing concern under WADA standards.",
+    "url": "https://prsindia.org/theprsblog/lok-sabha-passes-a-bill-to-regulate-doping-in-sports",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Target suppliers and support staff, with safeguards so athletes and doctors are not wrongly prosecuted.",
+    "url": "https://prsindia.org/billtrack/the-national-anti-doping-amendment-bill-2026",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Children online — age limits and parental consent": {
+  "prelims": [
+   {
+    "text": "The Digital Personal Data Protection Rules were notified on 14 November 2025.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf"
+   },
+   {
+    "text": "Under the DPDP Act, a child is anyone who has not completed 18 years.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1"
+   },
+   {
+    "text": "India’s DPDP Act requires verifiable parental consent to process a child’s personal data.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "NCPCR’s draft guidelines allow under-13 accounts only with verifiable parental consent.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&reg=48&lang=2",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "DPDP bars tracking, behavioural monitoring and targeted advertising directed at children.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Scheme]",
+    "text": "NCPCR has put draft child-safety guidelines for social media and gaming platforms out for comment.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&reg=48&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Age checks need reliable verification, which can itself require users to share more personal data.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Put the duty on platforms through age assurance and safe default settings for minors.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&reg=48&lang=2",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Science academies — INSA, IASc and NASI": {
+  "prelims": [
+   {
+    "text": "Indian Academy of Sciences was founded in 1934 and is based in Bengaluru.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/STI_2026.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Indian National Science Academy was established in 1935 and is headquartered in New Delhi.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/STI_2026.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "INSA elects Fellows and advises the government on science policy.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2212315&reg=3&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "National Academy of Sciences, India, at Prayagraj, is among the oldest science academies.",
+    "url": "https://www.dst.gov.in/static/uploads/2025/10/8b68bc6d89daa6495079f70e835257ad.pdf",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "INSA, IASc, NASI and the Indian Science Congress Association belong to the DST family.",
+    "url": "https://dst.gov.in/node/3183/survey-of-india-zone",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The three academies jointly pooled experts during the COVID-19 response.",
+    "url": "https://www.psa.gov.in/innerPage/psa-initiatives-covid/list-experts-scientist-and-fellows-who-have-volunteered-participate-and-assist/212",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Each academy has its own history and focus, so merger could dilute regional and disciplinary reach.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/STI_2026.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Give scientific advice one common platform while keeping Bengaluru and Prayagraj as hubs.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/STI_2026.pdf",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Informal urban housing — unauthorised colonies and tenure": {
+  "prelims": [
+   {
+    "text": "PM-UDAY (2019) confers ownership or transfer rights in 1,731 unauthorised colonies of Delhi.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1742258&reg=3&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "1,511 colonies are to be regularised on an “as is, where is” basis.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2249686&reg=3&lang=1",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Census 2011 found about 1.1 crore urban houses lying vacant.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1579860&reg=48&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "PMAY-U 2.0 targets an additional 1 crore EWS/LIG/MIG urban families.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2296797",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Delhi’s as-is regularisation also covers small convenience shops meeting road-width norms.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2249686&reg=3&lang=1",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Scheme]",
+    "text": "PMAY-U 2.0 includes Affordable Rental Housing, relevant to migrant tenants.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2296797",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Title alone may not protect tenants or home-based workers from displacement.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2249686&reg=3&lang=1",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Plan livelihood continuity and rental supply alongside ownership rights in redevelopment.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2296797",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Rare diseases — National Policy for Rare Diseases 2021": {
+  "prelims": [
+   {
+    "text": "The National Policy for Rare Diseases was launched in March 2021.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352965&reg=48&lang=1",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "It now covers 68 rare diseases.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352965&reg=48&lang=1",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Assistance is up to ₹50 lakh per patient at notified Centres of Excellence.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352965&reg=48&lang=1",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Diseases are classed into Groups 1, 2 and 3.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1846230",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "There are 16 notified Centres of Excellence for treatment.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352965&reg=48&lang=1",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Assistance was raised from ₹20 lakh to ₹50 lakh in August 2022.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257977&reg=3&lang=1",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Very costly lifelong therapies can outrun a one-time ceiling.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1846230",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Prioritise prevention and screening alongside treatment funding, as the policy envisages.",
+    "url": "https://rarediseases.mohfw.gov.in/uploads/Content/1624967837_Final-NPRD-2021.pdf",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Human–wildlife conflict — State-specific disaster status": {
+  "prelims": [
+   {
+    "text": "Keralam became the first State to declare human-wildlife conflict a State-specific disaster (March 2024).",
+    "url": "https://moef.gov.in/uploads/pdf-uploads/pdf_6a9e9c18e9e392.52980925.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Central schemes pay ₹10 lakh ex gratia for death or permanent incapacitation by wild animals.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298058&reg=48&lang=1",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Grievous injury ex gratia under these schemes is ₹2 lakh.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298058&reg=48&lang=1",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The death ex gratia was raised from ₹5 lakh to ₹10 lakh in December 2023.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2035046&reg=3&lang=1",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Managing wildlife and conflict is primarily the responsibility of State governments.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2035046&reg=3&lang=1",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Scheme]",
+    "text": "The 2021 advisory seeks conflict hot-spot mapping, rapid response teams and district review committees.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2035046&reg=3&lang=1",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Karnataka reports 6,395 elephants, the most of any State.",
+    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/karnataka-declares-human-wildlife-conflict-state-natural-calamity",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Secure the 150 identified elephant corridors along with early warning and quick compensation.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354870&reg=48&lang=2",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "State flags — Flag Code and constitutional position": {
+  "prelims": [
+   {
+    "text": "The Flag Code of India took effect on 26 January 2002.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1847514&reg=48&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "No other flag may be placed higher than, above or beside the National Flag.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1832937",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "National Flag use is governed by the Flag Code and the Prevention of Insults to National Honour Act, 1971.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1832937",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Article 51A(a) makes respecting the Constitution, National Flag and National Anthem a Fundamental Duty.",
+    "url": "https://legislative.gov.in/constitution-of-india/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "The Constitution neither expressly bars nor provides for a separate State flag.",
+    "url": "https://www.nextias.com/ca/current-affairs/24-12-2026/concept-of-state-flags",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The 1952 Delhi Agreement recognised a Jammu and Kashmir State flag beside the National Flag.",
+    "url": "https://www.nextias.com/ca/current-affairs/24-12-2026/concept-of-state-flags",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Official regional symbols can express identity without diluting national unity if precedence rules hold.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1832937",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Any State flag law should write in the National Flag’s precedence under the Flag Code.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1832937",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Barabar and Nagarjuni caves — Mauryan rock-cut architecture": {
+  "prelims": [
+   {
+    "text": "Barabar and Nagarjuni rock-cut caves joined India’s UNESCO Tentative List in December 2026.",
+    "url": "https://whc.unesco.org/en/tentativelists/7065/",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "An Ashokan inscription records dedication of a cave to the Ājīvikas.",
+    "url": "https://whc.unesco.org/en/tentativelists/7065/",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The group includes Lomas Rishi, Sudama and Gopi caves.",
+    "url": "https://asi.nic.in/pdf/CPM_List.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The caves are in Bihar’s Jehanabad district.",
+    "url": "https://asi.nic.in/pdf/CPM_List.pdf",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Example]",
+    "text": "Ashoka’s grant to the Ājīvikas shows royal patronage beyond Buddhism.",
+    "url": "https://whc.unesco.org/en/tentativelists/7065/",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Data]",
+    "text": "The caves are Centrally Protected Monuments under ASI.",
+    "url": "https://asi.nic.in/pdf/CPM_List.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "A Tentative List is an inventory of sites a State intends to nominate.",
+    "url": "https://whc.unesco.org/en/statesparties/in/",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Prepare a site management plan and dossier before seeking inscription.",
+    "url": "https://whc.unesco.org/en/tentativelists/7065/",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Research translation — NITI Aayog IRTS": {
+  "prelims": [
+   {
+    "text": "NITI Aayog released the Institutional Research Translation Score with FAST India.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354050&reg=48&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Round one covers 31 institutions: 14 higher education institutes and 17 R&D labs.",
+    "url": "https://www.niti.gov.in/sites/default/files/2026-12/Institutional-Research-Translation-Score-IRTS.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Translation Outputs carry the highest weight, 40%, among four pillars.",
+    "url": "https://www.niti.gov.in/sites/default/files/2026-12/Institutional-Research-Translation-Score-IRTS.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "IRTS is a diagnostic and benchmarking tool, not a ranking.",
+    "url": "https://www.niti.gov.in/sites/default/files/2026-12/Institutional-Research-Translation-Score-IRTS.pdf",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Data]",
+    "text": "Scores use institution-submitted data for FY 2024-25 and 2025-26.",
+    "url": "https://www.niti.gov.in/sites/default/files/2026-12/Institutional-Research-Translation-Score-IRTS.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "CSIR-NIIST placed second among participating R&D laboratories.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354476&reg=48&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Self-submitted data and a small sample limit comparisons across unlike institutions.",
+    "url": "https://www.niti.gov.in/sites/default/files/2026-12/Institutional-Research-Translation-Score-IRTS.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Strengthen technology transfer offices, spin-off policies and incubators, then track outcomes.",
+    "url": "https://www.niti.gov.in/sites/default/files/2026-12/Institutional-Research-Translation-Score-IRTS.pdf",
+    "checked": "2026-12-30"
+   }
+  ]
  }
 }
