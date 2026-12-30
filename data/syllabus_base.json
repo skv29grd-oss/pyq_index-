@@ -9467,5 +9467,1038 @@
   },
   "trap": "Green credits work independently of the carbon credit scheme, and ICFRE, not the CPCB or BEE, is the administrator.",
   "checked": "2026-12-22"
+ },
+ "Deepfakes and misinformation — IT Rules 2021 and takedown": {
+  "static": [
+   {
+    "text": "Section 69A, IT Act 2000 lets the Centre direct blocking of information in the interest of sovereignty, defence, State security, foreign relations or public order.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2083249&reg=48&lang=2"
+   },
+   {
+    "text": "Blocking Rules 2009 (27 October 2009): a Designated Officer not below Joint Secretary issues directions after a committee examines the request.",
+    "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_45_76_00001_200021_1517807324077&filename=blocking_for_access_of_information_rule_2009.pdf&type=rule"
+   },
+   {
+    "text": "Shreya Singhal (24 March 2015) held Section 69A and the 2009 Blocking Rules constitutionally valid, calling it narrowly drawn with safeguards.",
+    "url": "https://digiscr.sci.gov.in/view_judgment?id=OTMwMQ%3D%3D"
+   },
+   {
+    "text": "Sahyog portal, run by the Indian Cyber Crime Coordination Centre (I4C), sends takedown notices to intermediaries under Section 79(3)(b).",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298330&reg=1&lang=1"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Blocking order: a direction under Section 69A to block public access to information on listed grounds such as sovereignty, security or public order.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2083249&reg=48&lang=2"
+   },
+   {
+    "text": "Safe harbour and takedown: under Shreya Singhal, intermediaries disable content only on a court or government order.",
+    "url": "https://prsindia.org/billtrack/amendments-to-it-rules-2021"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Judgment]",
+    "text": "Shreya Singhal (24 March 2015) held Section 69A and the 2009 Blocking Rules constitutionally valid, calling it narrowly drawn with safeguards.",
+    "url": "https://digiscr.sci.gov.in/view_judgment?id=OTMwMQ%3D%3D"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Sahyog portal, run by the Indian Cyber Crime Coordination Centre (I4C), sends takedown notices to intermediaries under Section 79(3)(b).",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298330&reg=1&lang=1"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: request → Designated Officer → committee examination → IT Secretary direction → intermediary blocks."
+   }
+  ],
+  "links": {
+   "register": [
+    "Financial sector cyber security — RBI data centre and CSIRT-Fin",
+    "Film certification — CBFC and the Cinematograph Act 1952"
+   ],
+   "papers": [
+    "GS4: media ethics and misinformation",
+    "Essay: free speech in the digital age"
+   ]
+  },
+  "trap": "Section 69A is blocking with committee review; Sahyog notices rest on Section 79(3)(b), a different route.",
+  "checked": "2026-12-30"
+ },
+ "Fertiliser subsidy — NBS Rabi 2026-27": {
+  "static": [
+   {
+    "text": "Nutrient Based Subsidy scheme has operated since 1 April 2010 for phosphatic and potassic fertilisers.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2211384&reg=3&lang=1"
+   },
+   {
+    "text": "NBS gives a fixed per-kg subsidy on nutrients N, P, K and S; rates are revised annually or biannually.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2211384&reg=3&lang=1"
+   },
+   {
+    "text": "Under NBS the P&K sector is decontrolled: companies set MRP at reasonable levels, subject to government oversight.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2211384&reg=3&lang=1"
+   },
+   {
+    "text": "Government makes 28 grades of P&K fertilisers available through NBS; ammonium sulphate was added from Rabi 2025-26.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2211384&reg=3&lang=1"
+   },
+   {
+    "text": "Boron and zinc fortified or coated P&K fertilisers receive extra subsidy of ₹300 and ₹500 per tonne respectively.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2211384&reg=3&lang=1"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Nutrient Based Subsidy: a fixed per-kg subsidy on N, P, K and S in phosphatic and potassic fertilisers.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2211384&reg=3&lang=1"
+   },
+   {
+    "text": "Decontrolled MRP: companies fix P&K retail prices at reasonable levels under government oversight.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2211384&reg=3&lang=1"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "India allocated over ₹2.04 lakh crore in NBS subsidies across 2022-23 to 2024-25 for indigenous and imported P&K fertilisers.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2211384&reg=3&lang=1"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Tentative requirement for Rabi 2025-26 was about ₹37,952 crore, about ₹736 crore above Kharif 2025.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2211384&reg=3&lang=1"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Rabi 2025-26 NBS per kg of nutrient: N ₹43.02, P ₹47.96, K ₹2.38 and S ₹2.87; DAP ₹29,805 per tonne.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2211384&reg=3&lang=1"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: Cabinet-approved per-kg rate → grade-wise subsidy → company sets MRP → farmer."
+   }
+  ],
+  "links": {
+   "register": [
+    "PMFBY — new add-on covers for wild animals and paddy inundation",
+    "Mine safety — Mines Act 1952 and DGMS"
+   ],
+   "papers": [
+    "GS3: food security",
+    "Essay: soil health and farm sustainability"
+   ]
+  },
+  "trap": "NBS covers P&K fertilisers, not urea; it subsidises nutrients, not a fixed retail price.",
+  "checked": "2026-12-30"
+ },
+ "Film certification — CBFC and the Cinematograph Act 1952": {
+  "static": [
+   {
+    "text": "The CBFC is a statutory body under the Ministry of Information and Broadcasting, regulating public exhibition of films under the Cinematograph Act, 1952.",
+    "url": "https://cbfcindia.gov.in/cbfcAdmin/act-and-rules.php"
+   },
+   {
+    "text": "Section 5B of the Cinematograph Act, 1952 sets the principles for guidance in certifying films.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/2170/5/a1952-37.pdf"
+   },
+   {
+    "text": "Guidelines under Section 5B were issued in 1991; certification now follows the Cinematograph (Certification) Rules, 2024.",
+    "url": "https://cbfcindia.gov.in/cbfcAdmin/act-and-rules.php"
+   },
+   {
+    "text": "The Board was called the Central Board of Film Censors before 1983.",
+    "url": "https://www.cbfcindia.gov.in/cbfcAdmin/certification.php"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Certification: statutory clearance of a film for public exhibition by the CBFC under the Cinematograph Act, 1952.",
+    "url": "https://cbfcindia.gov.in/cbfcAdmin/act-and-rules.php"
+   },
+   {
+    "text": "Section 5B(1): bars films against sovereignty, security, friendly relations, public order, decency or morality, or involving defamation.",
+    "url": "https://www.cbfcindia.gov.in/cbfcAdmin/certification.php"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Judgment]",
+    "text": "K.M. Shankarappa: the Centre cannot exercise revisional powers over films the Board has already certified.",
+    "url": "https://cbfcindia.gov.in/cbfcAdmin/assets/pdf/bill_2021.pdf"
+   },
+   {
+    "tag": "[Committee]",
+    "text": "Expert committees under Justice Mukul Mudgal (2013) and Shyam Benegal (2016) examined certification reform.",
+    "url": "https://cbfcindia.gov.in/cbfcAdmin/assets/pdf/bill_2021.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: application → examining committee → revising committee → appeal to High Court."
+   }
+  ],
+  "links": {
+   "register": [
+    "Deepfakes and misinformation — IT Rules 2021 and takedown",
+    "NHRC — composition and GANHRI accreditation"
+   ],
+   "papers": [
+    "GS4: artistic freedom versus social sensitivity",
+    "Essay: art as a mirror of society"
+   ]
+  },
+  "trap": "CBFC certifies; the Centre cannot revise a certified film (K.M. Shankarappa).",
+  "checked": "2026-12-30"
+ },
+ "Financial sector cyber security — RBI data centre and CSIRT-Fin": {
+  "static": [
+   {
+    "text": "CERT-In is the national agency for responding to cyber security incidents under section 70B of the IT Act 2000.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2115416&reg=48&lang=2"
+   },
+   {
+    "text": "CERT-In issued Cyber Security Directions on 28 April 2022 under section 70B(6); they became effective after 60 days.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1820904&reg=48&lang=2"
+   },
+   {
+    "text": "National Cyber Coordination Centre, implemented by CERT-In, scans cyberspace for threats and shares metadata with agencies.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2115416&reg=48&lang=2"
+   },
+   {
+    "text": "CERT-In leads CSIRT-Fin, the Computer Security Incident Response Team for the finance sector.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2116341&reg=3&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "CSIRT-Fin: Computer Security Incident Response Team for the finance sector, led by CERT-In.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2116341&reg=3&lang=2"
+   },
+   {
+    "text": "National Cyber Coordination Centre: scans cyberspace for threats and shares metadata with agencies.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2115416&reg=48&lang=2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "CERT-In conducted 109 cyber security mock drills with 1,438 participating organisations and empanelled 200 security auditing organisations.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2116341&reg=3&lang=2"
+   },
+   {
+    "tag": "[Example]",
+    "text": "CERT-In runs an automated threat intelligence exchange platform sharing tailored alerts, and has a Cyber Crisis Management Plan for ministries, States and critical sectors.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2115416&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: bank detects incident → CERT-In/CSIRT-Fin → containment → advisory to sector."
+   }
+  ],
+  "links": {
+   "register": [
+    "Frontier AI and cyber defence — CERT-In",
+    "Cyber incidents — CERT-In reporting duties",
+    "Open-source software in DPI — SBOM and CERT-In guidelines"
+   ],
+   "papers": [
+    "GS4: corporate accountability for customer data",
+    "Essay: trust in the digital economy"
+   ]
+  },
+  "trap": "CERT-In is under MeitY's IT Act Section 70B; it is not the RBI's arm.",
+  "checked": "2026-12-30"
+ },
+ "Frontier AI and cyber defence — CERT-In": {
+  "static": [
+   {
+    "text": "CERT-In is the national agency for cyber security functions under Section 70B of the IT Act, 2000.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1820904&reg=48&lang=2"
+   },
+   {
+    "text": "CERT-In continuously analyses cyber threats and handles incidents tracked and reported to it.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1820904&reg=48&lang=2"
+   },
+   {
+    "text": "CERT-In's 28 April 2022 directions were issued under Section 70B(6).",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1837487&reg=48&lang=2"
+   },
+   {
+    "text": "The 2022 directions require cyber incidents to be reported to CERT-In within 6 hours of noticing them.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1820904&reg=48&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "CERT-In: national agency for cyber security functions under Section 70B of the IT Act, 2000.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1820904&reg=48&lang=2"
+   },
+   {
+    "text": "Cyber incident reporting: notify CERT-In within 6 hours of noticing the incident.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1820904&reg=48&lang=2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Example]",
+    "text": "CERT-In issued the directions after finding gaps that hindered incident analysis.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1820904&reg=48&lang=2"
+   },
+   {
+    "tag": "[Data]",
+    "text": "The 2022 directions require cyber incidents to be reported to CERT-In within 6 hours of noticing them.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1820904&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: AI agent finds exposed credential → system access → detection → 6-hour report to CERT-In."
+   }
+  ],
+  "links": {
+   "register": [
+    "Financial sector cyber security — RBI data centre and CSIRT-Fin",
+    "Cyber incidents — CERT-In reporting duties",
+    "Open-source software in DPI — SBOM and CERT-In guidelines"
+   ],
+   "papers": [
+    "GS4: responsibility for autonomous systems",
+    "Essay: technology outpacing regulation"
+   ]
+  },
+  "trap": "Reporting limit is 6 hours under the 2022 directions, issued under Section 70B(6).",
+  "checked": "2026-12-30"
+ },
+ "India–Egypt defence cooperation — Strategic Partnership": {
+  "static": [
+   {
+    "text": "India and Egypt elevated relations to a Strategic Partnership in 2023.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352018&reg=48&lang=2"
+   },
+   {
+    "text": "An MoU on defence cooperation was signed during the Raksha Mantri’s visit to Egypt in September 2022.",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/India-Egypt26.pdf"
+   },
+   {
+    "text": "The 11th India-Egypt Joint Defence Committee met in Cairo from 20 to 22 April 2026.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254773&amp=&reg=3&amp=&lang=1"
+   },
+   {
+    "text": "The first India-Egypt Strategic Dialogue of Foreign Ministers was held in Delhi in October 2025.",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/India-Egypt26.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Strategic Partnership: the 2023 framework covering political, security, defence, energy and economic areas.",
+    "url": "https://www.mea.gov.in/bilateral-documents.htm?dtl/36148/IndiaEgypt+Joint+Statement+during+the+State+Visit+of+the+President+of+Egypt+to+India+January+2427+2023"
+   },
+   {
+    "text": "Joint Defence Committee: the bilateral body that agrees defence cooperation plans.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254773&amp=&reg=3&amp=&lang=1"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "The 11th Joint Defence Committee agreed a bilateral defence cooperation plan for 2026-27.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254773&amp=&reg=3&amp=&lang=1"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Both sides resolved to deepen defence-industry cooperation and military-to-military engagement.",
+    "url": "https://www.mea.gov.in/bilateral-documents.htm?dtl/36148/IndiaEgypt+Joint+Statement+during+the+State+Visit+of+the+President+of+Egypt+to+India+January+2427+2023"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: 2022 MoU → 2023 Strategic Partnership → 2025 Strategic Dialogue → 2026 defence plan."
+   }
+  ],
+  "links": {
+   "register": [
+    "Strait of Hormuz — attacks on ships with Indian crew",
+    "Strait of Hormuz — transit passage and straits governance"
+   ],
+   "papers": [
+    "GS2: India and West Asia-North Africa",
+    "Essay: strategic autonomy"
+   ]
+  },
+  "trap": "Strategic Partnership dates to 2023; the defence MoU is from September 2022.",
+  "checked": "2026-12-30"
+ },
+ "Mine safety — Mines Act 1952 and DGMS": {
+  "static": [
+   {
+    "text": "Safety, welfare and health of mine workers are a Central concern under Entry 55 of the Union List (Article 246).",
+    "url": "https://www.dgms.gov.in/UserView/index?mid=1261"
+   },
+   {
+    "text": "DGMS, headquartered at Dhanbad, regulates mine safety under the Mines Act, 1952 and the Ministry of Labour and Employment.",
+    "url": "https://www.dgms.gov.in/UserView/index?mid=1261"
+   },
+   {
+    "text": "The Mines Act, 1952 came into force on 1 July 1952 and covers all minerals, including offshore mines in territorial waters.",
+    "url": "https://www.dgms.gov.in/writereaddata/UploadFile/DGMSATAGLANCE2025_17042025.pdf"
+   },
+   {
+    "text": "The Coal Mines Regulations, 1957 require observations for inflammable gas and checks on methane emission in underground workings.",
+    "url": "https://www.dgms.gov.in/writereaddata/UploadFile/Coal_Mines_Regulation_1957.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Improvement notice and prohibitory order: DGMS powers against dangerous conditions under Sections 22 and 22A.",
+    "url": "https://dgms.gov.in/writereaddata/UploadFile/DGMS_AR_2010636047835581315746-10.pdf"
+   },
+   {
+    "text": "Mine safety is a Union subject under Entry 55 of the Union List.",
+    "url": "https://www.dgms.gov.in/UserView/index?mid=1261"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "India reported an average of 39 fatal coal mining accidents annually between 2020 and 2024.",
+    "url": "https://www.nextias.com/ca/current-affairs/16-12-2026/mining-safety-in-india"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The Coal Mines Regulations, 1957 require observations for inflammable gas and checks on methane emission in underground workings.",
+    "url": "https://www.dgms.gov.in/writereaddata/UploadFile/Coal_Mines_Regulation_1957.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: methane build-up → monitoring → ventilation → evacuation → DGMS inquiry."
+   }
+  ],
+  "links": {
+   "register": [
+    "Illegal mining — rat-hole coal mining ban in Meghalaya",
+    "Mining welfare — PMKKKY and District Mineral Foundations"
+   ],
+   "papers": [
+    "GS3: industrial disaster management",
+    "GS4: duty of care towards workers"
+   ]
+  },
+  "trap": "Regulation of mine labour and safety is Union List Entry 55, not State List.",
+  "checked": "2026-12-30"
+ },
+ "NHRC — composition and GANHRI accreditation": {
+  "static": [
+   {
+    "text": "The NHRC is a statutory body under the Protection of Human Rights Act, 1993.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15709/1/a199410.pdf"
+   },
+   {
+    "text": "Section 3 provides for a Chairperson, members and ex officio members of the Commission.",
+    "url": "https://nhrc.nic.in/about-us/composition_of_commission"
+   },
+   {
+    "text": "The Chairperson is a former Chief Justice of India or a former Supreme Court judge.",
+    "url": "https://nhrc.nic.in/about-us/composition_of_commission"
+   },
+   {
+    "text": "The NHRC was established on 12 October 1993.",
+    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-human-rights-commission-5"
+   }
+  ],
+  "terms": [
+   {
+    "text": "NHRC: statutory body under the Protection of Human Rights Act, 1993.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15709/1/a199410.pdf"
+   },
+   {
+    "text": "Suo motu inquiry: the Commission takes up a violation without a petition.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15709/1/a199410.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "GANHRI recommended downgrading NHRC accreditation from A to B in March 2025.",
+    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-human-rights-commission-5"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The Commission inquires into violations of human rights by public servants, suo motu or on petition.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15709/1/a199410.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: complaint or suo motu → inquiry → recommendation → government response."
+   }
+  ],
+  "links": {
+   "register": [
+    "Police reforms — DGP appointment and Prakash Singh directions",
+    "Film certification — CBFC and the Cinematograph Act 1952"
+   ],
+   "papers": [
+    "GS4: constitutional morality",
+    "Essay: rights need institutions"
+   ]
+  },
+  "trap": "NHRC is statutory, not constitutional, and its findings are recommendatory.",
+  "checked": "2026-12-30"
+ },
+ "Narco-terror finance — Operation Trident in the Northeast": {
+  "static": [
+   {
+    "text": "NCB-led joint teams raided 38 pre-identified locations in Assam, Mizoram and Manipur on 23 October 2026.",
+    "url": "https://ddnews.gov.in/under-operation-trident-38-ncb-teams-conducted-simultaneous-raids-at-38-locations-across-assam-mizoram-and-manipur/"
+   },
+   {
+    "text": "The raids detected ₹100 crore of hawala transactions and froze 1,424 bank accounts.",
+    "url": "https://ddnews.gov.in/under-operation-trident-38-ncb-teams-conducted-simultaneous-raids-at-38-locations-across-assam-mizoram-and-manipur/"
+   },
+   {
+    "text": "A key associate was taken into custody under the PIT-NDPS Act.",
+    "url": "https://ddnews.gov.in/under-operation-trident-38-ncb-teams-conducted-simultaneous-raids-at-38-locations-across-assam-mizoram-and-manipur/"
+   },
+   {
+    "text": "NCB's MANAS (1933) is a 24x7 toll-free National Narcotics Call Centre.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2101651&reg=3&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Narco-terror finance: drug proceeds moved through hawala and accounts to sustain armed networks.",
+    "url": "https://ddnews.gov.in/under-operation-trident-38-ncb-teams-conducted-simultaneous-raids-at-38-locations-across-assam-mizoram-and-manipur/"
+   },
+   {
+    "text": "PIT-NDPS: law for preventive detention in illicit drug trafficking cases.",
+    "url": "https://ddnews.gov.in/under-operation-trident-38-ncb-teams-conducted-simultaneous-raids-at-38-locations-across-assam-mizoram-and-manipur/"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "The route runs Myanmar-Mizoram-Manipur-Assam-Tripura for methamphetamine and heroin.",
+    "url": "https://ddnews.gov.in/under-operation-trident-38-ncb-teams-conducted-simultaneous-raids-at-38-locations-across-assam-mizoram-and-manipur/"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The Narcotics Control Vision Document 2026-2029 aims to eliminate drug networks by 31 December 2029.",
+    "url": "https://ddnews.gov.in/under-operation-trident-38-ncb-teams-conducted-simultaneous-raids-at-38-locations-across-assam-mizoram-and-manipur/"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: Myanmar → Mizoram → Manipur → Assam → Tripura route with hawala flows."
+   }
+  ],
+  "links": {
+   "register": [
+    "Police reforms — DGP appointment and Prakash Singh directions",
+    "Financial sector cyber security — RBI data centre and CSIRT-Fin"
+   ],
+   "papers": [
+    "GS3: security challenges in border areas",
+    "GS4: societal cost of drug abuse"
+   ]
+  },
+  "trap": "MANAS is the NCB's 1933 helpline; PIT-NDPS is preventive detention, not the NDPS trial law.",
+  "checked": "2026-12-30"
+ },
+ "Open-source software in DPI — SBOM and CERT-In guidelines": {
+  "static": [
+   {
+    "text": "India issued a Policy on Adoption of Open Source Software for Government of India in 2015.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1713452"
+   },
+   {
+    "text": "A Software Bill of Materials (SBOM) lists software components but is not a security certification.",
+    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/securing-open-source-code-in-indias-dpi"
+   },
+   {
+    "text": "CERT-In Technical Guidelines Version 2.0 cover SBOM, QBOM, CBOM, AIBOM and HBOM.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217537&lang=1&reg=3"
+   },
+   {
+    "text": "Aadhaar is among large government projects built using free and open-source software.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1713452"
+   }
+  ],
+  "terms": [
+   {
+    "text": "SBOM: a list of software components; it is not a security certification.",
+    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/securing-open-source-code-in-indias-dpi"
+   },
+   {
+    "text": "Open-source adoption policy: the 2015 policy asking government systems to prefer open-source software, with exceptions.",
+    "url": "https://www.meity.gov.in/static/uploads/2024/03/Policy-Document.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Example]",
+    "text": "Aadhaar is among large government projects built using free and open-source software.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1713452"
+   },
+   {
+    "tag": "[Example]",
+    "text": "MeitY announced the #FOSS4GOV Innovation Challenge to speed adoption of free and open-source software in government.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1713452"
+   },
+   {
+    "tag": "[Data]",
+    "text": "CERT-In Technical Guidelines Version 2.0 cover SBOM, QBOM, CBOM, AIBOM and HBOM.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217537&lang=1&reg=3"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: component inventory (SBOM) → vulnerability match → patch → continuous testing."
+   }
+  ],
+  "links": {
+   "register": [
+    "Frontier AI and cyber defence — CERT-In",
+    "Financial sector cyber security — RBI data centre and CSIRT-Fin"
+   ],
+   "papers": [
+    "GS2: digital public infrastructure",
+    "Essay: public goods in the digital age"
+   ]
+  },
+  "trap": "SBOM lists components; QBOM, CBOM, AIBOM and HBOM are different inventories.",
+  "checked": "2026-12-30"
+ },
+ "PESA Act — Gram Sabha powers in Fifth Schedule areas": {
+  "static": [
+   {
+    "text": "PESA came into force on 24 December 1996 and covers Fifth Schedule areas in 10 States.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/nov/doc2021111811.pdf"
+   },
+   {
+    "text": "PESA: the Gram Sabha or Panchayat must be consulted before land acquisition for development projects and resettlement in Scheduled Areas.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1973/1/A1996-40.pdf"
+   },
+   {
+    "text": "PESA entrusts planning and management of minor water bodies in Scheduled Areas to Panchayats at the appropriate level.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1973/1/A1996-40.pdf"
+   },
+   {
+    "text": "The 73rd Amendment did not apply automatically to Scheduled Areas; PESA extended it with modifications.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251222742301.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Gram Sabha approval: plans and projects need its approval before the Panchayat implements them.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1973/1/A1996-40.pdf"
+   },
+   {
+    "text": "Consultation, not consent: PESA's standard for land acquisition in Scheduled Areas.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1973/1/A1996-40.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Committee]",
+    "text": "The parliamentary review of PESA found several Gram Sabha powers under-used owing to low awareness and weak institutional support.",
+    "url": "https://prsindia.org/policy/report-summaries/review-of-panchayats-extension-to-the-scheduled-areas-act-1996"
+   },
+   {
+    "tag": "[Data]",
+    "text": "By December 2025, eight States had framed PESA Rules; Odisha and Jharkhand had only drafts.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=156625&ModuleId=3&reg=3&lang=2"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Chhattisgarh notified its PESA Rules on 8 August 2022.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1876869"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: Fifth Schedule → PESA → Gram Sabha powers (land, water, plans)."
+   }
+  ],
+  "links": {
+   "register": [
+    "Narco-terror finance — Operation Trident in the Northeast",
+    "Parliamentary questions — admissibility and Question Hour"
+   ],
+   "papers": [
+    "GS1: tribal society",
+    "GS4: participation and consent"
+   ]
+  },
+  "trap": "PESA covers Fifth Schedule areas, not Sixth Schedule areas.",
+  "checked": "2026-12-30"
+ },
+ "PMFBY — new add-on covers for wild animals and paddy inundation": {
+  "static": [
+   {
+    "text": "PMFBY is voluntary for States and farmers and covers non-preventable natural risks from pre-sowing to post-harvest.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2203207&reg=3&lang=2"
+   },
+   {
+    "text": "Farmer premium is capped at 2% for Kharif, 1.5% for Rabi foodgrain and oilseeds, and 5% for commercial and horticultural crops.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304549&reg=48&lang=2"
+   },
+   {
+    "text": "Centre and States share the premium subsidy 50:50 under PMFBY.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304549&reg=48&lang=2"
+   },
+   {
+    "text": "Wild animal attack is the fifth add-on cover under the Localised Risk category, rolled out from Kharif 2026.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2191224&reg=48&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Localised Risk add-on: cover for losses at individual farm level, including wild animal attack.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2191224&reg=48&lang=2"
+   },
+   {
+    "text": "Premium cap: farmer share limited to 2% Kharif, 1.5% Rabi food and oilseeds, 5% commercial crops.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304549&reg=48&lang=2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "The Union Budget 2026-27 allocated ₹12,200 crore for PMFBY.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304549&reg=48&lang=2"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Paddy inundation has been reintroduced as a localised calamity, helping coastal, Himalayan and north-eastern farmers.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2191224&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: farmer premium + Centre-State subsidy → insurer → loss assessment → claim."
+   }
+  ],
+  "links": {
+   "register": [
+    "Fertiliser subsidy — NBS Rabi 2026-27",
+    "PESA Act — Gram Sabha powers in Fifth Schedule areas"
+   ],
+   "papers": [
+    "GS3: agriculture and risk",
+    "Essay: farmer security"
+   ]
+  },
+  "trap": "PMFBY is voluntary for States and farmers.",
+  "checked": "2026-12-30"
+ },
+ "Parliamentary questions — admissibility and Question Hour": {
+  "static": [
+   {
+    "text": "A starred question seeks an oral answer and permits supplementary questions.",
+    "url": "https://sansad.in/ls/faq"
+   },
+   {
+    "text": "Unstarred questions get written answers, and no supplementaries can be asked on them.",
+    "url": "https://sansad.in/ls/faq"
+   },
+   {
+    "text": "Notice of at least 15 clear days is required for starred and unstarred questions in Lok Sabha.",
+    "url": "https://sansad.in/ls/faq"
+   },
+   {
+    "text": "A day's Lok Sabha lists carry at most 20 starred and 230 unstarred questions.",
+    "url": "https://sansad.in/ls/faq"
+   },
+   {
+    "text": "Rules 41 to 44 of Lok Sabha's Rules of Procedure govern the admissibility of questions.",
+    "url": "https://sansad.in/ls/questions/questions"
+   },
+   {
+    "text": "Under Rule 43 the Speaker decides whether a question is admissible.",
+    "url": "https://sansad.in/uploads/LSPP_Questions_Procedure_rules_2c7312313c.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Starred question: one seeking an oral answer, open to supplementaries.",
+    "url": "https://sansad.in/ls/faq"
+   },
+   {
+    "text": "Unstarred question: one answered in writing with no supplementaries.",
+    "url": "https://sansad.in/ls/faq"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "A day's Lok Sabha lists carry at most 20 starred and 230 unstarred questions.",
+    "url": "https://sansad.in/ls/faq"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Members can use starred questions to probe policy and unstarred ones to extract data from Ministries.",
+    "url": "https://prsindia.org/files/parliament/primers/A_Guide_to_Parliamentary_Interventions-Lok_Sabha.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: notice (15 days) → admissibility (Rules 41-44) → ballot → starred or unstarred list."
+   }
+  ],
+  "links": {
+   "register": [
+    "NHRC — composition and GANHRI accreditation",
+    "Police reforms — DGP appointment and Prakash Singh directions"
+   ],
+   "papers": [
+    "GS4: accountability",
+    "Essay: the legislature as a watchdog"
+   ]
+  },
+  "trap": "Supplementaries follow starred questions only; the Speaker decides admissibility.",
+  "checked": "2026-12-30"
+ },
+ "Police reforms — DGP appointment and Prakash Singh directions": {
+  "static": [
+   {
+    "text": "Prakash Singh v Union of India (WP(C) 310 of 1996) was decided on 22 September 2006.",
+    "url": "https://api.sci.gov.in/jonew/judis/28072.pdf"
+   },
+   {
+    "text": "States must pick the DGP from three senior-most officers empanelled by UPSC and give a minimum two-year tenure.",
+    "url": "https://www.mha.gov.in/sites/default/files/PoliceReforms(E)070410_0.pdf"
+   },
+   {
+    "text": "Prakash Singh directed every State to set up a State Security Commission.",
+    "url": "https://www.mha.gov.in/sites/default/files/PoliceReforms(E)070410_0.pdf"
+   },
+   {
+    "text": "A Police Establishment Board decides postings and transfers of officers below Deputy Superintendent rank.",
+    "url": "https://prsindia.org/policy/discussion-papers/police-reforms-india"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Police Establishment Board: decides postings and transfers of officers below Deputy Superintendent rank.",
+    "url": "https://prsindia.org/policy/discussion-papers/police-reforms-india"
+   },
+   {
+    "text": "State Security Commission: body directed in Prakash Singh for every State.",
+    "url": "https://www.mha.gov.in/sites/default/files/PoliceReforms(E)070410_0.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Judgment]",
+    "text": "Prakash Singh directions were issued under Article 32 read with Article 142, to apply until legislatures enact laws.",
+    "url": "https://api.sci.gov.in/supremecourt/2020/25615/25615_2020_5_1501_31327_Judgement_16-Nov-2021.pdf"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "The Supreme Court held the concept of an acting DGP should not exist under Prakash Singh.",
+    "url": "https://www.drishtiias.com/pdf/1790401100.pdf"
+   },
+   {
+    "tag": "[Committee]",
+    "text": "A Committee on National Security and Central Police Personnel Welfare was set up on 2 January 2017 for DG-level central appointments.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=175277"
+   },
+   {
+    "tag": "[Data]",
+    "text": "States must pick the DGP from three senior-most officers empanelled by UPSC and give a minimum two-year tenure.",
+    "url": "https://www.mha.gov.in/sites/default/files/PoliceReforms(E)070410_0.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: UPSC panel of three → State picks DGP → minimum two-year tenure."
+   }
+  ],
+  "links": {
+   "register": [
+    "NHRC — composition and GANHRI accreditation",
+    "Narco-terror finance — Operation Trident in the Northeast"
+   ],
+   "papers": [
+    "GS4: integrity and political neutrality",
+    "Essay: reform of colonial institutions"
+   ]
+  },
+  "trap": "Police is a State subject; the DGP panel of three is by UPSC.",
+  "checked": "2026-12-30"
+ },
+ "Pumped storage hydropower — CEA potential and PSP guidelines": {
+  "static": [
+   {
+    "text": "CEA has identified 320 pumped storage projects with 345.38 GW potential: 56.67 GW on-stream and 288.71 GW off-stream.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=160498&NoteId=160498&ModuleId=3&reg=3&lang=1"
+   },
+   {
+    "text": "The Western Region has the highest potential, 129.72 GW, led by Maharashtra at 67.36 GW.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=160498&NoteId=160498&ModuleId=3&reg=3&lang=1"
+   },
+   {
+    "text": "As of August 2026, 7.43 GW of pumped storage is operational across 10 projects.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=160498&NoteId=160498&ModuleId=3&reg=3&lang=1"
+   },
+   {
+    "text": "The Ministry of Power issued guidelines in April 2023 to speed up pumped storage development.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=160498&NoteId=160498&ModuleId=3&reg=3&lang=1"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Off-stream pumped storage: closed-loop project not built on a river stream.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=160498&NoteId=160498&ModuleId=3&reg=3&lang=1"
+   },
+   {
+    "text": "ISTS waiver: relief from inter-State transmission charges for eligible storage projects.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=160498&NoteId=160498&ModuleId=3&reg=3&lang=1"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "CEA projects 73.93 GW of storage need by 2031-32: 26.69 GW pumped storage and 47.24 GW batteries.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=160498&NoteId=160498&ModuleId=3&reg=3&lang=1"
+   },
+   {
+    "tag": "[Example]",
+    "text": "CEA cut DPR concurrence time from 90 to 50 days and exempted off-stream closed-loop schemes from concurrence.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=160498&NoteId=160498&ModuleId=3&reg=3&lang=1"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: surplus power pumps water up → stored → released to generate at peak."
+   }
+  ],
+  "links": {
+   "register": [
+    "Fertiliser subsidy — NBS Rabi 2026-27",
+    "Mine safety — Mines Act 1952 and DGMS"
+   ],
+   "papers": [
+    "GS3: energy transition",
+    "Essay: sustainable development"
+   ]
+  },
+  "trap": "Pumped storage stores energy; it is not additional net generation.",
+  "checked": "2026-12-30"
+ },
+ "Sports governance — Khelo India and National Sports Tribunal": {
+  "static": [
+   {
+    "text": "Section 17 of the National Sports Governance Act, 2025 provides for a National Sports Tribunal with a chairperson and two other members.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2025/National_Sports_Governance_Act_2025.pdf"
+   },
+   {
+    "text": "The Tribunal's chairperson must be a sitting or former Supreme Court judge or High Court Chief Justice.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2025/National_Sports_Governance_Act_2025.pdf"
+   },
+   {
+    "text": "Appeals against the Tribunal lie to the Supreme Court, unless international rules require the Court of Arbitration for Sport.",
+    "url": "https://prsindia.org/billtrack/the-national-sports-governance-bill-2025"
+   },
+   {
+    "text": "The National Sports Board set up under the 2025 law recognises national sports governing bodies.",
+    "url": "https://prsindia.org/policy/monthly-policy-review/august-2025"
+   },
+   {
+    "text": "Khelo India merged Rajiv Gandhi Khel Abhiyan, the Urban Sports Infrastructure Scheme and National Sports Talent Search.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202683941901.pdf"
+   },
+   {
+    "text": "The Union Cabinet approved the revamped Khelo India Scheme on 31 July 2026.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350528&reg=1&lang=1"
+   }
+  ],
+  "terms": [
+   {
+    "text": "National Sports Tribunal: three-member body for speedy and cost-efficient disposal of sports disputes.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2025/National_Sports_Governance_Act_2025.pdf"
+   },
+   {
+    "text": "National Sports Board: authority recognising national sports governing bodies.",
+    "url": "https://prsindia.org/policy/monthly-policy-review/august-2025"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Revamped Khelo India and assistance to sports federations carry ₹36,441 crore for 2026-27 to 2030-31.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292439&reg=48&lang=2"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The package includes feeder schools, Utkrishta Vidyalayas, a longer athlete pathway and a National Coach Accreditation Board.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350528&reg=1&lang=1"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: athlete or federation dispute → Tribunal → Supreme Court or Court of Arbitration for Sport."
+   }
+  ],
+  "links": {
+   "register": [
+    "NHRC — composition and GANHRI accreditation",
+    "Parliamentary questions — admissibility and Question Hour"
+   ],
+   "papers": [
+    "GS4: ethics in sports administration",
+    "Essay: sport and nation-building"
+   ]
+  },
+  "trap": "Appeals go to the Supreme Court unless international rules require the Court of Arbitration for Sport.",
+  "checked": "2026-12-30"
+ },
+ "Strait of Hormuz — attacks on ships with Indian crew": {
+  "static": [
+   {
+    "text": "UNCLOS Part III governs straits used for international navigation.",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf"
+   },
+   {
+    "text": "Article 38: all ships and aircraft enjoy the right of transit passage, which shall not be impeded.",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf"
+   },
+   {
+    "text": "Article 39: ships in transit must proceed without delay and refrain from threat or use of force.",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf"
+   },
+   {
+    "text": "Article 44: States bordering straits shall not hamper or suspend transit passage.",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Transit passage: the right of ships and aircraft to pass a strait used for international navigation without being impeded.",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf"
+   },
+   {
+    "text": "Bordering State duty: not to hamper or suspend transit passage.",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Example]",
+    "text": "Article 41 lets bordering States designate sea lanes and traffic separation schemes adopted through the competent international organisation.",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf"
+   },
+   {
+    "tag": "[Report]",
+    "text": "Global seaborne trade reached 12.3 billion tonnes in 2025, growing 1.9%.",
+    "url": "https://news.un.org/en/story/2026/11/1168884"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: Persian Gulf → Strait of Hormuz → Gulf of Oman → Indian Ocean."
+   }
+  ],
+  "links": {
+   "register": [
+    "Strait of Hormuz — transit passage and straits governance",
+    "India–Egypt defence cooperation — Strategic Partnership"
+   ],
+   "papers": [
+    "GS2: India and West Asia",
+    "Essay: oceans as global commons"
+   ]
+  },
+  "trap": "Transit passage cannot be suspended, unlike innocent passage in territorial sea.",
+  "checked": "2026-12-30"
  }
 }
