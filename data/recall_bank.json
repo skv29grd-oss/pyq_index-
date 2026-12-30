@@ -36815,5 +36815,55 @@
     "checked": "2026-12-30"
    }
   ]
+ },
+ "Horticulture — apple imports under the India-US trade deal": {
+  "prelims": [
+   {
+    "text": "Framework for an Interim Agreement announced 7 February 2026; broader US-India Bilateral Trade Agreement (BTA) talks were launched on 13 February 2025.",
+    "url": "https://www.commerce.gov.in/files/2026-02/UNITED%20STATES-INDIA%20JOINT%20STATEMENT%2007.02.2026.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "India to eliminate or reduce tariffs on all US industrial goods and many food and agricultural products such as tree nuts and soybean oil.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224783&reg=3&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Third advance estimates put 2025-26 horticulture output at 3,869.15 lakh tonnes.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2337301&reg=48&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The Department of Agriculture and Farmers Welfare compiles horticulture advance estimates.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298435&reg=48&lang=2",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Either country may modify its commitments if the other changes the agreed tariffs, building a reversibility clause into the framework.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224783&reg=3&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Higher output can depress prices where storage and processing are weak.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2337301&reg=48&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Expand cold chains, processing and market access alongside productivity gains.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2337301&reg=48&lang=2",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Use BTA negotiations to expand market access and press the US request to keep lowering tariffs on Indian goods, while protecting sensitive farm and dairy sectors.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2236134&reg=3&lang=1",
+    "checked": "2026-12-30"
+   }
+  ]
  }
 }
