@@ -36915,5 +36915,61 @@
     "checked": "2026-12-30"
    }
   ]
+ },
+ "Dredging — infrastructure status and Dredging Corporation of India": {
+  "prelims": [
+   {
+    "text": "Capital dredging removes virgin soil or rock to deepen or widen navigation channels, berths and harbour basins.",
+    "url": "https://shipmin.gov.in/sites/default/files/Dredging%20Guidelines%20for%20Major%20Ports%202021.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Maintenance dredging is done periodically to keep depths created by capital dredging; its cost recurs.",
+    "url": "https://shipmin.gov.in/sites/default/files/dredgeguidelines-41398733.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Dredging Corporation of India is a Central Public Sector Enterprise under the Ports and Shipping Ministry that has been disinvested.",
+    "url": "https://shipmin.gov.in/sites/default/files/Dredging%20Guidelines%20for%20Major%20Ports%202021.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The Ministry of Ports, Shipping and Waterways announced the Dredging Guidelines for Major Ports in 2021.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1910356",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "text": "Major ports must carry out an Environmental Impact Assessment before taking up capital dredging.",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=1848668",
+    "checked": "2026-12-30",
+    "tag": "[Provision]"
+   },
+   {
+    "text": "Global tenders are invited for dredging projects with an estimated cost above ₹200 crore.",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=1848668",
+    "checked": "2026-12-30",
+    "tag": "[Provision]"
+   },
+   {
+    "text": "A 2023 addendum requires beneficial use of dredged material to be explored, under a Waste to Wealth approach.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1910356",
+    "checked": "2026-12-30",
+    "tag": "[Scheme]"
+   },
+   {
+    "text": "DCI is procuring a 12,000 cubic metre trailing suction hopper dredger to augment capacity.",
+    "url": "https://shipmin.gov.in/sites/default/files/Annual%20Report%202024-25%20-%20English.pdf",
+    "checked": "2026-12-30",
+    "tag": "[Data]"
+   },
+   {
+    "text": "Write beneficial use of dredged material into bids, with the necessary clearances.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1910356",
+    "checked": "2026-12-30",
+    "tag": "[Way forward]"
+   }
+  ]
  }
 }
