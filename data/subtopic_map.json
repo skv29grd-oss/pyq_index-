@@ -2354,5 +2354,36 @@
  "Bilateral Investment Treaties — Model BIT 2015 and its revision": {
   "mts": [],
   "checked": "2026-12-30"
+ },
+ "Legislative Councils — graduates’ and teachers’ constituencies": {
+  "mts": [
+   "POL-066"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Use of force — UN Charter Article 2(4) and US strikes on Cuba": {
+  "mts": [],
+  "checked": "2026-12-30"
+ },
+ "Road safety — Motor Vehicles (Amendment) Bill and penalty points": {
+  "mts": [],
+  "checked": "2026-12-30"
+ },
+ "Cow slaughter laws — Article 48 and cattle economics": {
+  "mts": [],
+  "checked": "2026-12-30"
+ },
+ "Sanitation workers — NAMASTE and mechanised cleaning": {
+  "mts": [
+   "SJ-025"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Marine protected areas — management effectiveness evaluation": {
+  "mts": [
+   "ENV-006",
+   "ENV-013"
+  ],
+  "checked": "2026-12-30"
  }
 }
