@@ -34977,5 +34977,713 @@
     "checked": "2026-12-30"
    }
   ]
+ },
+ "Irrigation — piped canal delivery and command area modernisation": {
+  "prelims": [
+   {
+    "text": "Cabinet approved M-CADWM on 9 April 2025 as a PMKSY sub-scheme for 2025-26.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2197174",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "M-CADWM approved 34 clusters in 23 States/UTs, covering about 69,715 hectares.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2197174",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Irrigation Management Transfer hands M-CADWM irrigation assets to Water User Societies.",
+    "url": "https://pmindia.gov.in/?p=16590991",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "M-CADWM uses SCADA and Internet of Things technology for water accounting and management.",
+    "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-modernization-of-command-area-development-and-water-management-as-a-sub-scheme-of-pradhan-mantri-krishi-sinchayee-yojana-for-the-period-2025-2026/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Scheme]",
+    "text": "M-CADWM modernises irrigation networks and supports micro-irrigation to raise water use efficiency.",
+    "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-modernization-of-command-area-development-and-water-management-as-a-sub-scheme-of-pradhan-mantri-krishi-sinchayee-yojana-for-the-period-2025-2026/",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Water User Societies manage irrigation assets after transfer, giving farmers a formal role in running the network.",
+    "url": "https://pmindia.gov.in/?p=16590991",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Approved M-CADWM pilots span 34 clusters in 23 States/UTs, about 69,715 hectares of command area.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2197174",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Pair piped supply with capable water-user bodies and market support so farmers can actually shift crops.",
+    "url": "https://pmindia.gov.in/?p=16590991",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "A one-year pilot scheme cannot by itself change canal cropping patterns; scale-up needs sustained funding and evaluation.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2197174",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Highway tolling — Multi-Lane Free Flow electronic toll collection": {
+  "prelims": [
+   {
+    "text": "Choryasi fee plaza on NH-48 in Gujarat is India's first Multi-Lane Free Flow tolling site.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2162163",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "NHAI launched barrier-less MLFF tolling at Choryasi in May 2026.",
+    "url": "https://newsonair.gov.in/nhai-launches-mlff-barrier-less-tolling-at-chorayasi-plaza-on-nh-48-gujrat/",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "MLFF enables electronic toll collection through FASTag without vehicles stopping at barriers.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2162163",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Gharaunda fee plaza on NH-44 in Haryana was also contracted for MLFF.",
+    "url": "https://nhai.gov.in/nhai/sites/default/files/2025-09/NHAIPressRelease-NHAI-Gujarat.pdf",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Scheme]",
+    "text": "MLFF replaces barrier-based toll lanes with seamless FASTag collection, aiming to cut waiting and improve travel flow.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2162163",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Data]",
+    "text": "NHAI planned MLFF at about 25 National Highway fee plazas in financial year 2025-26.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2162163",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Gharaunda on NH-44 followed Choryasi in the MLFF rollout plan.",
+    "url": "https://nhai.gov.in/nhai/sites/default/files/2025-09/NHAIPressRelease-NHAI-Gujarat.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Barrier-free tolling depends on readable tags and plates; weak enforcement turns convenience into revenue leakage.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2162163",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Scale MLFF only with reliable number-plate reading, clear e-notices and quick redress for wrong charges.",
+    "url": "https://nhai.gov.in/nhai/sites/default/files/2025-09/NHAIPressRelease-NHAI-Gujarat.pdf",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Cooperative federalism — National Conference of Chief Secretaries": {
+  "prelims": [
+   {
+    "text": "The sixth National Conference of Chief Secretaries was set for 26–27 December 2026, chaired by the Prime Minister.",
+    "url": "https://pib.gov.in/PressReleseDetailm.aspx?PRID=2355187",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The first National Conference of Chief Secretaries was held at Dharamshala in June 2022.",
+    "url": "https://www.pmindia.gov.in/?p=16760199",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The sixth conference themes covered Viksit Rajya, mining, technology in governance and linear infrastructure.",
+    "url": "https://pib.gov.in/PressReleseDetailm.aspx?PRID=2355187",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Article 263 provides the constitutional basis for an Inter-State Council.",
+    "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=92686",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Committee]",
+    "text": "The Sarkaria Commission recommended a permanent Inter-State Council under Article 263.",
+    "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=92686",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The fifth conference in December 2025 centred on 'Human Capital for Viksit Bharat'.",
+    "url": "https://www.pmindia.gov.in/?p=16761403",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Convene the Inter-State Council regularly as a standing forum for consultation and dispute resolution.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1842780",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Officer-level conclaves coordinate implementation but cannot replace political consultation with State governments.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1842780",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "The Chief Secretaries conference is an executive forum; Article 263 offers a constitutional one for coordination.",
+    "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=92686",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Western hoolock gibbon — habitat and community conservation": {
+  "prelims": [
+   {
+    "text": "Western hoolock gibbon is listed in Schedule I of the Wild Life (Protection) Act, 1972.",
+    "url": "https://digitalrepository.wii.gov.in/bitstreams/5f03442d-2ab6-4cc8-8b99-7d4930c9af7b/download",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Hollongapar in Assam's Jorhat is the only protected area in India named after a primate species.",
+    "url": "https://digitalrepository.wii.gov.in/bitstreams/5f03442d-2ab6-4cc8-8b99-7d4930c9af7b/download",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "IUCN lists the western hoolock gibbon as Endangered and the eastern hoolock as Vulnerable.",
+    "url": "https://www.drishtiias.com/pdf/1783810868.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Hollongapar Gibbon Sanctuary was notified in 1997 under the Wild Life (Protection) Act.",
+    "url": "https://digitalrepository.wii.gov.in/bitstreams/5f03442d-2ab6-4cc8-8b99-7d4930c9af7b/download",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Schedule I listing gives the hoolock the highest legal protection, yet habitat outside protected areas stays exposed.",
+    "url": "https://digitalrepository.wii.gov.in/bitstreams/5f03442d-2ab6-4cc8-8b99-7d4930c9af7b/download",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "A railway line splits Hollongapar; primatologists have suggested rerouting the 1.65-km stretch.",
+    "url": "https://www.drishtiias.com/pdf/1783810868.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Neither reliable countrywide population estimates nor range-wide recovery plans existed when researchers reviewed Hollongapar.",
+    "url": "https://digitalrepository.wii.gov.in/bitstreams/5f03442d-2ab6-4cc8-8b99-7d4930c9af7b/download",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Prepare a range-wide recovery plan and reconnect fragmented canopy, working with resident communities.",
+    "url": "https://digitalrepository.wii.gov.in/bitstreams/5f03442d-2ab6-4cc8-8b99-7d4930c9af7b/download",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Community affection protects gibbons, but close contact and feeding can raise disease and nutrition risks.",
+    "url": "https://digitalrepository.wii.gov.in/bitstreams/5f03442d-2ab6-4cc8-8b99-7d4930c9af7b/download",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Parliamentary devices — Rule 193 short duration discussion": {
+  "prelims": [
+   {
+    "text": "Lok Sabha Rule 193 allows a short duration discussion on a matter of urgent public importance.",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/2976768/1/7823_ls_b2_17_12012024.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "A discussion under Rule 193 is held without a vote; the Minister responds.",
+    "url": "https://prsindia.org/articles-by-prs-team/rules-for-the-fdi-face-off",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Direction 113BB governs notices for Rule 184 motions and Rule 193 discussions.",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/2976909/1/12_ls_b2_17_12062024.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "A Rule 184 motion, unlike a Rule 193 discussion, can end in a vote.",
+    "url": "https://prsindia.org/articles-by-prs-team/rules-for-the-fdi-face-off",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Rule 193 lets members debate an urgent public matter without a formal motion, securing a ministerial reply.",
+    "url": "https://prsindia.org/articles-by-prs-team/rules-for-the-fdi-face-off",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "In the FDI-in-retail dispute, the choice between Rule 184 and Rule 193 turned on whether the House voted.",
+    "url": "https://prsindia.org/articles-by-prs-team/rules-for-the-fdi-face-off",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "With no vote, a Rule 193 debate records concern but does not bind the government.",
+    "url": "https://prsindia.org/articles-by-prs-team/rules-for-the-fdi-face-off",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Follow short duration debates with time-bound action-taken statements and committee follow-up.",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/2976909/1/12_ls_b2_17_12062024.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Notices for short duration discussions must conform to the Rules of Procedure or are held out of order.",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/2976909/1/12_ls_b2_17_12062024.pdf",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Jailed legislators — attendance, leave and Article 101(4)": {
+  "prelims": [
+   {
+    "text": "Article 101(4): after sixty days' absence without permission, a House may declare a member's seat vacant.",
+    "url": "https://prsindia.org/articles-by-prs-team/in-1976-an-‘absent’-mp-and-a-dash-to-save-his-seat",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The sixty days exclude periods when the House is prorogued or adjourned over four consecutive days.",
+    "url": "https://drishtiias.com/pdf/1740479636.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "MPs seek leave of absence through the Committee on Absence of Members.",
+    "url": "https://drishtiias.com/pdf/1740479636.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Vacancy under Article 101(4) is not automatic; it requires a declaration by the House.",
+    "url": "https://prsindia.org/articles-by-prs-team/in-1976-an-‘absent’-mp-and-a-dash-to-save-his-seat",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Article 101(4) makes permission of the House the safeguard, so a detained member can seek leave.",
+    "url": "https://prsindia.org/articles-by-prs-team/in-1976-an-‘absent’-mp-and-a-dash-to-save-his-seat",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Amritpal Singh, detained under the National Security Act, moved the High Court citing the sixty-day rule.",
+    "url": "https://prsindia.org/articles-by-prs-team/in-1976-an-‘absent’-mp-and-a-dash-to-save-his-seat",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Leave can save the seat while the constituency still goes without a voice in the House.",
+    "url": "https://prsindia.org/articles-by-prs-team/in-1976-an-‘absent’-mp-and-a-dash-to-save-his-seat",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Frame uniform criteria for temporary release of detained legislators to attend sittings.",
+    "url": "https://drishtiias.com/pdf/1740479636.pdf",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Judicial conduct — Restatement of Values of Judicial Life": {
+  "prelims": [
+   {
+    "text": "The Supreme Court Full Court adopted the Restatement of Values of Judicial Life on 7 May 1997.",
+    "url": "https://eparlib.nic.in/bitstream/123456789/590958/1/94608.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The Restatement bars judges from public debate on political matters or matters likely to come before courts.",
+    "url": "https://eparlib.nic.in/bitstream/123456789/590958/1/94608.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The Restatement is illustrative, not exhaustive, of the conduct expected of a judge.",
+    "url": "https://eparlib.nic.in/bitstream/123456789/590958/1/94608.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The Bangalore Principles of Judicial Conduct set international standards for judges.",
+    "url": "https://drishtiias.com/pdf/1726234620.pdf",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Committee]",
+    "text": "The 1997 Restatement treats public views on political or likely-to-be-litigated questions as outside judicial propriety.",
+    "url": "https://eparlib.nic.in/bitstream/123456789/590958/1/94608.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Its first value holds that justice must be seen to be done, linking speech to public confidence.",
+    "url": "https://eparlib.nic.in/bitstream/123456789/590958/1/94608.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "The Restatement is a self-adopted guide, so enforcement against out-of-court remarks is weak.",
+    "url": "https://eparlib.nic.in/bitstream/123456789/590958/1/94608.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Update the Restatement with clearer rules on public speeches and digital-age conduct.",
+    "url": "https://www.drishtiias.com/pdf/1789473688.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Controversy over judges’ public conduct has repeatedly revived debate on the 1997 code.",
+    "url": "https://drishtiias.com/pdf/1726234620.pdf",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "National Song — Vande Mataram and official protocol": {
+  "prelims": [
+   {
+    "text": "On 24 January 1950 Rajendra Prasad stated Vande Mataram would be honoured equally with Jana Gana Mana.",
+    "url": "https://amritkaal.nic.in/writereaddata/Portal/images/Press-Release-Press-Information-Bureau.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Bankim Chandra Chattopadhyay included Vande Mataram in his novel Anandamath.",
+    "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2025/Dec/1st/English/files/basic-html/page13.html",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Rabindranath Tagore set Vande Mataram to music.",
+    "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2025/Dec/1st/English/files/basic-html/page13.html",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Article 51A(a) asks citizens to respect the National Flag and National Anthem; it does not name the National Song.",
+    "url": "https://www.constitutionofindia.net/articles/article-51a-fundamental-duties/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "Equal honour for Vande Mataram rests on the 1950 statement in the Constituent Assembly, not on constitutional text.",
+    "url": "https://amritkaal.nic.in/writereaddata/Portal/images/Press-Release-Press-Information-Bureau.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "A year-long commemoration of 150 years of the National Song began on 7 November 2025.",
+    "url": "https://amritkaal.nic.in/writereaddata/Portal/images/Press-Release-Press-Information-Bureau.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Compulsion over how many verses to sing can turn a freedom-struggle symbol into a partisan dispute.",
+    "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2025/Dec/1st/English/files/basic-html/page13.html",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Settle official protocol through consultation, keeping constitutional duties and freedom of conscience in view.",
+    "url": "https://www.constitutionofindia.net/articles/article-51a-fundamental-duties/",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Outer-planet missions — Tianwen-4 and Jupiter's moon Callisto": {
+  "prelims": [
+   {
+    "text": "Callisto is Jupiter's second-largest moon and the solar system's third-largest.",
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Galileo Galilei discovered Callisto in 1610, along with Io, Europa and Ganymede.",
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Callisto is the most heavily cratered object in the solar system.",
+    "url": "https://science.nasa.gov/jupiter/moons/callisto/",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "ESA's JUICE mission will study Ganymede, Europa and Callisto.",
+    "url": "https://sci.esa.int/web/juice/59907-callisto",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Example]",
+    "text": "JUICE will probe Callisto's gravity field and interior, including any subsurface ocean.",
+    "url": "https://sci.esa.int/web/juice/59907-callisto",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Evidence for an ocean under Callisto is weaker than for Europa and Ganymede.",
+    "url": "https://sci.esa.int/web/juice/59907-callisto",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Distant targets like Callisto mean long flight times and high mission risk before any scientific return.",
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Join international outer-planet missions with instruments to build capability at lower cost.",
+    "url": "https://sci.esa.int/web/juice/59907-callisto",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "INTERPOL notices — Silver Notice for tracing criminal assets": {
+  "prelims": [
+   {
+    "text": "INTERPOL launched the Silver Notice in 2025 to trace and recover criminal assets.",
+    "url": "https://www.drishtiias.com/pdf/1796388949.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "CBI developed BHARATPOL to connect central and State agencies with INTERPOL.",
+    "url": "https://www.drishtiias.com/pdf/1796388949.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The first Silver Notice came in a 52-country pilot that included India.",
+    "url": "https://visionias.in/current-affairs/monthly-magazine/2025-02-22/security/interpol",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "MHA is the nodal Ministry and Central Authority for mutual legal assistance in criminal matters.",
+    "url": "https://www.mea.gov.in/mutual-legal-assistance-in-criminal-matters",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Section 105 CrPC provided for reciprocal arrangements with foreign governments on summons and judicial processes.",
+    "url": "https://www.mea.gov.in/mutual-legal-assistance-in-criminal-matters",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "The Fugitive Economic Offenders Act lets a Special Court declare an offender and confiscate property.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/4035/1/A2018-17.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Proceeds held abroad need foreign cooperation, so notices must feed into legal assistance requests.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/4035/1/A2018-17.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "A notice helps locate assets; recovery still depends on court processes and mutual legal assistance.",
+    "url": "https://www.mea.gov.in/mutual-legal-assistance-in-criminal-matters",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "BHARATPOL gives central and State police real-time access for INTERPOL-related cooperation.",
+    "url": "https://www.drishtiias.com/pdf/1796388949.pdf",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "AI regulation — governance guidelines and the MeitY consultation": {
+  "prelims": [
+   {
+    "text": "India AI Governance Guidelines, February 2026, are anchored in seven sutras.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The guidelines propose an AI Governance Group, a Technology and Policy Expert Committee and an AI Safety Institute.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "MeitY constituted the drafting committee for the AI governance framework in July 2025.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "The guidelines adopt a principle-based, techno-legal approach to AI governance.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Committee]",
+    "text": "MeitY's drafting committee favoured principle-based governance that draws on existing laws.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Proposed institutions split coordination, expert advice and safety testing across three bodies.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Set up and resource the safety institute before deciding whether a dedicated AI law is needed.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "Voluntary principles may leave liability gaps when autonomous systems cause harm.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Indigenous inhabitants register — Nagaland RIIN Bill and Article 371A": {
+  "prelims": [
+   {
+    "text": "Article 371A protects Naga religious and social practices, customary law and land ownership and transfer.",
+    "url": "https://www.mea.gov.in/Images/pdf1/Part21.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Acts of Parliament on those subjects apply to Nagaland only if its Assembly so resolves.",
+    "url": "https://www.mea.gov.in/Images/pdf1/Part21.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Nagaland's Register of Indigenous Inhabitants Bill, 2026 was referred to a Select Committee.",
+    "url": "https://visionias.in/current-affairs/news-today/2026-12-25/polity-and-governance/nagaland-indigenous-inhabitant-registry-bill-referred-to-select-committee",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Under Article 342(2), only Parliament can add or remove tribes from a Scheduled Tribes list by law.",
+    "url": "https://ncst.nic.in/page/scheduling-and-de-scheduling-of-tribes",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Provision]",
+    "text": "A State register cannot alter Scheduled Tribe status, which Article 342(2) leaves to Parliament.",
+    "url": "https://ncst.nic.in/page/scheduling-and-de-scheduling-of-tribes",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Provision]",
+    "text": "Article 371A's protection of land makes the definition of an indigenous inhabitant consequential.",
+    "url": "https://www.mea.gov.in/Images/pdf1/Part21.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The RIIN Bill moved to a Select Committee, leaving room to hear communities that object.",
+    "url": "https://visionias.in/current-affairs/news-today/2026-12-25/polity-and-governance/nagaland-indigenous-inhabitant-registry-bill-referred-to-select-committee",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Hear excluded communities and provide independent appeals before any register takes effect.",
+    "url": "https://www.mea.gov.in/Images/pdf1/Part21.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "A cut-off-based register can shut long-settled Scheduled Tribe families out of jobs and benefits.",
+    "url": "https://visionias.in/current-affairs/news-today/2026-12-25/polity-and-governance/nagaland-indigenous-inhabitant-registry-bill-referred-to-select-committee",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "Capital goods sector — competitiveness scheme and index growth": {
+  "prelims": [
+   {
+    "text": "The Capital Goods Sector competitiveness scheme Phase-II was notified on 25 January 2022.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2039020",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Phase-II has an outlay of ₹1,207 crore, with ₹975 crore as budgetary support.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2239602",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Phase-II supports Common Engineering Facility Centres for capital goods.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2237549",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "Phase-I of the Capital Goods Scheme was merged into Phase-II.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2117968",
+    "checked": "2026-12-30"
+   },
+   {
+    "text": "National Capital Goods Policy, 2016 recommended widening the scheme and its budget.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2117968",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mains": [
+   {
+    "tag": "[Scheme]",
+    "text": "Phase-II funds common technology development and services infrastructure for capital goods makers.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2039020",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Data]",
+    "text": "The ₹1,207 crore outlay includes ₹232 crore of industry contribution.",
+    "url": "https://rsdebate.nic.in/bitstream/123456789/752083/1/PQ_266_06122024_U1365_p303_p303.pdf",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Committee]",
+    "text": "National Capital Goods Policy, 2016 backed Centres of Excellence and common engineering facilities.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2117968",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Way forward]",
+    "text": "Link technology centres to industry-led research and skilling to cut dependence on imported machinery.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2237549",
+    "checked": "2026-12-30"
+   },
+   {
+    "tag": "[Counterpoint]",
+    "text": "A strong year-on-year index reading does not by itself show durable private investment.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2239602",
+    "checked": "2026-12-30"
+   }
+  ]
  }
 }
