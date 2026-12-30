@@ -2295,5 +2295,64 @@
  "Culture schemes — Seva Bhoj Yojana and free community meals": {
   "mts": [],
   "checked": "2026-12-30"
+ },
+ "Western hoolock gibbon — habitat and community conservation": {
+  "mts": [
+   "ENV-003",
+   "ENV-004",
+   "ENV-008"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Parliamentary devices — Rule 193 short duration discussion": {
+  "mts": [
+   "POL-062"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Cooperative federalism — National Conference of Chief Secretaries": {
+  "mts": [
+   "POL-034",
+   "POL-036",
+   "POL-040"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Jailed legislators — attendance, leave and Article 101(4)": {
+  "mts": [
+   "POL-127",
+   "POL-058"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Judicial conduct — Restatement of Values of Judicial Life": {
+  "mts": [
+   "POL-078",
+   "POL-075"
+  ],
+  "checked": "2026-12-30"
+ },
+ "National Song — Vande Mataram and official protocol": {
+  "mts": [
+   "POL-021"
+  ],
+  "checked": "2026-12-30"
+ },
+ "INTERPOL notices — Silver Notice for tracing criminal assets": {
+  "mts": [
+   "IR-042"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Indigenous inhabitants register — Nagaland RIIN Bill and Article 371A": {
+  "mts": [
+   "POL-027",
+   "POL-028"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Bilateral Investment Treaties — Model BIT 2015 and its revision": {
+  "mts": [],
+  "checked": "2026-12-30"
  }
 }

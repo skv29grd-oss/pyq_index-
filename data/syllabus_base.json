@@ -13554,5 +13554,1015 @@
   },
   "trap": "Only the CGST and the Centre's share of IGST are reimbursed, not the State share.",
   "checked": "2026-12-30"
+ },
+ "Highway tolling — Multi-Lane Free Flow electronic toll collection": {
+  "static": [
+   {
+    "text": "Choryasi fee plaza on NH-48 in Gujarat is India's first Multi-Lane Free Flow tolling site.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2162163"
+   },
+   {
+    "text": "NHAI launched barrier-less MLFF tolling at Choryasi in May 2026.",
+    "url": "https://newsonair.gov.in/nhai-launches-mlff-barrier-less-tolling-at-chorayasi-plaza-on-nh-48-gujrat/"
+   },
+   {
+    "text": "MLFF enables electronic toll collection through FASTag without vehicles stopping at barriers.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2162163"
+   },
+   {
+    "text": "Gharaunda fee plaza on NH-44 in Haryana was also contracted for MLFF.",
+    "url": "https://nhai.gov.in/nhai/sites/default/files/2025-09/NHAIPressRelease-NHAI-Gujarat.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Multi-Lane Free Flow: tolling where vehicles pay at speed without barriers or stopping.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2162163"
+   },
+   {
+    "text": "E-notice: a demand raised when the toll cannot be collected from the FASTag.",
+    "url": "https://nhai.gov.in/nhai/sites/default/files/2025-09/NHAIPressRelease-NHAI-Gujarat.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "NHAI planned MLFF at about 25 National Highway fee plazas in financial year 2025-26.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2162163"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Gharaunda on NH-44 followed Choryasi in the MLFF rollout plan.",
+    "url": "https://nhai.gov.in/nhai/sites/default/files/2025-09/NHAIPressRelease-NHAI-Gujarat.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: gantry → FASTag reader and number-plate camera → account debit → e-notice on failure."
+   }
+  ],
+  "links": {
+   "register": [
+    "Road safety — electronic enforcement under Section 136A",
+    "Railways — legal framework for high-speed corridors"
+   ],
+   "papers": [
+    "GS3: road infrastructure",
+    "GS3: technology in governance"
+   ]
+  },
+  "trap": "Multi-Lane Free Flow removes barriers; a FASTag lane with a boom barrier is not barrier-free tolling.",
+  "checked": "2026-12-30"
+ },
+ "Western hoolock gibbon — habitat and community conservation": {
+  "static": [
+   {
+    "text": "Western hoolock gibbon is listed in Schedule I of the Wild Life (Protection) Act, 1972.",
+    "url": "https://digitalrepository.wii.gov.in/bitstreams/5f03442d-2ab6-4cc8-8b99-7d4930c9af7b/download"
+   },
+   {
+    "text": "Hollongapar in Assam's Jorhat is the only protected area in India named after a primate species.",
+    "url": "https://digitalrepository.wii.gov.in/bitstreams/5f03442d-2ab6-4cc8-8b99-7d4930c9af7b/download"
+   },
+   {
+    "text": "Hollongapar Gibbon Sanctuary was notified in 1997 under the Wild Life (Protection) Act.",
+    "url": "https://digitalrepository.wii.gov.in/bitstreams/5f03442d-2ab6-4cc8-8b99-7d4930c9af7b/download"
+   },
+   {
+    "text": "Schedule I listing gives the hoolock the highest legal protection, yet habitat outside protected areas stays exposed.",
+    "url": "https://digitalrepository.wii.gov.in/bitstreams/5f03442d-2ab6-4cc8-8b99-7d4930c9af7b/download"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Brachiation: moving through the canopy by swinging arm over arm, which makes gibbons depend on connected forest.",
+    "url": "https://digitalrepository.wii.gov.in/bitstreams/5f03442d-2ab6-4cc8-8b99-7d4930c9af7b/download"
+   },
+   {
+    "text": "Canopy bridge: an artificial link letting arboreal animals cross gaps made by roads or rail.",
+    "url": "https://digitalrepository.wii.gov.in/bitstreams/5f03442d-2ab6-4cc8-8b99-7d4930c9af7b/download"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Example]",
+    "text": "A railway line splits Hollongapar; primatologists have suggested rerouting the 1.65-km stretch.",
+    "url": "https://www.drishtiias.com/pdf/1783810868.pdf"
+   },
+   {
+    "tag": "[Report]",
+    "text": "Neither reliable countrywide population estimates nor range-wide recovery plans existed when researchers reviewed Hollongapar.",
+    "url": "https://digitalrepository.wii.gov.in/bitstreams/5f03442d-2ab6-4cc8-8b99-7d4930c9af7b/download"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: forest patch split by railway line, with canopy bridge or reroute."
+   }
+  ],
+  "links": {
+   "register": [
+    "Wetlands — Ramsar sites in India",
+    "Molecular taxonomy — DNA barcoding and ZSI"
+   ],
+   "papers": [
+    "GS3: biodiversity conservation",
+    "GS3: community participation"
+   ]
+  },
+  "trap": "India has two hoolock species: the western is Endangered and the eastern Vulnerable. The gibbon is an ape, not a monkey.",
+  "checked": "2026-12-30"
+ },
+ "Wetlands — Ramsar sites in India": {
+  "static": [
+   {
+    "text": "The Ramsar Convention was adopted in 1971; India became a party on 1 February 1982.",
+    "url": "https://www.ramsar.org/country-profile/india"
+   },
+   {
+    "text": "Siliserh Lake (Alwar, Rajasthan) and Kopra Jalashay (Bilaspur, Chhattisgarh) were declared Ramsar sites.",
+    "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Jan/2nd/English/files/basic-html/page64.html"
+   },
+   {
+    "text": "India had 26 Ramsar sites in 2014.",
+    "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Jan/2nd/English/files/basic-html/page64.html"
+   },
+   {
+    "text": "India had 96 Ramsar sites in 2025, a 269% rise since 2014.",
+    "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Jan/2nd/English/files/basic-html/page64.html"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Wise use: keeping a wetland's ecological character while allowing sustainable human use.",
+    "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Jan/2nd/English/files/basic-html/page64.html"
+   },
+   {
+    "text": "Ramsar criteria: nine tests, meeting any one of which qualifies a wetland.",
+    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/sukhna-wetland-and-sauj-jheel-become-ramsar-sites"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Ramsar sites spread across 26 States and UTs.",
+    "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Jan/2nd/English/files/basic-html/page64.html"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The Sundarban is India's largest Ramsar site, about 4.23 lakh hectares.",
+    "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/26-10-2026"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: identify wetland → notify under Rules → management plan → monitoring."
+   },
+   {
+    "text": "Amrit Dharohar (2023) promotes high-value nature tourism at Ramsar sites, linking conservation with livelihoods.",
+    "url": "https://drive.google.com/file/d/1oqRvi7oGJMB6EoWLHar7LmJ58t2dCe54/view",
+    "note": "Environment_Ecology_UPSC_Mains_2026_Notes_lyst1785381565770.pdf, p.26",
+    "tag": "[Example]"
+   }
+  ],
+  "links": {
+   "register": [
+    "Western hoolock gibbon — habitat and community conservation",
+    "Coral reefs — bleaching, legal protection and monitoring"
+   ],
+   "papers": [
+    "GS3: conservation",
+    "GS1: water bodies"
+   ]
+  },
+  "trap": "Tamil Nadu has the most Ramsar sites. The Sundarban is the largest Indian site; listing does not itself create a protected area.",
+  "checked": "2026-12-30"
+ },
+ "India-US interim trade agreement": {
+  "static": [
+   {
+    "text": "Framework for an Interim Agreement announced 7 February 2026; broader US-India Bilateral Trade Agreement (BTA) talks were launched on 13 February 2025.",
+    "url": "https://www.commerce.gov.in/files/2026-02/UNITED%20STATES-INDIA%20JOINT%20STATEMENT%2007.02.2026.pdf"
+   },
+   {
+    "text": "US to apply a reciprocal tariff of 18% on originating Indian goods including textiles, leather, plastics and organic chemicals.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224783&reg=3&lang=2"
+   },
+   {
+    "text": "India to eliminate or reduce tariffs on all US industrial goods and many food and agricultural products such as tree nuts and soybean oil.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224783&reg=3&lang=2"
+   },
+   {
+    "text": "India intends to purchase $500 billion of US energy, aircraft, precious metals, technology products and coking coal over five years.",
+    "url": "https://www.commerce.gov.in/files/2026-02/UNITED%20STATES-INDIA%20JOINT%20STATEMENT%2007.02.2026.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Interim agreement: a first-stage trade deal concluded before a full bilateral trade agreement.",
+    "url": "https://www.commerce.gov.in/files/2026-02/UNITED%20STATES-INDIA%20JOINT%20STATEMENT%2007.02.2026.pdf"
+   },
+   {
+    "text": "Rules of origin: criteria deciding which country a traded good counts as coming from.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224783&reg=3&lang=2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "India would buy $500 billion of US goods by 2031; US to remove reciprocal tariffs on pharmaceuticals and aircraft parts only if the interim deal concludes.",
+    "url": "https://prsindia.org/policy/monthly-policy-review/february-2026"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "On 20 February 2026 the US Supreme Court held reciprocal tariffs illegal; the US re-imposed tariffs and India's Commerce Ministry said it was examining implications.",
+    "url": "https://prsindia.org/policy/monthly-policy-review/february-2026"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: framework → interim agreement → full Bilateral Trade Agreement."
+   }
+  ],
+  "links": {
+   "register": [
+    "US Section 301 tariffs — structural excess capacity",
+    "India-EU FTA — market access and safeguards"
+   ],
+   "papers": [
+    "GS2: India and the United States",
+    "GS3: external sector"
+   ]
+  },
+  "trap": "A framework is not a signed agreement; the interim deal and the full Bilateral Trade Agreement are separate stages.",
+  "checked": "2026-12-30"
+ },
+ "Irrigation — piped canal delivery and command area modernisation": {
+  "static": [
+   {
+    "text": "Cabinet approved M-CADWM on 9 April 2025 as a PMKSY sub-scheme for 2025-26.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2197174"
+   },
+   {
+    "text": "M-CADWM approved 34 clusters in 23 States/UTs, covering about 69,715 hectares.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2197174"
+   },
+   {
+    "text": "Irrigation Management Transfer hands M-CADWM irrigation assets to Water User Societies.",
+    "url": "https://pmindia.gov.in/?p=16590991"
+   },
+   {
+    "text": "M-CADWM uses SCADA and Internet of Things technology for water accounting and management.",
+    "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-modernization-of-command-area-development-and-water-management-as-a-sub-scheme-of-pradhan-mantri-krishi-sinchayee-yojana-for-the-period-2025-2026/"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Command area: the land that can be irrigated by gravity from a canal system.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2197174"
+   },
+   {
+    "text": "Irrigation Management Transfer: handing operation of irrigation assets to Water User Societies.",
+    "url": "https://pmindia.gov.in/?p=16590991"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Approved M-CADWM pilots span 34 clusters in 23 States/UTs, about 69,715 hectares of command area.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2197174"
+   },
+   {
+    "tag": "[Example]",
+    "text": "M-CADWM uses SCADA and Internet of Things technology for water accounting and management.",
+    "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-modernization-of-command-area-development-and-water-management-as-a-sub-scheme-of-pradhan-mantri-krishi-sinchayee-yojana-for-the-period-2025-2026/"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: dam → canal → pressurised pipe network → farm outlet, managed by Water User Society."
+   },
+   {
+    "text": "The notes cite India as the world's largest groundwater user, with over 25% of the global total.",
+    "url": "https://drive.google.com/file/d/1oqRvi7oGJMB6EoWLHar7LmJ58t2dCe54/view",
+    "note": "Environment_Ecology_UPSC_Mains_2026_Notes_lyst1785381565770.pdf, p.30",
+    "tag": "[Report]"
+   }
+  ],
+  "links": {
+   "register": [
+    "Agriculture in the Seventh Schedule — Concurrent List debate",
+    "Wetlands — Ramsar sites in India"
+   ],
+   "papers": [
+    "GS3: irrigation systems",
+    "GS3: water use efficiency"
+   ]
+  },
+  "trap": "M-CADWM is a sub-scheme of PMKSY, not a stand-alone Central Sector scheme.",
+  "checked": "2026-12-30"
+ },
+ "Defence indigenisation — Positive Indigenisation Lists": {
+  "static": [
+   {
+    "text": "The fifth Positive Indigenisation List of 346 items was notified on 16 July 2024.",
+    "url": "https://www.newsonair.gov.in/government-notifies-fifth-pil-consisting-of-346-items-to-minimize-imports-boost-self-reliance-in-defence"
+   },
+   {
+    "text": "The fifth list covers line replacement units, spares, components and raw materials worth over ₹1,000 crore of import substitution.",
+    "url": "https://www.newsonair.gov.in/government-notifies-fifth-pil-consisting-of-346-items-to-minimize-imports-boost-self-reliance-in-defence"
+   },
+   {
+    "text": "DPSUs placed orders worth over ₹7,500 crore with domestic vendors for indigenised items.",
+    "url": "https://www.newsonair.gov.in/government-notifies-fifth-pil-consisting-of-346-items-to-minimize-imports-boost-self-reliance-in-defence"
+   },
+   {
+    "text": "Over 12,300 items were indigenised by DPSUs in the preceding three years.",
+    "url": "https://www.newsonair.gov.in/government-notifies-fifth-pil-consisting-of-346-items-to-minimize-imports-boost-self-reliance-in-defence"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Positive Indigenisation List: items the services may procure only from domestic industry after set dates.",
+    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/5th-positive-indigenisation-list-1/print_manually"
+   },
+   {
+    "text": "Line replacement unit: a modular component that can be swapped out quickly in the field.",
+    "url": "https://www.newsonair.gov.in/government-notifies-fifth-pil-consisting-of-346-items-to-minimize-imports-boost-self-reliance-in-defence"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "DPSUs have indigenised 2,972 items worth ₹3,400 crore of import substitution from their earlier lists.",
+    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/5th-positive-indigenisation-list-1/print_manually"
+   },
+   {
+    "tag": "[Example]",
+    "text": "DPSUs placed orders worth over ₹7,500 crore with domestic vendors for indigenised items.",
+    "url": "https://www.newsonair.gov.in/government-notifies-fifth-pil-consisting-of-346-items-to-minimize-imports-boost-self-reliance-in-defence"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: import item → listed → domestic development → embargo date → procurement."
+   }
+  ],
+  "links": {
+   "register": [
+    "Critical technologies — PSA Critical Tech Atlas 2026",
+    "Critical minerals — National Critical Mineral Mission"
+   ],
+   "papers": [
+    "GS3: indigenisation of technology",
+    "GS3: security forces"
+   ]
+  },
+  "trap": "The lists restrict import of named items; they do not ban all defence imports.",
+  "checked": "2026-12-30"
+ },
+ "Drug abuse — Nasha Mukt Bharat Abhiyaan": {
+  "static": [
+   {
+    "text": "NMBA expanded to 372 districts in August 2022 and to all districts from 15 August 2023.",
+    "url": "https://socialjustice.gov.in/common/52569"
+   },
+   {
+    "text": "Nasha Mukt Bharat Abhiyaan was launched on 15 August 2020 in 272 most vulnerable districts.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=160770&NoteId=160770&ModuleId=3&reg=1&lang=1"
+   },
+   {
+    "text": "NMBA is run by the Ministry of Social Justice and Empowerment under NAPDDR.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202556550801.pdf"
+   },
+   {
+    "text": "NCB's MANAS (1933) is a 24x7 toll-free National Narcotics Call Centre.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2101651&reg=3&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Demand reduction: prevention, treatment and rehabilitation that cut the use of drugs.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202556550801.pdf"
+   },
+   {
+    "text": "Supply control: enforcement that stops production and trafficking.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202556550801.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "By 10 November 2026, NMBA had reached over 35.84 crore people.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=160770&NoteId=160770&ModuleId=3&reg=1&lang=1"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The Coast Guard and RPF are empowered under the NDPS Act, 1985 to interdict drug trafficking.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2101651&reg=3&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: supply control, demand reduction, treatment as three prongs around district committee."
+   }
+  ],
+  "links": {
+   "register": [
+    "INTERPOL notices — Silver Notice for tracing criminal assets",
+    "Prisons — State List, overcrowding and undertrials"
+   ],
+   "papers": [
+    "GS2: vulnerable sections",
+    "GS3: organised crime and narcotics"
+   ]
+  },
+  "trap": "Nasha Mukt Bharat Abhiyaan is run by the Social Justice Ministry; the Narcotics Control Bureau is under the Home Ministry.",
+  "checked": "2026-12-30"
+ },
+ "Parliamentary devices — Rule 193 short duration discussion": {
+  "static": [
+   {
+    "text": "Lok Sabha Rule 193 allows a short duration discussion on a matter of urgent public importance.",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/2976768/1/7823_ls_b2_17_12012024.pdf"
+   },
+   {
+    "text": "A discussion under Rule 193 is held without a vote; the Minister responds.",
+    "url": "https://prsindia.org/articles-by-prs-team/rules-for-the-fdi-face-off"
+   },
+   {
+    "text": "Direction 113BB governs notices for Rule 184 motions and Rule 193 discussions.",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/2976909/1/12_ls_b2_17_12062024.pdf"
+   },
+   {
+    "text": "A Rule 184 motion, unlike a Rule 193 discussion, can end in a vote.",
+    "url": "https://prsindia.org/articles-by-prs-team/rules-for-the-fdi-face-off"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Short duration discussion: a debate on an urgent public matter without a formal motion or vote.",
+    "url": "https://prsindia.org/articles-by-prs-team/rules-for-the-fdi-face-off"
+   },
+   {
+    "text": "Motion: a formal proposal on which the House can take a decision.",
+    "url": "https://prsindia.org/articles-by-prs-team/rules-for-the-fdi-face-off"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Example]",
+    "text": "In the FDI-in-retail dispute, the choice between Rule 184 and Rule 193 turned on whether the House voted.",
+    "url": "https://prsindia.org/articles-by-prs-team/rules-for-the-fdi-face-off"
+   },
+   {
+    "tag": "[Report]",
+    "text": "Direction 113BB governs notices for Rule 184 motions and Rule 193 discussions.",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/2976909/1/12_ls_b2_17_12062024.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: Rule 193 (no vote) beside Rule 184 (motion and vote)."
+   }
+  ],
+  "links": {
+   "register": [
+    "Parliamentary privilege — Article 105 and allegations under Rule 353",
+    "Jailed legislators — attendance, leave and Article 101(4)"
+   ],
+   "papers": [
+    "GS2: conduct of parliamentary business",
+    "GS2: executive accountability"
+   ]
+  },
+  "trap": "Rule 193 ends without a vote; an adjournment motion carries censure; Rule 184 allows voting.",
+  "checked": "2026-12-30"
+ },
+ "Cooperative federalism — National Conference of Chief Secretaries": {
+  "static": [
+   {
+    "text": "The sixth National Conference of Chief Secretaries was set for 26–27 December 2026, chaired by the Prime Minister.",
+    "url": "https://pib.gov.in/PressReleseDetailm.aspx?PRID=2355187"
+   },
+   {
+    "text": "The first National Conference of Chief Secretaries was held at Dharamshala in June 2022.",
+    "url": "https://www.pmindia.gov.in/?p=16760199"
+   },
+   {
+    "text": "The sixth conference themes covered Viksit Rajya, mining, technology in governance and linear infrastructure.",
+    "url": "https://pib.gov.in/PressReleseDetailm.aspx?PRID=2355187"
+   },
+   {
+    "text": "Article 263 provides the constitutional basis for an Inter-State Council.",
+    "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=92686"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Cooperative federalism: the Union and States working jointly on shared goals.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1842780"
+   },
+   {
+    "text": "Inter-State Council: a constitutional forum for coordination among the Union and States.",
+    "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=92686"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Committee]",
+    "text": "The Sarkaria Commission recommended a permanent Inter-State Council under Article 263.",
+    "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=92686"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The fifth conference in December 2025 centred on 'Human Capital for Viksit Bharat'.",
+    "url": "https://www.pmindia.gov.in/?p=16761403"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: Chief Secretaries conference (executive) beside Inter-State Council (Article 263) and NITI Aayog."
+   },
+   {
+    "text": "The notes describe the Inter-State Council as inactive after the Planning Commission's abolition.",
+    "url": "https://drive.google.com/file/d/1uC5jg2WZ1K1OiSL2PcV7AnSADZK5kSW5/view",
+    "note": "Indian_Polity_Mains_Part_3_lyst1783430718457.pdf, p.7",
+    "tag": "[Report]"
+   }
+  ],
+  "links": {
+   "register": [
+    "Agriculture in the Seventh Schedule — Concurrent List debate",
+    "Social-sector spending — health, education and job creation"
+   ],
+   "papers": [
+    "GS2: Union-State relations",
+    "GS2: federal institutions"
+   ]
+  },
+  "trap": "The Inter-State Council is set up by the President under Article 263; it is not a permanent body mandated by the Constitution itself.",
+  "checked": "2026-12-30"
+ },
+ "Jailed legislators — attendance, leave and Article 101(4)": {
+  "static": [
+   {
+    "text": "Article 101(4): after sixty days' absence without permission, a House may declare a member's seat vacant.",
+    "url": "https://prsindia.org/articles-by-prs-team/in-1976-an-‘absent’-mp-and-a-dash-to-save-his-seat"
+   },
+   {
+    "text": "Vacancy under Article 101(4) is not automatic; it requires a declaration by the House.",
+    "url": "https://prsindia.org/articles-by-prs-team/in-1976-an-‘absent’-mp-and-a-dash-to-save-his-seat"
+   },
+   {
+    "text": "Article 101(4) makes permission of the House the safeguard, so a detained member can seek leave.",
+    "url": "https://prsindia.org/articles-by-prs-team/in-1976-an-‘absent’-mp-and-a-dash-to-save-his-seat"
+   },
+   {
+    "text": "Leave can save the seat while the constituency still goes without a voice in the House.",
+    "url": "https://prsindia.org/articles-by-prs-team/in-1976-an-‘absent’-mp-and-a-dash-to-save-his-seat"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Leave of absence: the House's permission for a member to miss sittings.",
+    "url": "https://drishtiias.com/pdf/1740479636.pdf"
+   },
+   {
+    "text": "Vacancy declaration: the decision of a House that a seat has fallen vacant.",
+    "url": "https://prsindia.org/articles-by-prs-team/in-1976-an-‘absent’-mp-and-a-dash-to-save-his-seat"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Example]",
+    "text": "Amritpal Singh, detained under the National Security Act, moved the High Court citing the sixty-day rule.",
+    "url": "https://prsindia.org/articles-by-prs-team/in-1976-an-‘absent’-mp-and-a-dash-to-save-his-seat"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Article 101(4): after sixty days' absence without permission, a House may declare a member's seat vacant.",
+    "url": "https://prsindia.org/articles-by-prs-team/in-1976-an-‘absent’-mp-and-a-dash-to-save-his-seat"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: absence → 60 days of sittings → no leave → House may declare vacancy."
+   }
+  ],
+  "links": {
+   "register": [
+    "Parliamentary privilege — Article 105 and allegations under Rule 353",
+    "Parliamentary devices — Rule 193 short duration discussion"
+   ],
+   "papers": [
+    "GS2: powers and privileges of legislatures",
+    "GS2: representation and rights of prisoners"
+   ]
+  },
+  "trap": "Article 101(4) does not vacate a seat automatically; prorogation and adjournments over four days are excluded from the count.",
+  "checked": "2026-12-30"
+ },
+ "Judicial conduct — Restatement of Values of Judicial Life": {
+  "static": [
+   {
+    "text": "The Supreme Court Full Court adopted the Restatement of Values of Judicial Life on 7 May 1997.",
+    "url": "https://eparlib.nic.in/bitstream/123456789/590958/1/94608.pdf"
+   },
+   {
+    "text": "The Restatement bars judges from public debate on political matters or matters likely to come before courts.",
+    "url": "https://eparlib.nic.in/bitstream/123456789/590958/1/94608.pdf"
+   },
+   {
+    "text": "The Restatement is illustrative, not exhaustive, of the conduct expected of a judge.",
+    "url": "https://eparlib.nic.in/bitstream/123456789/590958/1/94608.pdf"
+   },
+   {
+    "text": "The Bangalore Principles of Judicial Conduct set international standards for judges.",
+    "url": "https://drishtiias.com/pdf/1726234620.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Restatement of Values: the judiciary's self-adopted code of conduct for judges.",
+    "url": "https://eparlib.nic.in/bitstream/123456789/590958/1/94608.pdf"
+   },
+   {
+    "text": "In-house procedure: a peer inquiry into complaints against judges, outside impeachment.",
+    "url": "https://eparlib.nic.in/bitstream/123456789/590958/1/94608.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Committee]",
+    "text": "The 1997 Restatement treats public views on political or likely-to-be-litigated questions as outside judicial propriety.",
+    "url": "https://eparlib.nic.in/bitstream/123456789/590958/1/94608.pdf"
+   },
+   {
+    "tag": "[Report]",
+    "text": "The Bangalore Principles of Judicial Conduct set international standards for judges.",
+    "url": "https://drishtiias.com/pdf/1726234620.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: Restatement → in-house inquiry → impeachment, as rising levels of accountability."
+   },
+   {
+    "text": "Subhash Chandra Agarwal (2019) held the Chief Justice's office to be a public authority under the RTI Act.",
+    "url": "https://drive.google.com/file/d/1uC5jg2WZ1K1OiSL2PcV7AnSADZK5kSW5/view",
+    "note": "Indian_Polity_Mains_Part_3_lyst1783430718457.pdf, p.40",
+    "tag": "[Judgment]"
+   }
+  ],
+  "links": {
+   "register": [
+    "National Song — Vande Mataram and official protocol",
+    "Reservation — conversion and backward class status"
+   ],
+   "papers": [
+    "GS2: judiciary",
+    "GS4: probity of public office"
+   ]
+  },
+  "trap": "The 1997 Restatement is not a statute; removal of a judge still needs the Article 124(4) procedure and the Judges (Inquiry) Act, 1968.",
+  "checked": "2026-12-30"
+ },
+ "National Song — Vande Mataram and official protocol": {
+  "static": [
+   {
+    "text": "On 24 January 1950 Rajendra Prasad stated Vande Mataram would be honoured equally with Jana Gana Mana.",
+    "url": "https://amritkaal.nic.in/writereaddata/Portal/images/Press-Release-Press-Information-Bureau.pdf"
+   },
+   {
+    "text": "Bankim Chandra Chattopadhyay included Vande Mataram in his novel Anandamath.",
+    "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2025/Dec/1st/English/files/basic-html/page13.html"
+   },
+   {
+    "text": "Rabindranath Tagore set Vande Mataram to music.",
+    "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2025/Dec/1st/English/files/basic-html/page13.html"
+   },
+   {
+    "text": "Article 51A(a) asks citizens to respect the National Flag and National Anthem; it does not name the National Song.",
+    "url": "https://www.constitutionofindia.net/articles/article-51a-fundamental-duties/"
+   }
+  ],
+  "terms": [
+   {
+    "text": "National Song: Vande Mataram, honoured equally with the National Anthem since 1950.",
+    "url": "https://amritkaal.nic.in/writereaddata/Portal/images/Press-Release-Press-Information-Bureau.pdf"
+   },
+   {
+    "text": "Fundamental Duty: a citizen's constitutional obligation listed in Article 51A.",
+    "url": "https://www.constitutionofindia.net/articles/article-51a-fundamental-duties/"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Quote]",
+    "text": "Equal honour for Vande Mataram rests on the 1950 statement in the Constituent Assembly, not on constitutional text.",
+    "url": "https://amritkaal.nic.in/writereaddata/Portal/images/Press-Release-Press-Information-Bureau.pdf"
+   },
+   {
+    "tag": "[Example]",
+    "text": "A year-long commemoration of 150 years of the National Song began on 7 November 2025.",
+    "url": "https://amritkaal.nic.in/writereaddata/Portal/images/Press-Release-Press-Information-Bureau.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: Anthem (Article 51A(a)) beside Song (1950 statement)."
+   }
+  ],
+  "links": {
+   "register": [
+    "Judicial conduct — Restatement of Values of Judicial Life",
+    "Freedom of religion — Articles 25 and 26"
+   ],
+   "papers": [
+    "GS1: freedom struggle symbols",
+    "GS2: fundamental duties and rights"
+   ]
+  },
+  "trap": "Article 51A(a) names the National Flag and National Anthem, not the National Song.",
+  "checked": "2026-12-30"
+ },
+ "INTERPOL notices — Silver Notice for tracing criminal assets": {
+  "static": [
+   {
+    "text": "MHA is the nodal Ministry and Central Authority for mutual legal assistance in criminal matters.",
+    "url": "https://www.mea.gov.in/mutual-legal-assistance-in-criminal-matters"
+   },
+   {
+    "text": "Section 105 CrPC provided for reciprocal arrangements with foreign governments on summons and judicial processes.",
+    "url": "https://www.mea.gov.in/mutual-legal-assistance-in-criminal-matters"
+   },
+   {
+    "text": "The Fugitive Economic Offenders Act lets a Special Court declare an offender and confiscate property.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/4035/1/A2018-17.pdf"
+   },
+   {
+    "text": "Proceeds held abroad need foreign cooperation, so notices must feed into legal assistance requests.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/4035/1/A2018-17.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Silver Notice: an INTERPOL alert to locate and identify criminal assets abroad.",
+    "url": "https://www.drishtiias.com/pdf/1796388949.pdf"
+   },
+   {
+    "text": "Mutual legal assistance: formal cooperation between states to gather evidence and enforce orders.",
+    "url": "https://www.mea.gov.in/mutual-legal-assistance-in-criminal-matters"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Example]",
+    "text": "The Fugitive Economic Offenders Act lets a Special Court declare an offender and confiscate property.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/4035/1/A2018-17.pdf"
+   },
+   {
+    "tag": "[Data]",
+    "text": "The first Silver Notice came in a 52-country pilot that included India.",
+    "url": "https://visionias.in/current-affairs/monthly-magazine/2025-02-22/security/interpol"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: CBI request → INTERPOL notice → asset located → legal assistance → recovery."
+   }
+  ],
+  "links": {
+   "register": [
+    "India-Bangladesh — Hasina extradition request",
+    "Drug abuse — Nasha Mukt Bharat Abhiyaan"
+   ],
+   "papers": [
+    "GS2: international institutions",
+    "GS3: money laundering"
+   ]
+  },
+  "trap": "A notice is not an international arrest warrant. Red is for wanted persons; Silver is for tracing assets.",
+  "checked": "2026-12-30"
+ },
+ "Patent law — pre-grant opposition and proposed Patents Act changes": {
+  "static": [
+   {
+    "text": "Section 25(1) of the Patents Act, 1970 lets any person file a pre-grant opposition after publication and before grant.",
+    "url": "https://www.wipo.int/patent-judicial-guide/en/full-guide/india/6.2.2"
+   },
+   {
+    "text": "Post-grant opposition under Section 25(2) can be filed only by a 'person interested'.",
+    "url": "https://www.wipo.int/patent-judicial-guide/en/full-guide/india/6.2.2"
+   },
+   {
+    "text": "The Patents (Amendment) Act, 2005 opened pre-grant opposition to any person, earlier limited to persons interested.",
+    "url": "https://www.wipo.int/patent-judicial-guide/en/full-guide/india/6.2.2"
+   },
+   {
+    "text": "No time limit is prescribed after publication for filing a pre-grant opposition.",
+    "url": "https://www.wipo.int/patent-judicial-guide/en/full-guide/india/6.2.2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Pre-grant opposition: a challenge filed before a patent is granted.",
+    "url": "https://www.wipo.int/patent-judicial-guide/en/full-guide/india/6.2.2"
+   },
+   {
+    "text": "Person interested: one engaged in or promoting research in the field of the invention.",
+    "url": "https://www.wipo.int/patent-judicial-guide/en/full-guide/india/6.2.2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "The Patents (Amendment) Act, 2005 opened pre-grant opposition to any person, earlier limited to persons interested.",
+    "url": "https://www.wipo.int/patent-judicial-guide/en/full-guide/india/6.2.2"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Pre-grant opposition works as an extension of examination, so standing requirements are kept relaxed.",
+    "url": "https://www.wipo.int/patent-judicial-guide/en/full-guide/india/6.2.2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: application → publication → pre-grant opposition → grant → post-grant opposition."
+   }
+  ],
+  "links": {
+   "register": [
+    "IPR — data exclusivity and TRIPS Article 39.3",
+    "US Section 301 tariffs — structural excess capacity"
+   ],
+   "papers": [
+    "GS3: intellectual property rights",
+    "GS2: health and affordable medicines"
+   ]
+  },
+  "trap": "Any person may oppose before grant; only a person interested may oppose after grant.",
+  "checked": "2026-12-30"
+ },
+ "AI regulation — governance guidelines and the MeitY consultation": {
+  "static": [
+   {
+    "text": "India AI Governance Guidelines, February 2026, are anchored in seven sutras.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf"
+   },
+   {
+    "text": "The guidelines propose an AI Governance Group, a Technology and Policy Expert Committee and an AI Safety Institute.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf"
+   },
+   {
+    "text": "MeitY constituted the drafting committee for the AI governance framework in July 2025.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf"
+   },
+   {
+    "text": "The guidelines adopt a principle-based, techno-legal approach to AI governance.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Techno-legal approach: building legal requirements into technical design and tools.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf"
+   },
+   {
+    "text": "Sutra: a guiding principle in India's AI Governance Guidelines.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Committee]",
+    "text": "MeitY's drafting committee favoured principle-based governance that draws on existing laws.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf"
+   },
+   {
+    "tag": "[Data]",
+    "text": "India AI Governance Guidelines, February 2026, are anchored in seven sutras.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: AI Governance Group → expert committee → Safety Institute."
+   }
+  ],
+  "links": {
+   "register": [
+    "Online safety — MeitY consultation paper and platform accountability",
+    "Deepfakes and misinformation — IT Rules 2021 and takedown"
+   ],
+   "papers": [
+    "GS3: emerging technologies",
+    "GS2: regulation and governance"
+   ]
+  },
+  "trap": "The February 2026 guidelines are not a law; they rely on existing statutes.",
+  "checked": "2026-12-30"
+ },
+ "Bilateral Investment Treaties — Model BIT 2015 and its revision": {
+  "static": [
+   {
+    "text": "The Union Cabinet approved India's revised Model BIT text on 16 December 2015.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=133412&reg=48&lang=2"
+   },
+   {
+    "text": "The Model BIT makes investors exhaust local remedies before starting international arbitration.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=133412&reg=48&lang=2"
+   },
+   {
+    "text": "The India-UAE BIT, in force since 31 August 2024, cut the local-remedies period to three years.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2062692&reg=48&lang=2"
+   },
+   {
+    "text": "The Model BIT limits an arbitral tribunal to awarding monetary compensation.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=133412&reg=48&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Bilateral Investment Treaty: a treaty protecting investments of each country's investors in the other.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=133412&reg=48&lang=2"
+   },
+   {
+    "text": "Exhaustion of local remedies: using domestic courts first before international arbitration.",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=133412&reg=48&lang=2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "The UAE is India's seventh largest FDI source, with about $19 billion from April 2000 to June 2024.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2062692&reg=48&lang=2"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The UAE treaty carves out taxation, local government and government procurement from its scope.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2062692&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: dispute → local remedies → international arbitration → monetary award."
+   }
+  ],
+  "links": {
+   "register": [
+    "FDI — land-border countries and beneficial ownership",
+    "India-EU FTA — market access and safeguards"
+   ],
+   "papers": [
+    "GS2: agreements affecting India",
+    "GS3: investment and growth"
+   ]
+  },
+  "trap": "The 2015 text is a model, not a treaty in force; each signed treaty may differ, as the UAE one does.",
+  "checked": "2026-12-30"
+ },
+ "Indigenous inhabitants register — Nagaland RIIN Bill and Article 371A": {
+  "static": [
+   {
+    "text": "Article 371A protects Naga religious and social practices, customary law and land ownership and transfer.",
+    "url": "https://www.mea.gov.in/Images/pdf1/Part21.pdf"
+   },
+   {
+    "text": "Acts of Parliament on those subjects apply to Nagaland only if its Assembly so resolves.",
+    "url": "https://www.mea.gov.in/Images/pdf1/Part21.pdf"
+   },
+   {
+    "text": "Under Article 342(2), only Parliament can add or remove tribes from a Scheduled Tribes list by law.",
+    "url": "https://ncst.nic.in/page/scheduling-and-de-scheduling-of-tribes"
+   },
+   {
+    "text": "A State register cannot alter Scheduled Tribe status, which Article 342(2) leaves to Parliament.",
+    "url": "https://ncst.nic.in/page/scheduling-and-de-scheduling-of-tribes"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Register of indigenous inhabitants: an official list deciding who counts as original residents of a State.",
+    "url": "https://visionias.in/current-affairs/news-today/2026-12-25/polity-and-governance/nagaland-indigenous-inhabitant-registry-bill-referred-to-select-committee"
+   },
+   {
+    "text": "Select Committee: a House committee that examines a particular Bill in detail.",
+    "url": "https://visionias.in/current-affairs/news-today/2026-12-25/polity-and-governance/nagaland-indigenous-inhabitant-registry-bill-referred-to-select-committee"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Example]",
+    "text": "Article 371A's protection of land makes the definition of an indigenous inhabitant consequential.",
+    "url": "https://www.mea.gov.in/Images/pdf1/Part21.pdf"
+   },
+   {
+    "tag": "[Report]",
+    "text": "Under Article 342(2), only Parliament can add or remove tribes from a Scheduled Tribes list by law.",
+    "url": "https://ncst.nic.in/page/scheduling-and-de-scheduling-of-tribes"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: Article 371A protection → State register → effect on land and jobs → Article 342 limit."
+   }
+  ],
+  "links": {
+   "register": [
+    "Scheduled Tribes — Article 342 and status after conversion",
+    "Reservation — conversion and backward class status"
+   ],
+   "papers": [
+    "GS2: special provisions for States",
+    "GS1: tribal communities"
+   ]
+  },
+  "trap": "Article 371A shields Naga customary law and land; it does not let the State alter the Scheduled Tribes list.",
+  "checked": "2026-12-30"
  }
 }
