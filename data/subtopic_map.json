@@ -2165,5 +2165,52 @@
  "Sports governance — Khelo India and National Sports Tribunal": {
   "mts": [],
   "checked": "2026-12-30"
+ },
+ "State flags — Flag Code and constitutional position": {
+  "mts": [],
+  "checked": "2026-12-30"
+ },
+ "Gharial — survey, protection status and river habitat": {
+  "mts": [
+   "ENV-003",
+   "ENV-004",
+   "ENV-009"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Human–wildlife conflict — State-specific disaster status": {
+  "mts": [
+   "ENV-008"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Rare diseases — National Policy for Rare Diseases 2021": {
+  "mts": [
+   "SJ-011"
+  ],
+  "checked": "2026-12-30"
+ },
+ "FDI — land-border countries and beneficial ownership": {
+  "mts": [],
+  "checked": "2026-12-30"
+ },
+ "Medical regulation — State power over practice qualifications": {
+  "mts": [
+   "POL-035",
+   "POL-031",
+   "SJ-016"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Judicial independence — Poland Tribunal crisis and Indian lessons": {
+  "mts": [
+   "POL-075",
+   "POL-048"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Anti-doping — National Anti-Doping (Amendment) Bill, 2026": {
+  "mts": [],
+  "checked": "2026-12-30"
  }
 }

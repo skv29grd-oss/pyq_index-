@@ -10500,5 +10500,1016 @@
   },
   "trap": "Transit passage cannot be suspended, unlike innocent passage in territorial sea.",
   "checked": "2026-12-30"
+ },
+ "Fiscal consolidation — FRBM targets and debt anchor": {
+  "static": [
+   {
+    "text": "The FRBM Act, 2003 was amended in 2018 to carry both fiscal deficit and debt targets.",
+    "url": "https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf"
+   },
+   {
+    "text": "The Act limits the Centre’s fiscal deficit to 3% of GDP by 31 March 2021.",
+    "url": "https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf"
+   },
+   {
+    "text": "Debt goals: general government 60% and Centre 40% of GDP by 31 March 2025.",
+    "url": "https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf"
+   },
+   {
+    "text": "The 2018 changes followed the FRBM Review Committee chaired by N.K. Singh.",
+    "url": "https://prsindia.org/policy/monthly-policy-review/march-2018"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Debt anchor: the debt-to-GDP ratio used as the medium-term target that guides annual deficits.",
+    "url": "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap02.pdf"
+   },
+   {
+    "text": "Revenue deficit: borrowing that meets revenue spending and creates no assets.",
+    "url": "https://prsindia.org/files/budget/Finance_of_the_Central_Government_2019-20_to_2024-25.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "The Centre’s medium-term goal is a debt-to-GDP ratio of 50±1% by FY31.",
+    "url": "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap02.pdf"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Fiscal deficit is currently the only operational target for consolidation.",
+    "url": "https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: debt anchor → annual fiscal deficit path → revenue vs capital spending."
+   },
+   {
+    "tag": "[Committee]",
+    "text": "Fiscal Council: an independent public institution promoting sustainable public finances through non-partisan scrutiny; the 15th Finance Commission advocated one.",
+    "url": "https://drive.google.com/file/d/1caSosKChZqUK8f1U7aV_0vISy0ZAjGM1/view",
+    "note": "Economy_Mains_Notes_lyst1784462825185.pdf, p.30"
+   }
+  ],
+  "links": {
+   "register": [
+    "Public Accounts Committee — CAG audit follow-up",
+    "Fertiliser subsidy — NBS Rabi 2026-27"
+   ],
+   "papers": [
+    "GS3: government budgeting",
+    "Essay: intergenerational equity"
+   ]
+  },
+  "trap": "FRBM's 3% is the Centre's fiscal deficit; 60% is general government debt, 40% the Centre's.",
+  "checked": "2026-12-30"
+ },
+ "Gharial — survey, protection status and river habitat": {
+  "static": [
+   {
+    "text": "Gharial is Critically Endangered on the IUCN Red List.",
+    "url": "https://v1.wii.gov.in/nmcg/priority-species/reptiles/gharial"
+   },
+   {
+    "text": "It is listed in Schedule I of the Wild Life (Protection) Act and CITES Appendix I.",
+    "url": "https://v1.wii.gov.in/nmcg/priority-species/reptiles/gharial"
+   },
+   {
+    "text": "Gharials live only in rivers with deep, clear, fast-flowing water.",
+    "url": "https://v1.wii.gov.in/nmcg/priority-species/reptiles/gharial"
+   },
+   {
+    "text": "Adult males carry a bulb-like “ghara” at the tip of the snout.",
+    "url": "https://v1.wii.gov.in/nmcg/priority-species/reptiles/gharial"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Critically Endangered: the IUCN category given to the gharial.",
+    "url": "https://v1.wii.gov.in/nmcg/priority-species/reptiles/gharial"
+   },
+   {
+    "text": "Schedule I: listing in the Wild Life (Protection) Act that applies to the gharial.",
+    "url": "https://v1.wii.gov.in/nmcg/priority-species/reptiles/gharial"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Researchers put the gharial’s population decline at over 95%.",
+    "url": "https://wii.gov.in/uploads/media/pdf/announcements/37ars_programme_abstract.pdf"
+   },
+   {
+    "tag": "[Report]",
+    "text": "A National Action Plan for Gharial (2027–2036) has been released through the Wildlife Institute of India.",
+    "url": "https://wii.gov.in/news"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: clear deep river → nesting sandbank → hatchling survey → protection."
+   },
+   {
+    "tag": "[Data]",
+    "text": "The first synchronised multi-state survey (May–June 2026) recorded 510 nests and 9,449 hatchlings.",
+    "url": "https://wii.gov.in/uploads/media/pdf/announcements/37ars_programme_abstract.pdf"
+   }
+  ],
+  "links": {
+   "register": [
+    "Human–wildlife conflict — State-specific disaster status",
+    "Interlinking of rivers — National Perspective Plan"
+   ],
+   "papers": [
+    "GS3: biodiversity conservation",
+    "Essay: rivers as living systems"
+   ]
+  },
+  "trap": "Gharial is a fish-eating freshwater crocodilian, distinct from the mugger and the saltwater crocodile.",
+  "checked": "2026-12-30"
+ },
+ "Judicial independence — Poland Tribunal crisis and Indian lessons": {
+  "static": [
+   {
+    "text": "The 99th Amendment and NJAC Act, 2014 were struck down on 16 October 2015.",
+    "url": "https://prsindia.org/theprsblog/rethinking-judicial-appointments-collegium-vs-commission"
+   },
+   {
+    "text": "The collegium system stems from the Second Judges case (1993) and the Third Judges case (1998).",
+    "url": "https://api.sci.gov.in/supremecourt/2017/33352/33352_2017_Judgement_28-Mar-2018.pdf"
+   },
+   {
+    "text": "NJAC would have had the CJI, two senior SC judges, the Law Minister and two eminent persons.",
+    "url": "https://prsindia.org/theprsblog/rethinking-judicial-appointments-collegium-vs-commission"
+   },
+   {
+    "text": "Supreme Court strength has risen from 8 judges in 1950 to 34 in 2019 and 38 in 2026.",
+    "url": "https://www.sci.gov.in/about-department/history/"
+   },
+   {
+    "text": "Fourth Judges Case (2015): 99th Amendment and NJAC Act struck down; judicial primacy held to be basic structure; revised MoP still unresolved.",
+    "url": "https://drive.google.com/file/d/1uC5jg2WZ1K1OiSL2PcV7AnSADZK5kSW5/view",
+    "note": "Indian_Polity_Mains_Part_3_lyst1783430718457.pdf, p.36"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Collegium: the judge-led appointment system arising from the Second (1993) and Third (1998) Judges cases.",
+    "url": "https://api.sci.gov.in/supremecourt/2017/33352/33352_2017_Judgement_28-Mar-2018.pdf"
+   },
+   {
+    "text": "Reiteration: a recommendation the collegium repeats after reconsideration binds the government.",
+    "url": "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Judgment]",
+    "text": "In SCAORA (2015), the SC struck down NJAC to protect judicial independence from executive influence.",
+    "url": "https://digiscr.sci.gov.in/view_judgment?id=MTQzODY%3D"
+   },
+   {
+    "tag": "[Data]",
+    "text": "On 1 November 2026 the Allahabad High Court had 104 judges against a sanctioned 160, a vacancy of 56.",
+    "url": "https://www.doj.gov.in/static/uploads/2026/11/d7c875ba19987baa5298027cdcc3ea19.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: collegium → Law Ministry → President; one reconsideration, then binding."
+   },
+   {
+    "text": "Reform line: NJAC-like reforms with judicial primacy; build Collegium-government consensus on appointment transparency.",
+    "url": "https://drive.google.com/file/d/1YaK4vmTcePHbbuZATphJwe4CjSJxJWYU/view",
+    "note": "Indian_Polity_Mains_PART_1__1__lyst1783308065694.pdf, p.21",
+    "tag": "[Committee]"
+   }
+  ],
+  "links": {
+   "register": [
+    "Judicial appointments — collegium system",
+    "Judicial appointments — elevation of judicial officers to High Courts"
+   ],
+   "papers": [
+    "GS4: constitutional morality",
+    "Essay: independent institutions and democracy"
+   ]
+  },
+  "trap": "NJAC came by the 99th Amendment and was struck down in 2015; the collegium is judge-made, not in the text.",
+  "checked": "2026-12-30"
+ },
+ "Elections — AI-generated content, IT Rules and ECI directions": {
+  "static": [
+   {
+    "text": "IT Rules were amended on 10 February 2026 to cover synthetically generated information, including deepfakes.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245053&reg=3&lang=1"
+   },
+   {
+    "text": "Takedown on a court or government order must now happen within 3 hours, earlier 36.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&lang=2&reg=48"
+   },
+   {
+    "text": "Complaints on intimate imagery and impersonation must be addressed within 2 hours.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&lang=2&reg=48"
+   },
+   {
+    "text": "ECI requires unlawful AI-generated election content to be acted upon within 3 hours of notice.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2253528&reg=3&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Synthetically generated information: the IT Rules term covering deepfake-type content.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245053&reg=3&lang=1"
+   },
+   {
+    "text": "Labelling duty: permissible AI-generated content must be marked and carry traceable metadata.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291671&reg=48&lang=2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Example]",
+    "text": "Parties and candidates must clearly label synthetic or AI-altered campaign content.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2253528&reg=3&lang=2"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Takedown on a court or government order must now happen within 3 hours, earlier 36.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&lang=2&reg=48"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: AI content → label → complaint or order → takedown window → appeal."
+   },
+   {
+    "text": "Gap line: the IT Act 2000 is outdated for AI and deepfakes.",
+    "url": "https://drive.google.com/file/d/1dE9BpTJlWEBmRwi2DvjaYujqN1jeL16b/view",
+    "note": "Governance_Short_Notes_lyst1783933235644.pdf, p.20",
+    "tag": "[Report]"
+   }
+  ],
+  "links": {
+   "register": [
+    "Deepfakes and misinformation — IT Rules 2021 and takedown",
+    "Children online — age limits and parental consent"
+   ],
+   "papers": [
+    "GS4: media ethics",
+    "Essay: truth in the digital age"
+   ]
+  },
+  "trap": "The 3-hour window follows a court or government order; intimate imagery and impersonation complaints have a 2-hour window.",
+  "checked": "2026-12-30"
+ },
+ "Medical regulation — State power over practice qualifications": {
+  "static": [
+   {
+    "text": "Medical education is Entry 25 of the Concurrent List, subject to Entry 66 of the Union List.",
+    "url": "https://api.sci.gov.in/supremecourt/2018/8366/8366_2018_33_1501_23732_Judgement_31-Aug-2020.pdf"
+   },
+   {
+    "text": "Entry 66, List I covers coordination and determination of standards in higher education.",
+    "url": "https://api.sci.gov.in/supremecourt/2018/8366/8366_2018_33_1501_23732_Judgement_31-Aug-2020.pdf"
+   },
+   {
+    "text": "Pith and substance looks at a law’s true nature to decide which List it falls in.",
+    "url": "https://api.sci.gov.in/supremecourt/2015/881/881_2015_9_1507_58088_Judgement_19-Dec-2024.pdf"
+   },
+   {
+    "text": "Mukhtiar Chand (1998) examined whether integrated Ayurveda and Unani holders may prescribe allopathic medicines.",
+    "url": "https://api.sci.gov.in/jonew/judis/12966.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Pith and substance: test of a law's true nature to decide which List it falls in.",
+    "url": "https://api.sci.gov.in/supremecourt/2015/881/881_2015_9_1507_58088_Judgement_19-Dec-2024.pdf"
+   },
+   {
+    "text": "Concurrent List Entry 25: medical education, subject to Union List Entry 66.",
+    "url": "https://api.sci.gov.in/supremecourt/2018/8366/8366_2018_33_1501_23732_Judgement_31-Aug-2020.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Judgment]",
+    "text": "The Supreme Court (2020) held States keep Entry 25 powers though these yield to Union standards.",
+    "url": "https://api.sci.gov.in/supremecourt/2018/8366/8366_2018_33_1501_23732_Judgement_31-Aug-2020.pdf"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "Pith and substance lets courts test whether a State health law really regulates a Union-controlled qualification.",
+    "url": "https://api.sci.gov.in/supremecourt/2015/881/881_2015_9_1507_58088_Judgement_19-Dec-2024.pdf"
+   },
+   {
+    "tag": "[Data]",
+    "text": "Expand trained doctors: Cabinet approved over 10,000 new medical seats at ₹15,034 crore (September 2025).",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2172069&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: State Entry 25 → yields to Union Entry 66 standards."
+   }
+  ],
+  "links": {
+   "register": [
+    "Parliamentary questions — admissibility and Question Hour",
+    "Medical education — MBBS seats and health financing"
+   ],
+   "papers": [
+    "GS2: health as a social sector",
+    "GS4: patient safety"
+   ]
+  },
+  "trap": "Medical education is Concurrent; standards in higher education are Union List.",
+  "checked": "2026-12-30"
+ },
+ "FDI — land-border countries and beneficial ownership": {
+  "static": [
+   {
+    "text": "Press Note 3 (17 April 2020) puts investors from land-border countries on the government route.",
+    "url": "https://www.dpiit.gov.in/static/uploads/2025/07/c7586a2dee61bf88f73512a46d8a9ab1.pdf"
+   },
+   {
+    "text": "The rule also applies where the beneficial owner is in, or a citizen of, such a country.",
+    "url": "https://www.dpiit.gov.in/static/uploads/2025/07/c7586a2dee61bf88f73512a46d8a9ab1.pdf"
+   },
+   {
+    "text": "Pakistani investors cannot enter defence, space or atomic energy even with approval.",
+    "url": "https://www.dpiit.gov.in/static/uploads/2025/07/c7586a2dee61bf88f73512a46d8a9ab1.pdf"
+   },
+   {
+    "text": "The 2026 change defines Beneficial Owner using criteria under the PMLA Rules, 2005.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237806&reg=3&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Government route: foreign investment that needs prior government approval.",
+    "url": "https://www.dpiit.gov.in/static/uploads/2025/07/c7586a2dee61bf88f73512a46d8a9ab1.pdf"
+   },
+   {
+    "text": "Beneficial owner: defined in the 2026 change using criteria under the PMLA Rules, 2005.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237806&reg=3&lang=2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Example]",
+    "text": "PN3 was brought to curb opportunistic takeovers of Indian firms during COVID-19.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1808806"
+   },
+   {
+    "tag": "[Data]",
+    "text": "The 2026 amendment also provides expedited clearance for investments in specific sectors.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352952&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: investor → beneficial owner test → automatic or government route."
+   }
+  ],
+  "links": {
+   "register": [
+    "India-US interim trade agreement",
+    "Exports — Foreign Trade Policy 2023, RoDTEP"
+   ],
+   "papers": [
+    "GS3: investment models",
+    "Essay: economic security"
+   ]
+  },
+  "trap": "Press Note 3 covers beneficial owners too, not only the direct investor.",
+  "checked": "2026-12-30"
+ },
+ "Anti-doping — National Anti-Doping (Amendment) Bill, 2026": {
+  "static": [
+   {
+    "text": "The National Anti-Doping Act, 2022 gives effect to the UNESCO Convention against doping in sport.",
+    "url": "https://prsindia.org/billtrack/the-national-anti-doping-amendment-bill-2026"
+   },
+   {
+    "text": "The 2022 Act made NADA a statutory body headed by a centrally appointed Director General.",
+    "url": "https://prsindia.org/theprsblog/lok-sabha-passes-a-bill-to-regulate-doping-in-sports"
+   },
+   {
+    "text": "The 2025 amendment moved the power to form the Appeal Panel to the Centre.",
+    "url": "https://prsindia.org/files/policy/policy_annual_policy_review/Monthly%20Policy%20Review/2025-07-01/MPR_July_2025.pdf"
+   },
+   {
+    "text": "NADA’s independence from government is a long-standing concern under WADA standards.",
+    "url": "https://prsindia.org/theprsblog/lok-sabha-passes-a-bill-to-regulate-doping-in-sports"
+   }
+  ],
+  "terms": [
+   {
+    "text": "NADA: statutory anti-doping body headed by a centrally appointed Director General.",
+    "url": "https://prsindia.org/theprsblog/lok-sabha-passes-a-bill-to-regulate-doping-in-sports"
+   },
+   {
+    "text": "Appeal Panel: the body the 2025 amendment let the Centre constitute.",
+    "url": "https://prsindia.org/files/policy/policy_annual_policy_review/Monthly%20Policy%20Review/2025-07-01/MPR_July_2025.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Proposed: up to 5 years and ₹2 lakh fine for trafficking or administering prohibited substances.",
+    "url": "https://prsindia.org/billtrack/the-national-anti-doping-amendment-bill-2026"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The National Anti-Doping Act, 2022 gives effect to the UNESCO Convention against doping in sport.",
+    "url": "https://prsindia.org/billtrack/the-national-anti-doping-amendment-bill-2026"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: testing → disciplinary panel → appeal panel → arbitration."
+   }
+  ],
+  "links": {
+   "register": [
+    "Sports governance — Khelo India and National Sports Tribunal",
+    "Parliamentary committees — Department-Related Standing Committees"
+   ],
+   "papers": [
+    "GS4: integrity in sport",
+    "Essay: sport and fairness"
+   ]
+  },
+  "trap": "The Act gives effect to the UNESCO anti-doping convention; WADA is a separate agency.",
+  "checked": "2026-12-30"
+ },
+ "Children online — age limits and parental consent": {
+  "static": [
+   {
+    "text": "The Digital Personal Data Protection Rules were notified on 14 November 2025.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf"
+   },
+   {
+    "text": "Under the DPDP Act, a child is anyone who has not completed 18 years.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1"
+   },
+   {
+    "text": "India’s DPDP Act requires verifiable parental consent to process a child’s personal data.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1"
+   },
+   {
+    "text": "NCPCR’s draft guidelines allow under-13 accounts only with verifiable parental consent.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&reg=48&lang=2"
+   },
+   {
+    "text": "DPDP framework has three actors: Data Principal (citizen), Data Fiduciary (collector) and Data Processor.",
+    "url": "https://drive.google.com/file/d/1dE9BpTJlWEBmRwi2DvjaYujqN1jeL16b/view",
+    "note": "Governance_Short_Notes_lyst1783933235644.pdf, p.22"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Child under the DPDP Act: anyone who has not completed 18 years.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1"
+   },
+   {
+    "text": "Verifiable parental consent: required before processing a child's personal data.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Under the DPDP Act, a child is anyone who has not completed 18 years.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1"
+   },
+   {
+    "tag": "[Example]",
+    "text": "NCPCR has put draft child-safety guidelines for social media and gaming platforms out for comment.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: age assurance → parental consent → safe defaults → no tracking."
+   }
+  ],
+  "links": {
+   "register": [
+    "Deepfakes and misinformation — IT Rules 2021 and takedown",
+    "Elections — AI-generated content, IT Rules and ECI directions"
+   ],
+   "papers": [
+    "GS4: duty of care of platforms",
+    "Essay: childhood in the digital age"
+   ]
+  },
+  "trap": "DPDP's age line is 18; NCPCR's under-13 rule is a draft guideline, not the Act.",
+  "checked": "2026-12-30"
+ },
+ "Informal urban housing — unauthorised colonies and tenure": {
+  "static": [
+   {
+    "text": "PM-UDAY (2019) confers ownership or transfer rights in 1,731 unauthorised colonies of Delhi.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1742258&reg=3&lang=2"
+   },
+   {
+    "text": "1,511 colonies are to be regularised on an “as is, where is” basis.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2249686&reg=3&lang=1"
+   },
+   {
+    "text": "Census 2011 found about 1.1 crore urban houses lying vacant.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1579860&reg=48&lang=2"
+   },
+   {
+    "text": "PMAY-U 2.0 targets an additional 1 crore EWS/LIG/MIG urban families.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2296797"
+   }
+  ],
+  "terms": [
+   {
+    "text": "As is, where is regularisation: conferring rights on the existing layout without redevelopment first.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2249686&reg=3&lang=1"
+   },
+   {
+    "text": "Affordable Rental Housing: the PMAY-U 2.0 component relevant to migrant tenants.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2296797"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Census 2011 found about 1.1 crore urban houses lying vacant.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1579860&reg=48&lang=2"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Delhi’s as-is regularisation also covers small convenience shops meeting road-width norms.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2249686&reg=3&lang=1"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: tenure → services → livelihood → rental supply."
+   }
+  ],
+  "links": {
+   "register": [
+    "Land acquisition — LARR Act 2013 and Gram Sabha consent",
+    "Urban housing — PMAY-U 2.0"
+   ],
+   "papers": [
+    "GS1: urbanisation",
+    "Essay: the right to the city"
+   ]
+  },
+  "trap": "PM-UDAY confers ownership or transfer rights in unauthorised colonies of Delhi; it is not a slum housing scheme.",
+  "checked": "2026-12-30"
+ },
+ "Horticulture — apple imports under the India-US trade deal": {
+  "static": [
+   {
+    "text": "Framework for an Interim Agreement announced 7 February 2026; broader US-India Bilateral Trade Agreement (BTA) talks were launched on 13 February 2025.",
+    "url": "https://www.commerce.gov.in/files/2026-02/UNITED%20STATES-INDIA%20JOINT%20STATEMENT%2007.02.2026.pdf"
+   },
+   {
+    "text": "India to eliminate or reduce tariffs on all US industrial goods and many food and agricultural products such as tree nuts and soybean oil.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224783&reg=3&lang=2"
+   },
+   {
+    "text": "Third advance estimates put 2025-26 horticulture output at 3,869.15 lakh tonnes.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2337301&reg=48&lang=2"
+   },
+   {
+    "text": "The Department of Agriculture and Farmers Welfare compiles horticulture advance estimates.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298435&reg=48&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Reversibility: a party may modify commitments if the other changes agreed tariffs.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224783&reg=3&lang=2"
+   },
+   {
+    "text": "Interim Agreement: a framework stage ahead of the wider Bilateral Trade Agreement.",
+    "url": "https://www.commerce.gov.in/files/2026-02/UNITED%20STATES-INDIA%20JOINT%20STATEMENT%2007.02.2026.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Third advance estimates put 2025-26 horticulture output at 3,869.15 lakh tonnes.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2337301&reg=48&lang=2"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Higher output can depress prices where storage and processing are weak.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2337301&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: tariff cut → imports → price effect → cold chain and safeguard response."
+   }
+  ],
+  "links": {
+   "register": [
+    "India-US interim trade agreement",
+    "Fertiliser subsidy — NBS Rabi 2026-27"
+   ],
+   "papers": [
+    "GS2: India-US relations",
+    "GS3: farm incomes"
+   ]
+  },
+  "trap": "The February 2026 framework is for an interim agreement, not a signed Bilateral Trade Agreement.",
+  "checked": "2026-12-30"
+ },
+ "Public Accounts Committee — CAG audit follow-up": {
+  "static": [
+   {
+    "text": "Article 148 provides for a Comptroller and Auditor General appointed by the President.",
+    "url": "https://legislative.gov.in/constitution-of-india/"
+   },
+   {
+    "text": "Article 151 requires CAG reports on Union accounts to be laid before Parliament.",
+    "url": "https://legislative.gov.in/constitution-of-india/"
+   },
+   {
+    "text": "The Public Accounts Committee examines CAG audit reports on Union government accounts.",
+    "url": "https://cag.gov.in/rly/new-delhi-ii/en/pages/single/6069"
+   },
+   {
+    "text": "The PAC is chaired by a member of the Opposition by convention.",
+    "url": "https://cag.gov.in/rly/new-delhi-ii/en/pages/single/6069"
+   },
+   {
+    "text": "Articles 148-151: CAG is the supreme audit institution; its reports are laid before Parliament or State Legislatures and examined by the PAC.",
+    "url": "https://drive.google.com/file/d/1YaK4vmTcePHbbuZATphJwe4CjSJxJWYU/view",
+    "note": "Indian_Polity_Mains_PART_1__1__lyst1783308065694.pdf, p.63"
+   },
+   {
+    "text": "Financial committees: Public Accounts Committee, Estimates Committee and Committee on Public Undertakings.",
+    "url": "https://drive.google.com/file/d/1uC5jg2WZ1K1OiSL2PcV7AnSADZK5kSW5/view",
+    "note": "Indian_Polity_Mains_Part_3_lyst1783430718457.pdf, p.15"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Audit para: a CAG observation on which ministries file action-taken notes.",
+    "url": "https://cag.gov.in/rly/new-delhi-ii/en/pages/single/6069"
+   },
+   {
+    "text": "Appropriation accounts: accounts the PAC scrutinises along with finance accounts and CAG reports.",
+    "url": "https://cag.gov.in/rly/new-delhi-ii/en/pages/single/6069"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Example]",
+    "text": "CAG reports feed the PAC, which seeks action-taken notes from ministries.",
+    "url": "https://cag.gov.in/rly/new-delhi-ii/en/pages/single/6069"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Non-appearance of State officials tests how far a parliamentary committee can compel States.",
+    "url": "https://cag.gov.in/rly/new-delhi-ii/en/pages/single/6069"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: CAG audit → report laid → PAC → action-taken notes."
+   },
+   {
+    "tag": "[Report]",
+    "text": "Article 151 requires CAG reports on Union accounts to be laid before Parliament.",
+    "url": "https://legislative.gov.in/constitution-of-india/"
+   }
+  ],
+  "links": {
+   "register": [
+    "Fiscal consolidation — FRBM targets and debt anchor",
+    "Parliamentary committees — Department-Related Standing Committees"
+   ],
+   "papers": [
+    "GS4: accountability of public money",
+    "Essay: institutions that check power"
+   ]
+  },
+  "trap": "PAC's Opposition chairmanship is a convention, not a constitutional rule.",
+  "checked": "2026-12-30"
+ },
+ "Land acquisition — LARR Act 2013 and Gram Sabha consent": {
+  "static": [
+   {
+    "text": "Consent needed: 80% of affected families for private companies, 70% for PPP; none for government projects.",
+    "url": "https://prsindia.org/billtrack/the-right-to-fair-compensation-and-transparency-in-land-acquisition-rehabilitation-and-resettlement-second-amendment-bill-2015"
+   },
+   {
+    "text": "LARR Act is Act No. 30 of 2013, dated 26 September 2013; it replaced the Land Acquisition Act, 1894.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/19895/1/the_right_to_fair_compensation_and_transparency_in_land_acquisition,_rehabilitation_and_resettlement_act,_2013..pdf"
+   },
+   {
+    "text": "Section 41(3): acquisition in Scheduled Areas needs prior consent of the Gram Sabha, Panchayats or autonomous District Councils.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1579747&reg=48&lang=2"
+   },
+   {
+    "text": "Compensation is up to four times market value in rural areas and twice in urban areas.",
+    "url": "https://prsindia.org/billtrack/the-right-to-fair-compensation-and-transparency-in-land-acquisition-rehabilitation-and-resettlement-bill-2013"
+   },
+   {
+    "text": "Every acquisition requires a Social Impact Assessment and rehabilitation and resettlement for those affected.",
+    "url": "https://prsindia.org/billtrack/the-right-to-fair-compensation-and-transparency-in-land-acquisition-rehabilitation-and-resettlement-bill-2013"
+   },
+   {
+    "text": "Compensation in rural areas is up to 4 times market value, in urban areas up to 2 times.",
+    "url": "https://drive.google.com/file/d/1nhw94jkLtWFk1MWiIZ-UdXpT5y_zYM5n/view",
+    "note": "Agriculture_Topper_notes_lyst1784691169005.pdf, p.16"
+   },
+   {
+    "text": "No one may be dispossessed until all payments are made and alternative sites are available.",
+    "url": "https://drive.google.com/file/d/1nhw94jkLtWFk1MWiIZ-UdXpT5y_zYM5n/view",
+    "note": "Agriculture_Topper_notes_lyst1784691169005.pdf, p.16"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Social Impact Assessment: mandatory study before every acquisition under the LARR Act.",
+    "url": "https://prsindia.org/billtrack/the-right-to-fair-compensation-and-transparency-in-land-acquisition-rehabilitation-and-resettlement-bill-2013"
+   },
+   {
+    "text": "Prior consent in Scheduled Areas: Gram Sabha, Panchayat or District Council approval under Section 41(3).",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1579747&reg=48&lang=2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Consent needed: 80% of affected families for private companies, 70% for PPP; none for government projects.",
+    "url": "https://prsindia.org/billtrack/the-right-to-fair-compensation-and-transparency-in-land-acquisition-rehabilitation-and-resettlement-second-amendment-bill-2015"
+   },
+   {
+    "tag": "[Committee]",
+    "text": "PRS noted the five exempted categories are broad; keep SIA and consent as the default for public-purpose projects.",
+    "url": "https://prsindia.org/billtrack/prs-products/prs-legislative-brief-2459"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The 2015 amendment Bill sought to exempt defence, rural infrastructure, affordable housing, industrial corridors and PPP infrastructure from SIA and consent.",
+    "url": "https://prsindia.org/billtrack/prs-products/prs-legislative-brief-2459"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: SIA → consent → compensation → rehabilitation → possession."
+   }
+  ],
+  "links": {
+   "register": [
+    "PESA Act — Gram Sabha powers in Fifth Schedule areas",
+    "Informal urban housing — unauthorised colonies and tenure",
+    "Niyamgiri — gram sabha consent and Forest Rights Act"
+   ],
+   "papers": [
+    "GS1: displacement",
+    "GS4: justice for affected families"
+   ]
+  },
+  "trap": "No consent requirement for government's own projects; 80% private, 70% PPP.",
+  "checked": "2026-12-30"
+ },
+ "Rare diseases — National Policy for Rare Diseases 2021": {
+  "static": [
+   {
+    "text": "The National Policy for Rare Diseases was launched in March 2021.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352965&reg=48&lang=1"
+   },
+   {
+    "text": "It now covers 68 rare diseases.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352965&reg=48&lang=1"
+   },
+   {
+    "text": "Assistance is up to ₹50 lakh per patient at notified Centres of Excellence.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352965&reg=48&lang=1"
+   },
+   {
+    "text": "Diseases are classed into Groups 1, 2 and 3.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1846230"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Centre of Excellence: notified hospital where rare-disease assistance is given.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352965&reg=48&lang=1"
+   },
+   {
+    "text": "Groups 1, 2, 3: the policy's classification of rare diseases by treatment type.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1846230"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Assistance was raised from ₹20 lakh to ₹50 lakh in August 2022.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257977&reg=3&lang=1"
+   },
+   {
+    "tag": "[Data]",
+    "text": "There are 16 notified Centres of Excellence for treatment.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352965&reg=48&lang=1"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Prioritise prevention and screening alongside treatment funding, as the policy envisages.",
+    "url": "https://rarediseases.mohfw.gov.in/uploads/Content/1624967837_Final-NPRD-2021.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: screening → diagnosis → group → Centre of Excellence → assistance."
+   }
+  ],
+  "links": {
+   "register": [
+    "Medical regulation — State power over practice qualifications",
+    "Health insurance — AB PM-JAY at eight years"
+   ],
+   "papers": [
+    "GS4: allocating scarce health funds",
+    "Essay: health equity"
+   ]
+  },
+  "trap": "Assistance is per patient up to ₹50 lakh at Centres of Excellence, not open-ended.",
+  "checked": "2026-12-30"
+ },
+ "Human–wildlife conflict — State-specific disaster status": {
+  "static": [
+   {
+    "text": "Keralam became the first State to declare human-wildlife conflict a State-specific disaster (March 2024).",
+    "url": "https://moef.gov.in/uploads/pdf-uploads/pdf_6a9e9c18e9e392.52980925.pdf"
+   },
+   {
+    "text": "Central schemes pay ₹10 lakh ex gratia for death or permanent incapacitation by wild animals.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298058&reg=48&lang=1"
+   },
+   {
+    "text": "Grievous injury ex gratia under these schemes is ₹2 lakh.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298058&reg=48&lang=1"
+   },
+   {
+    "text": "The death ex gratia was raised from ₹5 lakh to ₹10 lakh in December 2023.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2035046&reg=3&lang=1"
+   }
+  ],
+  "terms": [
+   {
+    "text": "State-specific disaster: a State's own notification allowing disaster response for a local hazard.",
+    "url": "https://moef.gov.in/uploads/pdf-uploads/pdf_6a9e9c18e9e392.52980925.pdf"
+   },
+   {
+    "text": "Conflict hot-spot: an area mapped for recurring conflict under the 2021 advisory.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2035046&reg=3&lang=1"
+   },
+   {
+    "text": "HWC: interactions between humans and wildlife that negatively affect people, wildlife or the environment, typically arising from competition for space and resources.",
+    "url": "https://drive.google.com/file/d/1oqRvi7oGJMB6EoWLHar7LmJ58t2dCe54/view",
+    "note": "Environment_Ecology_UPSC_Mains_2026_Notes_lyst1785381565770.pdf, p.23"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Central schemes pay ₹10 lakh ex gratia for death or permanent incapacitation by wild animals.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298058&reg=48&lang=1"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Karnataka reports 6,395 elephants, the most of any State.",
+    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/karnataka-declares-human-wildlife-conflict-state-natural-calamity"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: hot-spot mapping → early warning → rapid response → ex gratia → corridors."
+   }
+  ],
+  "links": {
+   "register": [
+    "Gharial — survey, protection status and river habitat",
+    "Forest Rights Act 2006 — 20 years, titles and Gram Sabha"
+   ],
+   "papers": [
+    "GS3: conservation versus livelihoods",
+    "Essay: coexistence with nature"
+   ]
+  },
+  "trap": "State-specific disaster status is a State decision; wildlife itself is on the Concurrent List.",
+  "checked": "2026-12-30"
+ },
+ "State flags — Flag Code and constitutional position": {
+  "static": [
+   {
+    "text": "The Flag Code of India took effect on 26 January 2002.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1847514&reg=48&lang=2"
+   },
+   {
+    "text": "No other flag may be placed higher than, above or beside the National Flag.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1832937"
+   },
+   {
+    "text": "National Flag use is governed by the Flag Code and the Prevention of Insults to National Honour Act, 1971.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1832937"
+   },
+   {
+    "text": "Article 51A(a) makes respecting the Constitution, National Flag and National Anthem a Fundamental Duty.",
+    "url": "https://legislative.gov.in/constitution-of-india/"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Precedence: no flag may be placed higher than, above or beside the National Flag.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1832937"
+   },
+   {
+    "text": "Flag Code: the 2002 code that governs National Flag use along with the 1971 Act.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1832937"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Example]",
+    "text": "The 1952 Delhi Agreement recognised a Jammu and Kashmir State flag beside the National Flag.",
+    "url": "https://www.nextias.com/ca/current-affairs/24-12-2026/concept-of-state-flags"
+   },
+   {
+    "tag": "[Data]",
+    "text": "The Flag Code of India took effect on 26 January 2002.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1847514&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: National Flag above; any State symbol subordinate."
+   }
+  ],
+  "links": {
+   "register": [
+    "NHRC — composition and GANHRI accreditation",
+    "Renaming States — Article 3, Paschim Banga"
+   ],
+   "papers": [
+    "GS1: regionalism",
+    "Essay: unity in diversity"
+   ]
+  },
+  "trap": "The Constitution neither bars nor provides for a State flag; Article 51A(a) concerns respect for national symbols.",
+  "checked": "2026-12-30"
+ },
+ "Barabar and Nagarjuni caves — Mauryan rock-cut architecture": {
+  "static": [
+   {
+    "text": "An Ashokan inscription records dedication of a cave to the Ājīvikas.",
+    "url": "https://whc.unesco.org/en/tentativelists/7065/"
+   },
+   {
+    "text": "The group includes Lomas Rishi, Sudama and Gopi caves.",
+    "url": "https://asi.nic.in/pdf/CPM_List.pdf"
+   },
+   {
+    "text": "The caves are in Bihar’s Jehanabad district.",
+    "url": "https://asi.nic.in/pdf/CPM_List.pdf"
+   },
+   {
+    "text": "The caves are Centrally Protected Monuments under ASI.",
+    "url": "https://asi.nic.in/pdf/CPM_List.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Tentative List: an inventory of sites a State intends to nominate to UNESCO.",
+    "url": "https://whc.unesco.org/en/statesparties/in/"
+   },
+   {
+    "text": "Ājīvikas: the sect to which an Ashokan inscription dedicates a cave.",
+    "url": "https://whc.unesco.org/en/tentativelists/7065/"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Example]",
+    "text": "Ashoka’s grant to the Ājīvikas shows royal patronage beyond Buddhism.",
+    "url": "https://whc.unesco.org/en/tentativelists/7065/"
+   },
+   {
+    "tag": "[Data]",
+    "text": "The caves are in Bihar’s Jehanabad district.",
+    "url": "https://asi.nic.in/pdf/CPM_List.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: rock-cut tradition: Barabar → later Buddhist chaitya and vihara caves."
+   }
+  ],
+  "links": {
+   "register": [
+    "UNESCO World Heritage — India's Tentative List",
+    "Intangible cultural heritage — Henna on UNESCO Representative List"
+   ],
+   "papers": [
+    "GS1: art and architecture",
+    "Essay: heritage and identity"
+   ]
+  },
+  "trap": "Barabar caves were given to Ājīvikas, not Buddhists; Tentative List is not World Heritage status.",
+  "checked": "2026-12-30"
  }
 }
