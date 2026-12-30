@@ -15439,5 +15439,711 @@
   },
   "trap": "MEE scores management quality, not the area protected.",
   "checked": "2026-12-30"
+ },
+ "Right to be forgotten — Article 21 informational privacy": {
+  "static": [
+   {
+    "text": "A nine-judge Bench in K.S. Puttaswamy (24 August 2017) held privacy part of the right to life and personal liberty under Article 21.",
+    "url": "https://www.sci.gov.in/landmark-judgment-summaries/?judgment_year=2017"
+   },
+   {
+    "text": "Section 12 of the DPDP Act, 2023 gives a right to correction, completion, updating and erasure of personal data.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf"
+   },
+   {
+    "text": "Section 8(7) requires erasure when consent is withdrawn or the purpose ends, unless law requires retention.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf"
+   },
+   {
+    "text": "The DPDP Act excludes personal data that the Data Principal has herself made publicly available.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Right to be forgotten: a claim to stop personal information staying searchable once its purpose is over.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf"
+   },
+   {
+    "text": "Data Principal: the individual to whom the personal data relates.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Judgment]",
+    "text": "Puttaswamy (2017) recognised privacy under Article 21 and the other freedoms guaranteed by Part III.",
+    "url": "https://www.sci.gov.in/landmark-judgment-summaries/?judgment_year=2017"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Frame court rules for name-masking of acquitted persons while keeping judgments accessible by case number.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: privacy (Article 21) ↔ balance ↔ open justice and free speech."
+   }
+  ],
+  "links": {
+   "register": [
+    "Privacy — biometric surveillance and DPDP Act",
+    "Privacy and press freedom — DPDP Act and journalism"
+   ],
+   "papers": [
+    "GS2: fundamental rights",
+    "GS2: judiciary"
+   ]
+  },
+  "trap": "DPDP's erasure right is not automatic for court judgments: courts' judicial processing is exempted by Section 17.",
+  "checked": "2026-12-30"
+ },
+ "Air pollution — WHO air quality guidelines 2021": {
+  "static": [
+   {
+    "text": "WHO's 2021 guideline for PM2.5 is 5 µg/m³ annual and 15 µg/m³ for 24 hours.",
+    "url": "https://www.who.int/news/item/07-09-2022-who-releases-new-repository-of-resources-for-air-quality-management"
+   },
+   {
+    "text": "WHO's 2021 guideline for PM10 is 15 µg/m³ annual and 45 µg/m³ for 24 hours.",
+    "url": "https://www.who.int/news/item/07-09-2022-who-releases-new-repository-of-resources-for-air-quality-management"
+   },
+   {
+    "text": "WHO guidelines cover PM2.5, PM10, ozone, nitrogen dioxide, sulphur dioxide and carbon monoxide.",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/who-global-air-quality-guidelines"
+   },
+   {
+    "text": "In 2023, 99% of people lived where PM2.5 exceeded the WHO guideline level.",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/who-global-air-quality-guidelines"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Interim target: a stepping-stone concentration for highly polluted places on the way to the guideline.",
+    "url": "https://iris.who.int/server/api/core/bitstreams/551b515e-2a32-4e1a-a58c-cdaecd395b19/content"
+   },
+   {
+    "text": "Guideline level: a health-based, non-binding recommended limit.",
+    "url": "https://iris.who.int/server/api/core/bitstreams/551b515e-2a32-4e1a-a58c-cdaecd395b19/content"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "WHO's interim targets for annual PM2.5 step down through 35, 25, 15 and 10 µg/m³.",
+    "url": "https://iris.who.int/server/api/core/bitstreams/551b515e-2a32-4e1a-a58c-cdaecd395b19/content"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Adopt interim targets with city deadlines and pair them with cross-government action and capacity building.",
+    "url": "https://www.who.int/news/item/07-09-2022-who-releases-new-repository-of-resources-for-air-quality-management"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: emissions + weather → concentration → exposure → health burden."
+   }
+  ],
+  "links": {
+   "register": [
+    "Air pollution — GRAP and CAQM in Delhi-NCR",
+    "Air pollution — CPCB plans to capture peak PM levels"
+   ],
+   "papers": [
+    "GS3: environmental pollution",
+    "GS1: climatology"
+   ]
+  },
+  "trap": "WHO values are recommendations, not Indian law; India's standards are set separately and are more lenient.",
+  "checked": "2026-12-30"
+ },
+ "Virtual digital assets — tax, PMLA and the regulation gap": {
+  "static": [
+   {
+    "text": "Section 115BBH taxes income from transfer of virtual digital assets at 30%.",
+    "url": "https://www.incometaxindia.gov.in/w/section-115bbh-5"
+   },
+   {
+    "text": "No deduction other than cost of acquisition is allowed, and VDA losses cannot be set off.",
+    "url": "https://www.incometaxindia.gov.in/w/section-115bbh-5"
+   },
+   {
+    "text": "VDA service providers must register with FIU-IND as reporting entities under PMLA, 2002.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308131&reg=48&lang=2"
+   },
+   {
+    "text": "PMLA obligations on VDA service providers do not depend on physical presence in India.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308131&reg=48&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Virtual digital asset: a crypto token or NFT taxed under a separate regime.",
+    "url": "https://www.incometaxindia.gov.in/w/section-115bbh-5"
+   },
+   {
+    "text": "Reporting entity: a business with anti-money-laundering duties under PMLA.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308131&reg=48&lang=2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "The ED has attached, seized or frozen ₹4,209.74 crore in crypto-related cases under PMLA.",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU309_hUU4jL.pdf"
+   },
+   {
+    "tag": "[Example]",
+    "text": "FIU-IND imposed a ₹9.27 crore penalty on Bybit for serving Indian users without registration.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2098153&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: exchange → FIU-IND registration → due diligence → suspicious report → ED action."
+   }
+  ],
+  "links": {
+   "register": [
+    "Cyber fraud — digital arrests and financial frauds",
+    "Customer liability — unauthorised electronic banking transactions"
+   ],
+   "papers": [
+    "GS3: money-laundering",
+    "GS3: Indian economy"
+   ]
+  },
+  "trap": "Taxing and PMLA coverage do not make crypto legal tender or a regulated financial product.",
+  "checked": "2026-12-30"
+ },
+ "Illegal mining — Mining Surveillance System and MMDR Section 23C": {
+  "static": [
+   {
+    "text": "The satellite-based Mining Surveillance System has been operational since 2016.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2078361"
+   },
+   {
+    "text": "Section 23C of the MMDR Act, 1957 empowers State governments to make rules against illegal mining.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2078361"
+   },
+   {
+    "text": "IBM developed the Mining Surveillance System with BISAG under the Ministry of Electronics and IT.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1778467&reg=48&lang=2"
+   },
+   {
+    "text": "The system checks up to 500 metres around a mining lease boundary for excavation activity.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1778467&reg=48&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Trigger: a satellite-detected suspicious excavation sent for field verification.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1778467&reg=48&lang=2"
+   },
+   {
+    "text": "Lease buffer: the 500-metre zone around a lease checked for excavation.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1778467&reg=48&lang=2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "The system checks up to 500 metres around a mining lease boundary for excavation activity.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1778467&reg=48&lang=2"
+   },
+   {
+    "tag": "[Example]",
+    "text": "A public mobile app lets citizens report illegal mining, adding community oversight to satellite checks.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1778467&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: satellite image → trigger → State verification → action → dashboard."
+   }
+  ],
+  "links": {
+   "register": [
+    "Illegal mining — rat-hole coal mining ban in Meghalaya",
+    "Critical minerals — National Critical Mineral Mission"
+   ],
+   "papers": [
+    "GS3: environmental degradation",
+    "GS3: resources"
+   ]
+  },
+  "trap": "Minor minerals such as sand are regulated by State rules; the Centre's surveillance does not replace State enforcement.",
+  "checked": "2026-12-30"
+ },
+ "Poverty estimation — World Bank brief, MPI": {
+  "static": [
+   {
+    "text": "At the $4.20 lower-middle-income line, 496 million Indians moved out of poverty between 2011 and 2023.",
+    "url": "https://documents1.worldbank.org/curated/en/099722104222534584/pdf/IDU-25f34333-d3a3-44ae-8268-86830e3bc5a5.pdf"
+   },
+   {
+    "text": "NITI Aayog's national MPI uses 12 indicators; the global MPI uses 10.",
+    "url": "https://www.niti.gov.in/sites/default/files/2024-01/MPI-22_NITI-Aayog20254.pdf"
+   },
+   {
+    "text": "India's national MPI uses the Alkire-Foster method developed with OPHI and UNDP.",
+    "url": "https://www.niti.gov.in/node/868"
+   },
+   {
+    "text": "A person deprived in a third or more of the 12 weighted indicators is identified as MPI-poor.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/jan/doc2024119300101.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Headcount ratio: share of people below the chosen poverty line.",
+    "url": "https://documents1.worldbank.org/curated/en/099722104222534584/pdf/IDU-25f34333-d3a3-44ae-8268-86830e3bc5a5.pdf"
+   },
+   {
+    "text": "MPI-poor: deprived in at least a third of weighted indicators.",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/jan/doc2024119300101.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Multidimensional poverty fell from 29.17% in 2013-14 to 11.28% in 2022-23; 24.82 crore people escaped it.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1996271&reg=48&lang=2"
+   },
+   {
+    "tag": "[Report]",
+    "text": "At the $4.20 lower-middle-income line, 496 million Indians moved out of poverty between 2011 and 2023.",
+    "url": "https://documents1.worldbank.org/curated/en/099722104222534584/pdf/IDU-25f34333-d3a3-44ae-8268-86830e3bc5a5.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: income line versus MPI: health, education, living standards."
+   }
+  ],
+  "links": {
+   "register": [
+    "Official statistics — VISTAR, Economic Census",
+    "Anaemia — SAMPADA survey and Anaemia Mukt Bharat"
+   ],
+   "papers": [
+    "GS2: poverty",
+    "GS3: inclusive growth"
+   ]
+  },
+  "trap": "World Bank lines are international benchmarks, not India's official poverty line.",
+  "checked": "2026-12-30"
+ },
+ "Parliamentary privilege — Article 105 and allegations under Rule 353": {
+  "static": [
+   {
+    "text": "Powers and privileges of Parliament and its members are mainly laid down in Article 105.",
+    "url": "https://sansad.in/ls/faq"
+   },
+   {
+    "text": "No law has so far been enacted under Article 105(3) to codify parliamentary privileges.",
+    "url": "https://sansad.in/ls/faq"
+   },
+   {
+    "text": "Lok Sabha Rule 353 requires advance notice before a member makes a defamatory or incriminatory allegation.",
+    "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf"
+   },
+   {
+    "text": "Under Rule 353 the notice goes to the Speaker and also to the Minister concerned.",
+    "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Parliamentary privilege: special rights and immunities that let a House and its members function.",
+    "url": "https://sansad.in/ls/faq"
+   },
+   {
+    "text": "Rule 353: advance notice before making a defamatory or incriminatory allegation.",
+    "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Committee]",
+    "text": "The Lok Sabha Privileges Committee records Presiding Officers' consistent view that codifying privileges is not feasible.",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/63246/1/14_Privileges_11.pdf"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Apply notice rules evenly to ruling and Opposition members so that discipline is seen as impartial.",
+    "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: Article 105(1) speech → subject to rules → Speaker → Privileges Committee."
+   },
+   {
+    "text": "Article 194 gives State legislatures privileges parallel to those of Parliament under Article 105.",
+    "url": "https://drive.google.com/file/d/1uC5jg2WZ1K1OiSL2PcV7AnSADZK5kSW5/view",
+    "note": "Indian_Polity_Mains_Part_3_lyst1783430718457.pdf, p.11",
+    "tag": "[Example]"
+   }
+  ],
+  "links": {
+   "register": [
+    "Legislative privilege versus free speech — Article 194(3)",
+    "Jailed legislators — attendance, leave and Article 101(4)"
+   ],
+   "papers": [
+    "GS2: Parliament functioning",
+    "GS2: separation of powers"
+   ]
+  },
+  "trap": "Article 105 freedom is not the Article 19(1)(a) right: it is subject to the Constitution and House rules, not Article 19(2).",
+  "checked": "2026-12-30"
+ },
+ "Sustainable aviation fuel — SAF policy and Bharatiya Vayuyan Niyam": {
+  "static": [
+   {
+    "text": "Bharatiya Vayuyan Adhiniyam, 2024 (Act 16 of 2024) received assent on 11 December 2024 and repealed the Aircraft Act, 1934.",
+    "url": "https://www.civilaviation.gov.in/sites/default/files/2026-05/bharatiya-vayuyan-adhiniyam-2024-2_0.pdf"
+   },
+   {
+    "text": "The Adhiniyam came into force on 1 January 2025.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2089984"
+   },
+   {
+    "text": "Indicative SAF blending in ATF for international flights: 1% in 2027, 2% in 2028 and 5% in 2030.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255021&reg=3&lang=1"
+   },
+   {
+    "text": "SAF-blended fuel was brought under the ATF (Regulation of Marketing) Order, 2001 by notification of 17 April 2026.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255021&reg=3&lang=1"
+   }
+  ],
+  "terms": [
+   {
+    "text": "SAF: jet fuel from renewable or waste feedstock blended with conventional turbine fuel.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255021&reg=3&lang=1"
+   },
+   {
+    "text": "CORSIA: ICAO's offsetting and reduction scheme for international aviation emissions.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1909435"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "ICAO LTAG report: SAF, lower carbon aviation fuels and cleaner energies may deliver up to 55% of aviation CO2 cuts by 2050.",
+    "url": "https://www.icao.int/sites/default/files/APAC/Meetings/2025/2025%20DGCA60/Agenda%20Item07-Aviation%20and%20Environment/60-DP-07-06%20FOSTERING%20SUSTAINABLE%20AVIATION%20FUELS%20COMMERCIALIZATION%20IN%20THE%20APAC%20REGION.pdf"
+   },
+   {
+    "tag": "[Report]",
+    "text": "MoCA released an SAF feasibility study for India with ICAO and EU support; India was among ten ICAO states studied.",
+    "url": "https://www.icao.int/sites/default/files/environmental-protection/Documents/ACT-SAF/Feasibility_Study_India.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: farm residue and used oil → SAF plant → blend with ATF → lower lifecycle emissions."
+   }
+  ],
+  "links": {
+   "register": [
+    "Carbon markets — soil carbon payments and CCTS",
+    "Aviation security — Anti-Hijacking Act 2016 and NIA"
+   ],
+   "papers": [
+    "GS3: environment",
+    "GS3: infrastructure"
+   ]
+  },
+  "trap": "Indicative blending targets apply to international flights, not to domestic flights.",
+  "checked": "2026-12-30"
+ },
+ "Prisons — State List, overcrowding and undertrials": {
+  "static": [
+   {
+    "text": "Prisons and persons detained therein fall under Entry 4 of the State List (Seventh Schedule).",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2077949"
+   },
+   {
+    "text": "MHA sent the Model Prisons and Correctional Services Act, 2023 to States and UTs on 10 May 2023.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2077949"
+   },
+   {
+    "text": "NCRB publishes Prison Statistics India every year from data reported by States and UTs.",
+    "url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024ason26022026.pdf"
+   },
+   {
+    "text": "Undertrials numbered 3,71,440 on 31 December 2024, down from 3,89,910 a year earlier.",
+    "url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024ason26022026.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Undertrial: a person in custody while inquiry or trial is pending.",
+    "url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024ason26022026.pdf"
+   },
+   {
+    "text": "State List Entry 4: the head under which prisons are a State subject.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2077949"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Undertrials fell 4.7% in 2024 to 3,71,440, yet still far outnumber convicts in Indian prisons.",
+    "url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024ason26022026.pdf"
+   },
+   {
+    "tag": "[Report]",
+    "text": "PRS notes undertrials may drive overcrowding, so adding capacity alone leaves the cause untouched.",
+    "url": "https://prsindia.org/bills/states/the-rajasthan-prisons-bill-2023"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: arrest → bail → undertrial stay → overcrowding → release review."
+   }
+  ],
+  "links": {
+   "register": [
+    "Legal aid — undertrials and Legal Services Authorities",
+    "Death penalty — Bachan Singh, sentencing safeguards"
+   ],
+   "papers": [
+    "GS2: vulnerable sections",
+    "GS2: judiciary"
+   ]
+  },
+  "trap": "Model Prisons Act 2023 is a template for States, not a binding central law.",
+  "checked": "2026-12-30"
+ },
+ "Geographical Indications — 1999 Act and 2026 Amendment Bill": {
+  "static": [
+   {
+    "text": "The GI of Goods (Registration and Protection) Act, 1999 became operational in 2003.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294126&reg=48&lang=1"
+   },
+   {
+    "text": "A GI registration is valid for ten years and can be renewed.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294126&reg=48&lang=1"
+   },
+   {
+    "text": "Darjeeling Tea was the first Indian product to get a GI tag.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294126&reg=48&lang=1"
+   },
+   {
+    "text": "India has over 800 registered GI products, 607 of them granted since 2014.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294126&reg=48&lang=1"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Geographical indication: a sign linking a product's quality or reputation to its place of origin.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=159418&ModuleId=3&reg=3&lang=1"
+   },
+   {
+    "text": "Applicant body: producers' association, organisation or authority that seeks registration.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=159418&ModuleId=3&reg=3&lang=1"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "India has over 800 registered GI products, 607 of them granted since 2014.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294126&reg=48&lang=1"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Extend protection abroad through trade agreements, as sought for Darjeeling Tea and Basmati in New Zealand.",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=159418&ModuleId=3&reg=3&lang=1"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: producers → application → registry → ten-year registration → renewal or enforcement."
+   }
+  ],
+  "links": {
+   "register": [
+    "Geographical Indications — GI tags for farm produce",
+    "Rice exports — virtual water and crop diversification"
+   ],
+   "papers": [
+    "GS3: intellectual property rights",
+    "GS1: art and culture"
+   ]
+  },
+  "trap": "Under the 1999 Act in force, registration lasts ten years; perpetual registration is a change proposed by the 2026 Bill.",
+  "checked": "2026-12-30"
+ },
+ "Customer liability — unauthorised electronic banking transactions": {
+  "static": [
+   {
+    "text": "RBI's 2026 amendment directions on customer liability apply to electronic banking transactions on or after 1 January 2027.",
+    "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0"
+   },
+   {
+    "text": "Under them, a third-party breach carries zero customer liability if reported within five calendar days of the transaction.",
+    "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0"
+   },
+   {
+    "text": "Loss due to the bank's negligence or deficiency carries zero customer liability, whether or not the customer reports it.",
+    "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0"
+   },
+   {
+    "text": "The burden of proving customer liability in fraudulent electronic banking transactions lies on the bank.",
+    "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0"
+   },
+   {
+    "text": "Banks must resolve domestic fraudulent transaction complaints within 45 days and cross-border ones within 60 days.",
+    "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Zero liability: the customer bears none of the loss from an eligible fraudulent transaction.",
+    "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0"
+   },
+   {
+    "text": "Burden of proof: the bank must show the customer was liable.",
+    "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "From 2027, individuals losing up to ₹50,000 to small-value fraud may get 85% of net loss, capped at ₹25,000, once in a lifetime.",
+    "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Compensation requires reporting to both the bank and the cybercrime portal or 1930 helpline within five calendar days.",
+    "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: fraud → report in five days → bank inquiry → credit or compensation."
+   }
+  ],
+  "links": {
+   "register": [
+    "Cyber fraud — digital arrests and financial frauds",
+    "Digital payments — UPI merchant discount rate"
+   ],
+   "papers": [
+    "GS3: cyber security",
+    "GS3: financial inclusion"
+   ]
+  },
+  "trap": "The 85% compensation is for small-value fraud only, capped and once in a lifetime; it is not zero liability.",
+  "checked": "2026-12-30"
+ },
+ "GDP — quarterly estimates, new 2022-23 series": {
+  "static": [
+   {
+    "text": "Real GDP grew 7.9% in Q2 of FY 2026-27, against 8.1% in Q2 of FY 2025-26.",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+   },
+   {
+    "text": "Real GVA grew 7.8% and nominal GVA 12.9% in Q2 of FY 2026-27.",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+   },
+   {
+    "text": "Estimates are at constant (2022-23) and current prices.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343758&reg=48&lang=2"
+   },
+   {
+    "text": "The new series uses double deflation to estimate manufacturing GVA.",
+    "url": "https://mospi.gov.in/uploads/latestReleases/latest_release_1788172583113_d65a77cf-240e-4491-82ee-59f78618fa41_Press_Note_on_GDP_Estimates_for_Q1_2026-27.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Double deflation: deflating output and inputs separately to get real value added.",
+    "url": "https://mospi.gov.in/uploads/latestReleases/latest_release_1788172583113_d65a77cf-240e-4491-82ee-59f78618fa41_Press_Note_on_GDP_Estimates_for_Q1_2026-27.pdf"
+   },
+   {
+    "text": "GVA: output minus intermediate consumption.",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Real GVA grew 8.2% in Q1 of FY 2026-27.",
+    "url": "https://mospi.gov.in/uploads/latestReleases/latest_release_1788172583113_d65a77cf-240e-4491-82ee-59f78618fa41_Press_Note_on_GDP_Estimates_for_Q1_2026-27.pdf"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The PM called the growth a reaffirmation of India as a global bright spot.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343834&reg=3&lang=1"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: GVA + product taxes − product subsidies = GDP."
+   }
+  ],
+  "links": {
+   "register": [
+    "Official statistics — VISTAR, Economic Census",
+    "Balance of payments — FCNR(B) swap window 2026"
+   ],
+   "papers": [
+    "GS3: Indian economy",
+    "GS3: growth"
+   ]
+  },
+  "trap": "Changing the base year changes measured levels and growth, so old and new series are not directly comparable.",
+  "checked": "2026-12-30"
+ },
+ "Medical value travel — Heal in India": {
+  "static": [
+   {
+    "text": "The global medical value travel market was about USD 115.6 billion in 2022.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257447&reg=3&lang=1"
+   },
+   {
+    "text": "It is projected to reach about USD 286.1 billion by 2030.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257447&reg=3&lang=1"
+   },
+   {
+    "text": "The Ayush Visa was introduced on 27 July 2023 as a sub-category under the Medical Visa.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287033&reg=1&lang=1"
+   },
+   {
+    "text": "The Ministry of Tourism formulated a National Strategy and Roadmap for Medical and Wellness Tourism.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287033&reg=1&lang=1"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Medical value travel: travel to another country for treatment or wellness care.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257447&reg=3&lang=1"
+   },
+   {
+    "text": "Ayush Visa: a medical visa sub-category for treatment under Indian systems.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287033&reg=1&lang=1"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "It is projected to reach about USD 286.1 billion by 2030.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257447&reg=3&lang=1"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Regional medical hubs and the Ayush Visa are being used to strengthen India's medical travel ecosystem.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257447&reg=3&lang=1"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: visa → accredited hospital → insurance → follow-up → grievance redress."
+   }
+  ],
+  "links": {
+   "register": [
+    "Medical education — MBBS seats and health financing",
+    "Medical regulation — State power over practice qualifications"
+   ],
+   "papers": [
+    "GS2: health",
+    "GS3: services exports"
+   ]
+  },
+  "trap": "Ayush Visa is a sub-category of the Medical Visa, not a separate main visa class.",
+  "checked": "2026-12-30"
  }
 }

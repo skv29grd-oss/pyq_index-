@@ -2385,5 +2385,39 @@
    "ENV-013"
   ],
   "checked": "2026-12-30"
+ },
+ "Right to be forgotten — Article 21 informational privacy": {
+  "mts": [
+   "POL-011"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Air pollution — WHO air quality guidelines 2021": {
+  "mts": [
+   "ENV-011"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Illegal mining — Mining Surveillance System and MMDR Section 23C": {
+  "mts": [],
+  "checked": "2026-12-30"
+ },
+ "Sustainable aviation fuel — SAF policy and Bharatiya Vayuyan Niyam": {
+  "mts": [],
+  "checked": "2026-12-30"
+ },
+ "Parliamentary privilege — Article 105 and allegations under Rule 353": {
+  "mts": [
+   "POL-064"
+  ],
+  "checked": "2026-12-30"
+ },
+ "Prisons — State List, overcrowding and undertrials": {
+  "mts": [],
+  "checked": "2026-12-30"
+ },
+ "Medical value travel — Heal in India": {
+  "mts": [],
+  "checked": "2026-12-30"
  }
 }
