@@ -11511,5 +11511,969 @@
   },
   "trap": "Barabar caves were given to Ājīvikas, not Buddhists; Tentative List is not World Heritage status.",
   "checked": "2026-12-30"
+ },
+ "Online safety — MeitY consultation paper and platform accountability": {
+  "static": [
+   {
+    "text": "Section 69A, IT Act 2000 lets the Centre direct blocking of information in the interest of sovereignty, defence, State security, foreign relations or public order.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2083249&reg=48&lang=2"
+   },
+   {
+    "text": "Blocking Rules 2009 (27 October 2009): a Designated Officer not below Joint Secretary issues directions after a committee examines the request.",
+    "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_45_76_00001_200021_1517807324077&filename=blocking_for_access_of_information_rule_2009.pdf&type=rule"
+   },
+   {
+    "text": "Shreya Singhal (24 March 2015) held Section 69A and the 2009 Blocking Rules constitutionally valid, calling it narrowly drawn with safeguards.",
+    "url": "https://digiscr.sci.gov.in/view_judgment?id=OTMwMQ%3D%3D"
+   },
+   {
+    "text": "Sahyog portal, run by the Indian Cyber Crime Coordination Centre (I4C), sends takedown notices to intermediaries under Section 79(3)(b).",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298330&reg=1&lang=1"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Blocking order: a direction under Section 69A of the IT Act, issued after committee review.",
+    "url": "https://prsindia.org/billtrack/amendments-to-it-rules-2021"
+   },
+   {
+    "text": "Takedown notice: an intimation to an intermediary under Section 79(3)(b), separate from blocking.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2154268&reg=48&lang=2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Judgment]",
+    "text": "Shreya Singhal (2015): intermediaries disable content only on a court or government order; Section 69A survived as narrowly drawn.",
+    "url": "https://prsindia.org/billtrack/amendments-to-it-rules-2021"
+   },
+   {
+    "tag": "[Data]",
+    "text": "NCRB data cited by MeitY: over 66 lakh digital-fraud complaints and about ₹55,000 crore lost in five years.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355644&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: user complaint → platform redressal → appeal → court; blocking route beside takedown route."
+   }
+  ],
+  "links": {
+   "register": [
+    "Deepfakes and misinformation — IT Rules 2021 and takedown",
+    "Sahyog portal and Section 69A blocking",
+    "Children online — age limits and parental consent"
+   ],
+   "papers": [
+    "GS2: freedom of speech and reasonable restrictions",
+    "GS4: ethics of social media"
+   ]
+  },
+  "trap": "Section 69A is a blocking power; Section 79 is intermediary safe harbour. Shreya Singhal struck down Section 66A, not Section 69A.",
+  "checked": "2026-12-30"
+ },
+ "GST — 57th GST Council process reforms": {
+  "static": [
+   {
+    "text": "Article 279A, inserted by the Constitution (101st Amendment) Act, 2016, provides for the GST Council.",
+    "url": "https://www.constitutionofindia.net/articles/article-279a-goods-and-services-tax-council/"
+   },
+   {
+    "text": "The Union Finance Minister chairs the GST Council; members are the MoS (Revenue or Finance) and each State's finance or taxation minister.",
+    "url": "https://www.gstcouncil.gov.in/gst-council"
+   },
+   {
+    "text": "GST Council decisions need three-fourths of weighted votes: the Centre has one-third and States together two-thirds of votes cast.",
+    "url": "https://www.gstcouncil.gov.in/gst-council"
+   },
+   {
+    "text": "The Council recommends the date for GST on crude, high speed diesel, petrol, natural gas and aviation turbine fuel.",
+    "url": "https://www.constitutionofindia.net/articles/article-279a-goods-and-services-tax-council/"
+   }
+  ],
+  "terms": [
+   {
+    "text": "GST Council: the constitutional body under Article 279A that recommends on GST.",
+    "url": "https://www.constitutionofindia.net/articles/article-279a-goods-and-services-tax-council/"
+   },
+   {
+    "text": "Weighted vote: Council decisions need three-fourths, with the Centre holding one-third and States two-thirds.",
+    "url": "https://www.gstcouncil.gov.in/gst-council"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "GST collections were ₹22.27 lakh crore in 2025-26; taxpayers rose from 66.5 lakh in 2017 to 1.65 crore by May 2026.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2279318"
+   },
+   {
+    "tag": "[Example]",
+    "text": "By 2018 the GST Council had met 27 times and taken every decision by consensus, without a vote.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1537239&reg=3&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: Centre 1/3 + States 2/3 → three-fourths majority → recommendation → legislatures."
+   },
+   {
+    "text": "GST subsumed State VAT and needed the 101st Constitutional Amendment; the Council acts as a federal fiscal body.",
+    "url": "https://drive.google.com/file/d/1YaK4vmTcePHbbuZATphJwe4CjSJxJWYU/view",
+    "note": "Indian_Polity_Mains_PART_1__1__lyst1783308065694.pdf, p.37",
+    "tag": "[Example]"
+   }
+  ],
+  "links": {
+   "register": [
+    "GST — collections, GST 2.0",
+    "GST — Next-Gen GST rate rationalisation"
+   ],
+   "papers": [
+    "GS2: cooperative federalism",
+    "GS3: resource mobilisation"
+   ]
+  },
+  "trap": "The Council recommends; Parliament and State legislatures enact. Petroleum crude, diesel, petrol, gas and ATF join GST only from a date the Council recommends.",
+  "checked": "2026-12-30"
+ },
+ "Nuclear energy — SHANTI Act, 2025 in force": {
+  "static": [
+   {
+    "text": "The Act gives the Atomic Energy Regulatory Board statutory status.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298869&reg=48&lang=1"
+   },
+   {
+    "text": "Licences are open only to companies registered under the Companies Act.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2354543&reg=48&lang=2"
+   },
+   {
+    "text": "Maximum liability per nuclear incident is the rupee equivalent of 300 million SDR, or a notified amount.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298869&reg=48&lang=1"
+   },
+   {
+    "text": "PFBR uses uranium-plutonium mixed oxide (MOX) fuel and liquid sodium coolant.",
+    "url": "https://dae.gov.in/prototype-fast-breeder-reactor-at-kalpakkam-tamil-nadu-attains-first-criticality"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Three-stage programme: PHWRs on natural uranium, then fast breeders on their plutonium, then thorium-based reactors.",
+    "url": "https://pib.gov.in/FactsheetDetails.aspx?Id=150617"
+   },
+   {
+    "text": "Breeder reactor: one that produces more fuel than it consumes.",
+    "url": "https://dae.gov.in/prototype-fast-breeder-reactor-at-kalpakkam-tamil-nadu-attains-first-criticality"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Installed nuclear capacity is 8.78 GW, about 3.1% of electricity generated in 2024-25.",
+    "url": "https://pib.gov.in/FactsheetDetails.aspx?Id=150617"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The 500 MWe PFBR at Kalpakkam attained first criticality on 6 April 2026 after AERB clearance.",
+    "url": "https://dae.gov.in/prototype-fast-breeder-reactor-at-kalpakkam-tamil-nadu-attains-first-criticality"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: Stage 1 PHWR → plutonium → Stage 2 FBR → U-233 from thorium → Stage 3."
+   }
+  ],
+  "links": {
+   "register": [
+    "Nuclear energy — PFBR and the three-stage programme",
+    "Uranium — UCIL production and nuclear fuel security"
+   ],
+   "papers": [
+    "GS3: energy security",
+    "GS2: international nuclear cooperation"
+   ]
+  },
+  "trap": "BHAVINI built the PFBR; IGCAR designed it; AERB is the regulator. Sodium is the coolant, not heavy water.",
+  "checked": "2026-12-30"
+ },
+ "UN Secretary-General — selection under Article 97": {
+  "static": [
+   {
+    "text": "The Secretary-General is appointed by the General Assembly on the recommendation of the Security Council.",
+    "url": "https://www.un.org/sg/en/content/appointment-secretary-general"
+   },
+   {
+    "text": "General Assembly resolution 79/327 of 5 September 2025 revitalised the selection process.",
+    "url": "https://www.un.org/pga/wp-content/uploads/sites/110/2025/11/A_RES_79_327-EN-1.pdf"
+   },
+   {
+    "text": "Process: nominations, closed Security Council meetings, a Council resolution, then appointment by the General Assembly.",
+    "url": "https://ask.un.org/faq/97048"
+   },
+   {
+    "text": "The UNSC has 15 members: five permanent and ten non-permanent elected for two-year terms.",
+    "url": "https://www.un.org/securitycouncil/content/current-members"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Recommendation: the Security Council's choice, which precedes appointment by the General Assembly.",
+    "url": "https://www.un.org/sg/en/content/appointment-secretary-general"
+   },
+   {
+    "text": "Straw poll: informal Council voting on candidates after dialogues with them.",
+    "url": "https://www.un.org/en/sg-selection-and-appointment"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Report]",
+    "text": "General Assembly resolution 79/327 of 5 September 2025 revitalised the selection process.",
+    "url": "https://www.un.org/pga/wp-content/uploads/sites/110/2025/11/A_RES_79_327-EN-1.pdf"
+   },
+   {
+    "tag": "[Example]",
+    "text": "A joint letter of 25 November 2025 from the Assembly and Council presidents opened the selection process.",
+    "url": "https://www.un.org/en/sg-selection-and-appointment"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: nominations → Assembly dialogues → Council straw polls → resolution → Assembly appointment."
+   }
+  ],
+  "links": {
+   "register": [
+    "UN Security Council — India's 2028-29 non-permanent seat bid",
+    "Digital public infrastructure — UN Group of Friends"
+   ],
+   "papers": [
+    "GS2: UN reform",
+    "Essay: multilateralism"
+   ]
+  },
+  "trap": "The General Assembly appoints, but only on the Security Council's recommendation. Regional rotation is a convention, not a Charter rule.",
+  "checked": "2026-12-30"
+ },
+ "Places of Worship Act — Mathura and temple-mosque suits": {
+  "static": [
+   {
+    "text": "The Places of Worship (Special Provisions) Act, 1991 is Act 42 of 1991, enacted on 18 September 1991.",
+    "url": "https://www.indiacode.nic.in/handle/123456789/1922?sam_handle=123456789%2F1362"
+   },
+   {
+    "text": "It prohibits conversion of any place of worship and keeps its religious character as on 15 August 1947.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15329/1/places_of_worship_(special_provisions)_act,_1991.pdf"
+   },
+   {
+    "text": "Section 6 prescribes punishment for contravening Section 3, which bars conversion.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15329/1/places_of_worship_(special_provisions)_act,_1991.pdf"
+   },
+   {
+    "text": "The Supreme Court’s 2019 Ayodhya judgment notes the Act’s exception for suits pending at commencement over post-1947 conversion.",
+    "url": "https://api.sci.gov.in/supremecourt/2010/36350/36350_2010_1_1502_18205_Judgement_09-Nov-2019.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Religious character: the status of a place of worship as on 15 August 1947, which the Act preserves.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15329/1/places_of_worship_(special_provisions)_act,_1991.pdf"
+   },
+   {
+    "text": "Conversion: changing a place of worship to another denomination or section, barred by Section 3.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15329/1/places_of_worship_(special_provisions)_act,_1991.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Judgment]",
+    "text": "In Ayodhya (2019) the Supreme Court discussed the Act as preserving the religious character of places of worship as on 15 August 1947.",
+    "url": "https://api.sci.gov.in/supremecourt/2010/36350/36350_2010_1_1502_18205_Judgement_09-Nov-2019.pdf"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The Supreme Court’s 2019 Ayodhya judgment notes the Act’s exception for suits pending at commencement over post-1947 conversion.",
+    "url": "https://api.sci.gov.in/supremecourt/2010/36350/36350_2010_1_1502_18205_Judgement_09-Nov-2019.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: 15 August 1947 cut-off → bar on conversion → exceptions → penalty."
+   }
+  ],
+  "links": {
+   "register": [
+    "Freedom of religion — Articles 25 and 26",
+    "Temple architecture — Hampi and Virupaksha temple"
+   ],
+   "papers": [
+    "GS1: secularism and communalism",
+    "GS2: judicial review"
+   ]
+  },
+  "trap": "The cut-off is 15 August 1947, not 26 January 1950; the Act is from 1991.",
+  "checked": "2026-12-30"
+ },
+ "FDI — net inflows, repatriation and outward FDI": {
+  "static": [
+   {
+    "text": "Gross FDI inflows rose to US$94.5 billion in 2025-26 from US$80.6 billion a year earlier.",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Bulletin/PDFs/01STATE220520269457A301B061437FB8F5C8A54F6E3BEE.PDF"
+   },
+   {
+    "text": "Net FDI rose to US$7.7 billion in 2025-26 from US$1.0 billion in 2024-25.",
+    "url": "https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=24238"
+   },
+   {
+    "text": "Gross FDI was US$30.7 billion in April-June 2026, against US$26.7 billion a year earlier.",
+    "url": "https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=24368"
+   },
+   {
+    "text": "Net FDI was US$13.8 billion in April-August 2026, against US$9.6 billion a year earlier.",
+    "url": "https://www.rbi.org.in/scripts/bs_viewbulletin.aspx/Home.aspx/BS_ViewBulletin.aspx?Id=24510"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Net FDI: gross inflows less repatriation and outward FDI.",
+    "url": "https://m.rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=1324"
+   },
+   {
+    "text": "Outward FDI: direct investment by Indian entities abroad.",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23978"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Report]",
+    "text": "RBI's FSR noted robust gross FDI (US$95 billion) in 2025-26 but muted net flows due to repatriation and outbound FDI.",
+    "url": "https://m.rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=1324"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Key outward FDI destinations were Singapore, the US, the UAE, the UK and the Netherlands.",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23978"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: gross inflow − repatriation − outward FDI = net FDI → current account financing."
+   }
+  ],
+  "links": {
+   "register": [
+    "FDI — land-border countries and beneficial ownership",
+    "FDI — public sector banks 20% cap under the Bank Nationalisation Acts"
+   ],
+   "papers": [
+    "GS3: mobilisation of resources",
+    "GS2: economic diplomacy"
+   ]
+  },
+  "trap": "Gross FDI can rise while net FDI stays low: repatriation and outward investment are netted out.",
+  "checked": "2026-12-30"
+ },
+ "India–Bangladesh — China defence purchases and India’s security stakes": {
+  "static": [
+   {
+    "text": "The India–Bangladesh land border is 4,096.7 km long.",
+    "url": "https://www.mha.gov.in/files/annual_reports_documents/AnnualReport_19_20.pdf"
+   },
+   {
+    "text": "It runs along West Bengal, Assam, Meghalaya, Tripura and Mizoram.",
+    "url": "https://www.mha.gov.in/files/annual_reports_documents/AnnualReport_19_20.pdf"
+   },
+   {
+    "text": "India extended a US$500 million defence Line of Credit to Bangladesh.",
+    "url": "https://pib.gov.in/Pressreleaseshare.aspx?PRID=1587295"
+   },
+   {
+    "text": "The 1974 Land Boundary Agreement was ratified in 2015, enabling exchange of enclaves.",
+    "url": "https://mea.gov.in/distinguished-lectures-detail.htm?674="
+   }
+  ],
+  "terms": [
+   {
+    "text": "Line of Credit: concessional finance extended to a partner government for agreed purchases or projects.",
+    "url": "https://pib.gov.in/Pressreleaseshare.aspx?PRID=1587295"
+   },
+   {
+    "text": "Land Boundary Agreement: the 1974 pact, ratified in 2015, that enabled exchange of enclaves.",
+    "url": "https://mea.gov.in/distinguished-lectures-detail.htm?674="
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "India has extended about USD 10 billion in concessional finance, making it Bangladesh’s largest development partner.",
+    "url": "https://www.mea.gov.in/images/pdf/38005_Final-MEA-AR-2023-English.pdf"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The first contract under the defence Line of Credit was signed in 2022.",
+    "url": "https://www.mea.gov.in/Uploads/PublicationDocs/36286_MEA_Annual_Report_2022_English_web.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: border → connectivity → credit lines → China presence → India response."
+   }
+  ],
+  "links": {
+   "register": [
+    "India–Bangladesh — Ganga Water Treaty 1996",
+    "India-Bangladesh — Hasina extradition request"
+   ],
+   "papers": [
+    "GS2: neighbourhood relations",
+    "GS3: border security"
+   ]
+  },
+  "trap": "Five States border Bangladesh: West Bengal, Assam, Meghalaya, Tripura, Mizoram. Arunachal Pradesh and Manipur do not.",
+  "checked": "2026-12-30"
+ },
+ "FDI — public sector banks 20% cap under the Bank Nationalisation Acts": {
+  "static": [
+   {
+    "text": "FDI and portfolio investment in nationalised banks face a statutory 20% limit under Section 3(2D) of the 1970/80 Banking Companies Acts.",
+    "url": "https://www.rbi.org.in/commonman/english/scripts/Notification.aspx?Id=542"
+   },
+   {
+    "text": "The same 20% ceiling applies to State Bank of India.",
+    "url": "https://www.rbi.org.in/commonman/english/scripts/Notification.aspx?Id=542"
+   },
+   {
+    "text": "Private-sector banks: FDI up to 74%, automatic up to 49% and government approval beyond that.",
+    "url": "https://financialservices.gov.in/banking"
+   },
+   {
+    "text": "At least 26% of a private bank’s paid-up capital must be held by residents.",
+    "url": "https://www.dpiit.gov.in/static/uploads/2025/07/3ab2ec2a3bdb91c69653b7c34618c14a.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Statutory cap: a ceiling fixed in an Act, which only Parliament can change.",
+    "url": "https://www.rbi.org.in/commonman/english/scripts/Notification.aspx?Id=542"
+   },
+   {
+    "text": "Public sector bank: one constituted under the SBI Act or the bank acquisition Acts.",
+    "url": "https://financialservices.gov.in/banking"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Private-sector banks: FDI up to 74%, automatic up to 49% and government approval beyond that.",
+    "url": "https://financialservices.gov.in/banking"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The same 20% ceiling applies to State Bank of India.",
+    "url": "https://www.rbi.org.in/commonman/english/scripts/Notification.aspx?Id=542"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: PSB 20% (statute) against private bank 74% (49% automatic)."
+   }
+  ],
+  "links": {
+   "register": [
+    "FDI — net inflows, repatriation and outward FDI",
+    "FDI — land-border countries and beneficial ownership"
+   ],
+   "papers": [
+    "GS3: banking reforms",
+    "GS2: parliamentary committees"
+   ]
+  },
+  "trap": "20% applies to public sector banks including SBI; 74% applies to private banks, with 49% under the automatic route.",
+  "checked": "2026-12-30"
+ },
+ "Indian seafarers — attacks on merchant shipping in the Gulf of Oman": {
+  "static": [
+   {
+    "text": "India is the second-largest supplier of seafarers, after the Philippines.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290683&reg=48&lang=1"
+   },
+   {
+    "text": "India’s seafarer workforce reached 3.23 lakh, including 7,033 women.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352853&reg=48&lang=2"
+   },
+   {
+    "text": "The Directorate General of Shipping ran the control room for seafarers during the West Asia crisis.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257488&reg=3&lang=2"
+   },
+   {
+    "text": "About 23,000 Indian seafarers were working on vessels in the wider Gulf region.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239794&reg=3&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Seafarer-first monitoring: tracking, advisories and mission support focused on crew safety.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352853&reg=48&lang=2"
+   },
+   {
+    "text": "Flag State limit: Indian crew on foreign-flag ships fall outside India's flag-based protection.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239172&reg=48&lang=2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "India supplies 12.16% of the global seafaring workforce (BIMCO-ICS 2026).",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290683&reg=48&lang=1"
+   },
+   {
+    "tag": "[Example]",
+    "text": "DG Shipping facilitated repatriation of more than 2,922 seafarers from the Gulf region.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257488&reg=3&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: Persian Gulf → Strait of Hormuz → Gulf of Oman → Arabian Sea."
+   }
+  ],
+  "links": {
+   "register": [
+    "Maritime security — attacks on merchant shipping, Strait of Hormuz",
+    "Strait of Hormuz — transit passage and straits governance"
+   ],
+   "papers": [
+    "GS2: diaspora and citizens abroad",
+    "GS3: maritime security"
+   ]
+  },
+  "trap": "India ranks second in supplying seafarers, after the Philippines. Shinas is on Oman's Gulf of Oman coast.",
+  "checked": "2026-12-30"
+ },
+ "Good Governance Day — indicators and grievance redress": {
+  "static": [
+   {
+    "text": "Good Governance Day is observed on 25 December, Atal Bihari Vajpayee’s birth anniversary.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2208145&reg=3&lang=1"
+   },
+   {
+    "text": "The Department of Administrative Reforms and Public Grievances develops the Good Governance Index.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2208145&reg=3&lang=1"
+   },
+   {
+    "text": "The Samadhan Didi chatbot takes grievances in all 22 Scheduled languages.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355311&reg=48&lang=2"
+   },
+   {
+    "text": "Governance is framed around eight principles of good governance and accountability tools such as the Citizen's Charter, Social Audit and RTI.",
+    "url": "https://drive.google.com/file/d/1dE9BpTJlWEBmRwi2DvjaYujqN1jeL16b/view",
+    "note": "Governance_Short_Notes_lyst1783933235644.pdf, p.1"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Good Governance Index: an assessment developed by the Department of Administrative Reforms and Public Grievances.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2208145&reg=3&lang=1"
+   },
+   {
+    "text": "CPGRAMS: the central online system for public grievances.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355311&reg=48&lang=2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Average CPGRAMS disposal time fell from 157 days in 2014 to 13 days in 2026.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355311&reg=48&lang=2"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The Samadhan Didi chatbot takes grievances in all 22 Scheduled languages.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355311&reg=48&lang=2"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: citizen → grievance filing → time-bound redress → feedback."
+   }
+  ],
+  "links": {
+   "register": [
+    "Banking grievance redress — RB-IOS 2026 and RBI Ombudsman",
+    "Rural employment — VB-G RAM G Act 2025 grievance redress"
+   ],
+   "papers": [
+    "GS2: citizen-centric administration",
+    "GS4: accountability in public service"
+   ]
+  },
+  "trap": "Good Governance Day is 25 December (Vajpayee's birth anniversary), not National Civil Services Day.",
+  "checked": "2026-12-30"
+ },
+ "Indus basin projects — Salal on the Chenab": {
+  "static": [
+   {
+    "text": "Salal Power Station is on the Chenab in Reasi district, Jammu and Kashmir.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2211289&reg=1&lang=1"
+   },
+   {
+    "text": "Salal’s installed capacity is 690 MW.",
+    "url": "https://cea.nic.in/wp-content/uploads/hpi/2025/03/All_India_Hydro_Potential_Profile_March_25.pdf"
+   },
+   {
+    "text": "The Indus Waters Treaty was signed with Pakistan in 1960.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1807862&reg=48&lang=2"
+   },
+   {
+    "text": "Indus, Jhelum and Chenab are the Western rivers; Sutlej, Beas and Ravi the Eastern.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1807862&reg=48&lang=2"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Run-of-river project: one generating from river flow with limited storage, as at Salal.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2211289&reg=1&lang=1"
+   },
+   {
+    "text": "Western rivers: Indus, Jhelum and Chenab under the 1960 Treaty.",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1807862&reg=48&lang=2"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "The Government says the Indus system supports 80% of Pakistan’s 16 million hectares of farmland.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2128748&reg=3&lang=2"
+   },
+   {
+    "tag": "[Example]",
+    "text": "NHPC is removing accumulated silt from the Salal reservoir to use water better.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2211289&reg=1&lang=1"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: six Indus rivers, three Eastern and three Western, with Salal on the Chenab."
+   }
+  ],
+  "links": {
+   "register": [
+    "Industrial water security — Tamil Nadu water stress",
+    "India–Bangladesh — Ganga Water Treaty 1996"
+   ],
+   "papers": [
+    "GS1: distribution of water resources",
+    "GS2: India-Pakistan relations"
+   ]
+  },
+  "trap": "Salal is on the Chenab (a Western river) in Reasi district, not on the Jhelum.",
+  "checked": "2026-12-30"
+ },
+ "Delimitation — Article 82, seat freeze, Census": {
+  "static": [
+   {
+    "text": "42nd Amendment (1976) froze each State's Lok Sabha and Assembly seats on the 1971 census until the first census after 2000.",
+    "url": "https://prsindia.org/billtrack/the-delimitation-bill-2026"
+   },
+   {
+    "text": "84th Amendment (2001) extended the freeze until the first census after 2026.",
+    "url": "https://prsindia.org/billtrack/the-delimitation-bill-2026"
+   },
+   {
+    "text": "The last Delimitation Commission was set up in 2002 and its orders were finalised in 2008.",
+    "url": "https://prsindia.org/billtrack/prs-products/issues-for-consideration-1776322954"
+   },
+   {
+    "text": "Article 329(a) bars courts from questioning laws on delimitation of constituencies or allotment of seats made under Article 327 or 328.",
+    "url": "https://www.constitutionofindia.net/articles/article-329-bar-to-interference-by-courts-in-electoral-matters/"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Delimitation: fixing seats and constituency boundaries through a Commission set up under a Delimitation Act.",
+    "url": "https://old.eci.gov.in/faqs/elections/delimitation-of-constituencies/faqs-delimitation-of-constituencies-r6/"
+   },
+   {
+    "text": "Seat freeze: holding the inter-State allocation of seats on an earlier census.",
+    "url": "https://prsindia.org/billtrack/the-delimitation-bill-2026"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "Home Minister: with seats frozen since 1971, 127 constituencies have more than 20 lakh voters each.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2253186&reg=3&lang=1"
+   },
+   {
+    "tag": "[Example]",
+    "text": "The 97th Amendment's co-operative society provisions were struck down for lacking ratification by half the State legislatures.",
+    "url": "https://www.constitutionofindia.net/blog/assessing-constitutional-amendments-text-impact-and-judicial-review/"
+   },
+   {
+    "tag": "[Report]",
+    "text": "PRS flags that a larger House needs more sitting days and committee capacity to keep scrutiny meaningful.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Issues_for_Consideration_Delimitation_Bills_of_2026.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: Census → Delimitation Act → Commission → orders → elections."
+   }
+  ],
+  "links": {
+   "register": [
+    "Women's reservation — Nari Shakti Vandan Adhiniyam and delimitation",
+    "Municipal delimitation — wards, Article 243ZA and court bar"
+   ],
+   "papers": [
+    "GS2: federalism and representation",
+    "GS1: population issues"
+   ]
+  },
+  "trap": "Delimitation law is under Article 82 for Parliament and Article 170 for Assemblies; Article 329(a) bars courts from questioning it.",
+  "checked": "2026-12-30"
+ },
+ "J&K Legislative Assembly — nominated members under the Reorganisation Act": {
+  "static": [
+   {
+    "text": "Section 14 of the J&K Reorganisation Act, 2019 creates the UT Legislative Assembly; the Lieutenant Governor is the Administrator under Article 239.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/12030/7/a2019-34.pdf"
+   },
+   {
+    "text": "Section 15 lets the Lieutenant Governor nominate two women members if women are not adequately represented.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/12030/7/a2019-34.pdf"
+   },
+   {
+    "text": "Sections 15A and 15B, added in 2023, allow nomination of Kashmiri migrants and displaced persons.",
+    "url": "https://upload.indiacode.nic.in/view-casepdf?type=act&id=AC_CEN_3_20_00071_201934_1568889824041"
+   },
+   {
+    "text": "The 2023 amendment raised elected seats from 83 to 90, reserving seven for SCs and nine for STs.",
+    "url": "https://prsindia.org/billtrack/prs-products/prs-bill-summary-4146"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Nominated member: one appointed to a House rather than elected, here by the Lieutenant Governor.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/12030/7/a2019-34.pdf"
+   },
+   {
+    "text": "Union Territory with legislature: a UT that has an elected Assembly alongside a Lieutenant Governor.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/12030/7/a2019-34.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Example]",
+    "text": "Puducherry's Assembly also has centrally nominated members: the Centre may nominate up to three.",
+    "url": "https://prsindia.org/billtrack/prs-products/prs-bill-summary-1776322651"
+   },
+   {
+    "tag": "[Report]",
+    "text": "The Union Territories Laws (Amendment) Bill, 2026 raises the nominated-women limit to three after delimitation.",
+    "url": "https://prsindia.org/billtrack/prs-products/prs-bill-summary-1776322651"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: 90 elected seats + nominated members → majority mark → government stability."
+   },
+   {
+    "text": "Under anti-defection rules, a nominated member is disqualified on joining a party six months after taking the seat.",
+    "url": "https://drive.google.com/file/d/1uC5jg2WZ1K1OiSL2PcV7AnSADZK5kSW5/view",
+    "note": "Indian_Polity_Mains_Part_3_lyst1783430718457.pdf, p.9",
+    "tag": "[Data]"
+   }
+  ],
+  "links": {
+   "register": [
+    "Jammu and Kashmir — statehood restoration and UT legislature",
+    "Delimitation — Article 82, seat freeze, Census"
+   ],
+   "papers": [
+    "GS2: federalism and Union Territories",
+    "GS4: constitutional morality"
+   ]
+  },
+  "trap": "J&K (2019 Act) and Puducherry are UTs with legislatures that have nominated members; the J&K Act uses Sections 15, 15A and 15B.",
+  "checked": "2026-12-30"
+ },
+ "Sexual offences — gender neutrality in BNS": {
+  "static": [
+   {
+    "text": "Section 63 of the BNS defines rape as an act by a man against a woman.",
+    "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/20062/1/a202345.pdf"
+   },
+   {
+    "text": "The BNS does not retain IPC Section 377, which the Supreme Court had read down.",
+    "url": "https://prsindia.org/billtrack/the-bharatiya-nyaya-sanhita-2023"
+   },
+   {
+    "text": "Rape of children, regardless of gender, is an offence under the POCSO Act, 2012.",
+    "url": "https://prsindia.org/billtrack/the-bharatiya-nyaya-sanhita-2023"
+   },
+   {
+    "text": "The BNS made disrobing a woman and voyeurism gender-neutral as to the offender.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/SC_Report_Bharatiya_Nyaya_Sanhita_2023.pdf"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Gender-neutral law: one that protects any victim, or binds any offender, irrespective of gender.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/SC_Report_Bharatiya_Nyaya_Sanhita_2023.pdf"
+   },
+   {
+    "text": "Read down: narrowing a provision to save its valid part, as with Section 377.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/SC_Report_Bharatiya_Nyaya_Sanhita_2023.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Committee]",
+    "text": "The Justice Verma Committee (2013) recommended making rape gender-neutral; the BNS did not adopt it.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/Legislative_Brief_The_Bharatiya_Nyaya_(Second)_Sanhita_2023.pdf"
+   },
+   {
+    "tag": "[Judgment]",
+    "text": "Navtej Singh Johar (2018) read down Section 377 as violating Articles 14, 15, 19 and 21 for consensual adult acts.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/SC_Report_Bharatiya_Nyaya_Sanhita_2023.pdf"
+   },
+   {
+    "tag": "[Report]",
+    "text": "PRS notes that dropping Section 377 leaves rape of an adult man an offence under no law, a gap Parliament must close.",
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/Legislistive_Brief-Bharatiya_Nyaya_Sanhita_2023.pdf"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: offence → who can be offender → who is protected; show the adult-male gap."
+   },
+   {
+    "text": "Notes list the marital rape exception among laws needing periodic review against constitutional morality.",
+    "url": "https://drive.google.com/file/d/1YaK4vmTcePHbbuZATphJwe4CjSJxJWYU/view",
+    "note": "Indian_Polity_Mains_PART_1__1__lyst1783308065694.pdf, p.14",
+    "tag": "[Example]"
+   }
+  ],
+  "links": {
+   "register": [
+    "Fast Track Special Courts — rape and POCSO pendency",
+    "Online child sexual abuse material — CSAM reporting"
+   ],
+   "papers": [
+    "GS4: equality and dignity",
+    "GS1: gender and society"
+   ]
+  },
+  "trap": "POCSO is gender-neutral for children; BNS Section 63 rape is not gender-neutral.",
+  "checked": "2026-12-30"
+ },
+ "Reservation — conversion and backward class status": {
+  "static": [
+   {
+    "text": "The Supreme Court ruled conversion does not automatically entitle a person to backward class reservation.",
+    "url": "https://newsonair.gov.in/sc-rules-religious-conversion-does-not-automatically-entitle-individuals-to-backward-class-reservation-benefits/"
+   },
+   {
+    "text": "Hindus converting to Islam or other religions cannot claim backward classes reservation on pre-conversion status, the Court said.",
+    "url": "https://newsonair.gov.in/hindus-converting-to-islam-other-religions-cannot-claim-backward-classes-reservation-says-supreme-court/"
+   },
+   {
+    "text": "Article 16(4) lets the State reserve posts for backward classes not adequately represented in its services.",
+    "url": "https://legislative.gov.in/constitution-of-india/"
+   },
+   {
+    "text": "Article 335 requires SC and ST claims to be balanced with efficiency of administration.",
+    "url": "https://legislative.gov.in/constitution-of-india/"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Backward class of citizens: a class the State finds not adequately represented in its services, under Article 16(4).",
+    "url": "https://legislative.gov.in/constitution-of-india/"
+   },
+   {
+    "text": "Enabling provision: one that permits, but does not compel, State action.",
+    "url": "https://legislative.gov.in/constitution-of-india/"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Judgment]",
+    "text": "The Court held backwardness tied to a Hindu social order does not travel with a person who converts.",
+    "url": "https://newsonair.gov.in/hindus-converting-to-islam-other-religions-cannot-claim-backward-classes-reservation-says-supreme-court/"
+   },
+   {
+    "tag": "[Example]",
+    "text": "Hindus converting to Islam or other religions cannot claim backward classes reservation on pre-conversion status, the Court said.",
+    "url": "https://newsonair.gov.in/hindus-converting-to-islam-other-religions-cannot-claim-backward-classes-reservation-says-supreme-court/"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: backwardness data + inadequate representation → Article 16(4) list."
+   },
+   {
+    "text": "Indra Sawhney (1992) held that women are not a separate backward class for Article 16(4).",
+    "url": "https://drive.google.com/file/d/1YaK4vmTcePHbbuZATphJwe4CjSJxJWYU/view",
+    "note": "Indian_Polity_Mains_PART_1__1__lyst1783308065694.pdf, p.47",
+    "tag": "[Data]"
+   }
+  ],
+  "links": {
+   "register": [
+    "Reservation — migration of meritorious reserved candidates",
+    "OBC sub-categorisation — Rohini Commission"
+   ],
+   "papers": [
+    "GS1: social empowerment",
+    "GS4: social justice"
+   ]
+  },
+  "trap": "Article 16(4) covers public employment; Article 15(4) covers education and advancement.",
+  "checked": "2026-12-30"
+ },
+ "Dredging — infrastructure status and Dredging Corporation of India": {
+  "static": [
+   {
+    "text": "Capital dredging removes virgin soil or rock to deepen or widen navigation channels, berths and harbour basins.",
+    "url": "https://shipmin.gov.in/sites/default/files/Dredging%20Guidelines%20for%20Major%20Ports%202021.pdf"
+   },
+   {
+    "text": "Maintenance dredging is done periodically to keep depths created by capital dredging; its cost recurs.",
+    "url": "https://shipmin.gov.in/sites/default/files/dredgeguidelines-41398733.pdf"
+   },
+   {
+    "text": "Dredging Corporation of India is a Central Public Sector Enterprise under the Ports and Shipping Ministry that has been disinvested.",
+    "url": "https://shipmin.gov.in/sites/default/files/Dredging%20Guidelines%20for%20Major%20Ports%202021.pdf"
+   },
+   {
+    "text": "The Ministry of Ports, Shipping and Waterways announced the Dredging Guidelines for Major Ports in 2021.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1910356"
+   }
+  ],
+  "terms": [
+   {
+    "text": "Capital dredging: one-time removal of virgin soil or rock to create greater depth.",
+    "url": "https://shipmin.gov.in/sites/default/files/Dredging%20Guidelines%20for%20Major%20Ports%202021.pdf"
+   },
+   {
+    "text": "Maintenance dredging: periodic removal of silt to keep the created depth.",
+    "url": "https://shipmin.gov.in/sites/default/files/dredgeguidelines-41398733.pdf"
+   }
+  ],
+  "ammo": [
+   {
+    "tag": "[Data]",
+    "text": "DCI is procuring a 12,000 cubic metre trailing suction hopper dredger to augment capacity.",
+    "url": "https://shipmin.gov.in/sites/default/files/Annual%20Report%202024-25%20-%20English.pdf"
+   },
+   {
+    "tag": "[Example]",
+    "text": "A 2023 addendum requires beneficial use of dredged material to be explored, under a Waste to Wealth approach.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1910356"
+   },
+   {
+    "tag": "[Diagram]",
+    "text": "Draw: capital dredging → deeper channel → siltation → maintenance dredging cycle."
+   }
+  ],
+  "links": {
+   "register": [
+    "Ports — Indian Ports Act 2025 and mega ports",
+    "Shipbuilding — ₹69,725 crore maritime package"
+   ],
+   "papers": [
+    "GS3: infrastructure",
+    "GS3: environmental impact of port works"
+   ]
+  },
+  "trap": "Environmental Impact Assessment precedes capital dredging at major ports; DCI is a disinvested CPSE, not a statutory regulator.",
+  "checked": "2026-12-30"
  }
 }
